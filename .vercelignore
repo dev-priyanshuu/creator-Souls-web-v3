@@ -1,0 +1,5 @@
+server/uploads
+server/data
+server/tmp
+state
+node_modules

@@ -5,12 +5,13 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "node scripts/make-media-manifest.mjs && vite build",
     "preview": "vite preview",
     "server": "node server/index.js",
-    "start": "vite build && node server/index.js"
+    "start": "npm run build && node server/index.js"
   },
   "dependencies": {
+    "@vercel/blob": "^2.8.2",
     "@vercel/speed-insights": "^2.0.0",
     "express": "^4.22.3",
     "multer": "^1.4.4",

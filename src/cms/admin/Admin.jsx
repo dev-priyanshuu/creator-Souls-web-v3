@@ -87,7 +87,7 @@ function MediaPicker({ type, onPick, onClose }) {
                 <p>Drop a {type} here, or</p>
                 <button className="cms-btn primary" onClick={() => fileRef.current.click()}>Choose a file</button>
                 <input ref={fileRef} type="file" hidden accept={type === 'image' ? 'image/*' : 'video/*,.mov'} onChange={(e) => doUpload(e.target.files[0])} />
-                {type === 'video' && <p className="cms-hint">Videos are converted to a web-friendly MP4 and a poster image is made automatically.</p>}
+                {type === 'video' && <p className="cms-hint">{__ON_VERCEL__ ? 'Use an MP4 (H.264) video. A poster image is made from the video automatically. Videos are not converted on this host, so keep them web sized.' : 'Videos are converted to a web-friendly MP4 and a poster image is made automatically.'}</p>}
               </>
             )}
           </div>
@@ -154,6 +154,14 @@ function Field({ id, value, overridden, onChange, onReset, onPickMedia }) {
 
 /* -------------------------------------------------------------- settings */
 function PasswordPanel() {
+  if (__ON_VERCEL__) {
+    return (
+      <div className="cms-panel">
+        <h3>Password</h3>
+        <p className="cms-hint">On this host the password is set in Vercel: Settings, Environment Variables, <code>CMS_PASSWORD</code>. Change it there and redeploy.</p>
+      </div>
+    );
+  }
   const [cur, setCur] = useState(''); const [next, setNext] = useState(''); const [msg, setMsg] = useState(null);
   const go = async (e) => {
     e.preventDefault(); setMsg(null);
@@ -185,7 +193,7 @@ function HistoryPanel({ onRestored }) {
       {msg && <div className="cms-ok">{msg}</div>}
       {!items ? <p className="cms-hint">Loading…</p> : !items.length ? <p className="cms-hint">No earlier versions yet.</p> : (
         <ul className="cms-history">{items.map((h) => (
-          <li key={h.id}><span>{label(h.id)} <em>({h.fields} edited fields)</em></span><button className="cms-link" onClick={() => restore(h.id)}>Restore</button></li>
+          <li key={h.id}><span>{label(h.id)} {typeof h.fields === 'number' && <em>({h.fields} edited fields)</em>}</span><button className="cms-link" onClick={() => restore(h.id)}>Restore</button></li>
         ))}</ul>
       )}
     </div>
@@ -226,7 +234,7 @@ function Library() {
               <span title={m.name}>{m.name}</span>
               <em>{m.source === 'upload' ? 'Uploaded' : 'Site file'} · {fmtSize(m.size)}</em>
               <div className="cms-tile-actions">
-                <button className="cms-link" onClick={() => navigator.clipboard?.writeText(location.origin + m.url)}>Copy link</button>
+                <button className="cms-link" onClick={() => navigator.clipboard?.writeText(/^https?:/.test(m.url) ? m.url : location.origin + m.url)}>Copy link</button>
                 {m.source === 'upload' && <button className="cms-link danger" onClick={() => del(m)}>Delete</button>}
               </div>
             </div>
