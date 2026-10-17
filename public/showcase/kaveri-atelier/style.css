@@ -228,3 +228,10 @@ em{font-family:var(--serif);font-style:italic;font-weight:300}
   *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important;animation-delay:0s!important}
   .reveal{opacity:1;transform:none;filter:none}
 }
+
+/* author credit */
+.foot-credit{margin-top:8px;font-size:13px;color:var(--ink-2)}
+.foot-credit strong{color:var(--ink);font-weight:600}
+.foot-credit a{color:var(--ink);border-bottom:1px solid rgba(236,233,228,.4)}
+.foot-credit a:hover{border-color:var(--ink)}
+.foot-credit{margin-bottom:58px}

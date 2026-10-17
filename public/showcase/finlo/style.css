@@ -300,3 +300,10 @@ ul,ol{padding:0;list-style:none}
   .reveal{opacity:1;transform:none;filter:none}
   .glow i,.float{animation:none}
 }
+
+/* author credit */
+.foot-credit{margin-top:8px;font-size:13px;color:var(--ink-2)}
+.foot-credit strong{color:var(--ink)}
+.foot-credit a{font-weight:600;color:var(--accent)}
+.foot-credit a:hover{text-decoration:underline;text-underline-offset:3px}
+.foot-credit{margin-bottom:58px}

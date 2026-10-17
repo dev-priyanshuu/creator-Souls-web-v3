@@ -300,7 +300,7 @@
    "page": "site",
    "section": "settings",
    "type": "url",
-   "label": "WhatsApp link",
+   "label": "WhatsApp link (leave empty to use phone number 1)",
    "help": "Example: https://wa.me/919876543210",
    "order": 4
   },
@@ -308,7 +308,7 @@
    "page": "site",
    "section": "settings",
    "type": "url",
-   "label": "Instagram link",
+   "label": "Instagram link (the @name is shown from this)",
    "help": "",
    "order": 5
   },
@@ -4885,14 +4885,6 @@
    "label": "↗",
    "order": 1223
   },
-  "work.224": {
-   "page": "work",
-   "section": "s05",
-   "type": "url",
-   "label": "Link: WhatsApp Us ▸",
-   "order": 1224,
-   "group": "Links"
-  },
   "work.225": {
    "page": "work",
    "section": "s05",
@@ -6871,14 +6863,6 @@
    "label": "Fill in the form and tell us what you're looking for. We'll review you",
    "order": 1017
   },
-  "contact.018": {
-   "page": "contact",
-   "section": "s03",
-   "type": "url",
-   "label": "Link: Chat on WhatsApp +91 00000 00000 — faste",
-   "order": 1018,
-   "group": "Links"
-  },
   "contact.019": {
    "page": "contact",
    "section": "s03",
@@ -6920,14 +6904,6 @@
    "type": "text",
    "label": "@creatorsouls",
    "order": 1024
-  },
-  "contact.025": {
-   "page": "contact",
-   "section": "s03",
-   "type": "url",
-   "label": "Link: Message on Facebook Creator Souls",
-   "order": 1025,
-   "group": "Links"
   },
   "contact.026": {
    "page": "contact",

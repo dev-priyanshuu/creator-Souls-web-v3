@@ -82,6 +82,6 @@ export default function Work() {
           "gap": "14px",
           "justifyContent": "center",
           "flexWrap": "wrap"
-        }}><Link to="/contact" className="btn btn-primary">{c("work.222")}<span className="btn-icon">{c("work.223")}</span></Link>{" "}<a target="_blank" rel="noopener" className="btn btn-ghost" href={c("work.224")}>{c("work.225")}<span className="btn-icon">{c("work.226")}</span></a></div></div></section>
+        }}><Link to="/contact" className="btn btn-primary">{c("work.222")}<span className="btn-icon">{c("work.223")}</span></Link>{" "}<a target="_blank" rel="noopener" className="btn btn-ghost" href={fill("{{whatsapp}}")}>{c("work.225")}<span className="btn-icon">{c("work.226")}</span></a></div></div></section>
     </>;
 }

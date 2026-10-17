@@ -1,6 +1,7 @@
 // CMS + static server for the site.
 //   - GET  /api/content              public: the edited values the site layers over its defaults
 //   - POST /api/login                password -> token
+//   - POST /api/contact              public: contact / join forms -> saved to data/leads.json and emailed (if SMTP is set)
 //   - /api/admin/*                   token required: save content, upload/list/delete media, history, password
 //   - /uploads/*                     uploaded images and videos
 //   - everything else                the built React app (dist/) with SPA fallback
@@ -11,6 +12,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { spawn } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
+import { mailConfigured, resolveMail, publicMail, readMailInput, seal, sendTestMail, mailProblem, recipient, brandOf, readLead, tooMany, sendLeadMail } from '../api/_mail.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -32,12 +34,16 @@ const writeJsonAtomic = (f, obj) => {
   fs.renameSync(tmp, f);
 };
 const CONTENT_FILE = path.join(DATA, 'content.json');
+const LEADS_FILE = path.join(DATA, 'leads.json');
+const MAIL_FILE = path.join(DATA, 'mail.json');   // SMTP settings saved from the admin; the password is encrypted
 const ADMIN_FILE = path.join(DATA, 'admin.json');
 const SECRET_FILE = path.join(DATA, 'secret.key');
 
 let secret;
 if (fs.existsSync(SECRET_FILE)) secret = fs.readFileSync(SECRET_FILE);
 else { secret = crypto.randomBytes(32); fs.writeFileSync(SECRET_FILE, secret, { mode: 0o600 }); }
+
+const mailCfg = () => resolveMail(readJson(MAIL_FILE, null), secret);
 
 const hashPw = (pw, salt) => crypto.scryptSync(pw, salt, 64).toString('hex');
 function setPassword(pw) {
@@ -93,6 +99,31 @@ app.use(express.json({ limit: '5mb' }));
 app.get('/api/content', (req, res) => {
   res.set('Cache-Control', 'no-store');
   res.json({ overrides: readJson(CONTENT_FILE, {}) });
+});
+
+// ---------- contact forms ----------
+app.post('/api/contact', async (req, res) => {
+  res.set('Cache-Control', 'no-store');
+  if (tooMany(req.ip)) return res.status(429).json({ error: 'Too many messages. Please try again in a few minutes.' });
+  const r = readLead(req.body);
+  if (r.spam) return res.json({ ok: true });                       // bots get a silent "ok"
+  if (r.error) return res.status(400).json({ error: r.error });
+  const { lead } = r;
+  const overrides = readJson(CONTENT_FILE, {});
+  const to = recipient(overrides);
+  const cfg = mailCfg();
+  if (to && mailConfigured(cfg)) {
+    try { await sendLeadMail(lead, to, brandOf(overrides), cfg); lead.emailed = true; }
+    catch (e) { console.error('Could not send the enquiry email:', e.message); }
+  }
+  try {
+    const all = readJson(LEADS_FILE, []);
+    all.unshift(lead);
+    writeJsonAtomic(LEADS_FILE, all.slice(0, 1000));
+  } catch (e) {
+    if (!lead.emailed) return res.status(500).json({ error: 'Could not save your message. Please call or email us directly.' });
+  }
+  res.json({ ok: true, emailed: lead.emailed });
 });
 
 app.post('/api/login', (req, res) => {
@@ -238,6 +269,41 @@ admin.delete('/media', (req, res) => {
   const f = path.join(UPLOADS, name);
   if (!name || !f.startsWith(UPLOADS + path.sep) || !fs.existsSync(f)) return res.status(404).json({ error: 'Not found' });
   fs.unlinkSync(f);
+  res.json({ ok: true });
+});
+
+// ---- email sending (SMTP) settings ----
+admin.get('/mail', (req, res) => res.json(publicMail(mailCfg(), recipient(readJson(CONTENT_FILE, {})))));
+admin.put('/mail', (req, res) => {
+  const old = readJson(MAIL_FILE, null);
+  const r = readMailInput(req.body, old && old.pass ? { pass: resolveMail(old, secret).pass } : null);
+  if (r.error) return res.status(400).json({ error: r.error });
+  writeJsonAtomic(MAIL_FILE, { ...r.value, pass: seal(r.value.pass, secret) });
+  res.json(publicMail(mailCfg(), recipient(readJson(CONTENT_FILE, {}))));
+});
+admin.delete('/mail', (req, res) => {
+  try { fs.unlinkSync(MAIL_FILE); } catch { /* nothing saved */ }
+  res.json(publicMail(mailCfg(), recipient(readJson(CONTENT_FILE, {}))));
+});
+admin.post(['/mail', '/mail/test'], async (req, res) => {
+  const overrides = readJson(CONTENT_FILE, {});
+  const to = recipient(overrides), cfg = mailCfg();
+  if (!to) return res.status(400).json({ error: 'Set a real email address first (Contact & brand → Email address).' });
+  if (!mailConfigured(cfg)) return res.status(400).json({ error: 'Save the mail settings first.' });
+  try { await sendTestMail(to, brandOf(overrides), cfg); res.json({ ok: true, to }); }
+  catch (e) { res.status(502).json({ error: mailProblem(e) }); }
+});
+
+admin.get('/leads', (req, res) => {
+  const overrides = readJson(CONTENT_FILE, {});
+  res.json({ leads: readJson(LEADS_FILE, []), mail: publicMail(mailCfg(), recipient(overrides)) });
+});
+admin.delete('/leads', (req, res) => {
+  const id = String(req.query.id || '');
+  const all = readJson(LEADS_FILE, []);
+  const next = all.filter((l) => l.id !== id);
+  if (next.length === all.length) return res.status(404).json({ error: 'Not found' });
+  writeJsonAtomic(LEADS_FILE, next);
   res.json({ ok: true });
 });
 

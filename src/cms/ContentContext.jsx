@@ -16,6 +16,15 @@ const Ctx = createContext(null);
 
 const digits = (v) => String(v || '').replace(/[^\d+]/g, '');
 
+// WhatsApp link: whatever is typed in the admin; empty or "#" falls back to a wa.me link built from phone number 1
+function whatsappLink(values) {
+  const raw = String(values['site.whatsapp'] || '').trim();
+  const toWa = (v) => { const d = String(v).replace(/\D/g, ''); return d ? `https://wa.me/${d.length === 10 ? '91' + d : d}` : '#'; };
+  if (raw && raw !== '#') return /^\+?[\d\s-]{8,}$/.test(raw) ? toWa(raw) : raw;
+  return toWa(values['site.phone1']);
+}
+const lastPart = (url, host) => { const m = String(url || '').match(new RegExp(host + '/([^/?#]+)', 'i')); return m ? decodeURIComponent(m[1]).replace(/^@/, '') : ''; };
+
 export function makeFill(values) {
   const brand = values['site.brand'] || '';
   const map = {
@@ -26,9 +35,11 @@ export function makeFill(values) {
     phone2: values['site.phone2'],
     phone1Tel: digits(values['site.phone1']),
     phone2Tel: digits(values['site.phone2']),
-    whatsapp: values['site.whatsapp'],
+    whatsapp: whatsappLink(values),
     instagram: values['site.instagram'],
     facebook: values['site.facebook'],
+    instagramHandle: lastPart(values['site.instagram'], 'instagram\\.com') ? '@' + lastPart(values['site.instagram'], 'instagram\\.com') : '',
+    facebookName: lastPart(values['site.facebook'], 'facebook\\.com') || brand,
   };
   return (s) => (typeof s === 'string' ? s.replace(/\{\{(\w+)\}\}/g, (m, k) => (k in map ? map[k] : m)) : s);
 }

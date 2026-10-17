@@ -280,3 +280,9 @@ button,input,select{font:inherit;color:inherit}
   *,*::before,*::after{animation:none!important;transition-duration:.01ms!important}
   .js .reveal{opacity:1;transform:none}
 }
+
+/* author credit */
+.foot-credit{margin-top:8px;font:500 11.5px/1.6 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink)}
+.foot-credit a{color:var(--red);font-weight:700}
+.foot-credit a:hover{text-decoration:underline;text-underline-offset:3px}
+.foot-credit{margin-bottom:58px}

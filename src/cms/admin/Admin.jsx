@@ -11,6 +11,11 @@ const fmtSize = (n) => (n > 1048576 ? `${(n / 1048576).toFixed(1)} MB` : `${Math
 const isMediaType = (t) => t === 'image' || t === 'video';
 
 /* ---------------------------------------------------------------- login */
+// Fixed credit line. It is written here in the code on purpose, so it can never be edited from the admin.
+const Credit = () => (
+  <p className="cms-credit" data-cms-lock="true">Created and designed by <strong>Priyanshu Shukla</strong> · <a href="tel:+916265915578">6265915578</a></p>
+);
+
 function Login({ onDone }) {
   const [pw, setPw] = useState('');
   const [err, setErr] = useState('');
@@ -33,6 +38,7 @@ function Login({ onDone }) {
         {err && <div className="cms-err">{err}</div>}
         <button className="cms-btn primary" disabled={busy || !pw}>{busy ? 'Signing in…' : 'Sign in'}</button>
       </form>
+      <Credit />
     </div>
   );
 }
@@ -201,6 +207,116 @@ function HistoryPanel({ onRestored }) {
 }
 
 /* ----------------------------------------------------------- media library */
+// Email sending: the mail server (SMTP) account the website uses to email you new messages
+const MAIL_PRESETS = [
+  { name: 'Gmail', host: 'smtp.gmail.com', port: 465, help: 'Turn on 2-Step Verification in your Google account, then create an App Password at myaccount.google.com/apppasswords and paste it below (not your normal password).' },
+  { name: 'Outlook', host: 'smtp-mail.outlook.com', port: 587, help: 'Use your Outlook address and password (or an app password if you use 2-step sign-in).' },
+  { name: 'Zoho', host: 'smtp.zoho.in', port: 465, help: 'Use your Zoho mail address and an application-specific password.' },
+  { name: 'Other', host: '', port: 465, help: 'Ask your email provider for the SMTP server name, port, username and password.' },
+];
+function MailSetup({ info, onChange }) {
+  const [f, setF] = useState({ host: info.host || '', port: info.port || 465, user: info.user || '', pass: '', from: info.from || '' });
+  const [open, setOpen] = useState(!info.configured);
+  const [busy, setBusy] = useState('');
+  const [note, setNote] = useState(null);       // { ok, text }
+  const preset = MAIL_PRESETS.find((p) => p.host && p.host === f.host) || MAIL_PRESETS[3];
+  const set = (k) => (e) => setF((o) => ({ ...o, [k]: e.target.value }));
+  const run = async (kind, fn, done) => {
+    setBusy(kind); setNote(null);
+    try { const r = await fn(); setNote({ ok: true, text: done(r) }); return r; }
+    catch (e) { setNote({ ok: false, text: e.message }); return null; }
+    finally { setBusy(''); }
+  };
+  const save = async () => {
+    const r = await run('save', () => api.saveMail(f), () => 'Saved.');
+    if (r) { setF((o) => ({ ...o, pass: '' })); onChange(); }
+  };
+  const test = () => run('test', () => api.testMail(), (r) => `Test email sent to ${r.to}. Check that inbox (and the spam folder).`);
+  const remove = async () => {
+    if (!window.confirm('Stop sending emails? Messages will still be saved here.')) return;
+    const r = await run('remove', () => api.clearMail(), () => 'Mail settings removed.');
+    if (r) { setF({ host: '', port: 465, user: '', pass: '', from: '' }); onChange(); }
+  };
+  const ready = info.configured && info.to;
+  return (
+    <section className={`cms-mail ${ready ? 'ok' : 'warn'}`}>
+      <div className="cms-mail-head">
+        <p>
+          {ready
+            ? <>New messages are emailed to <strong>{info.to}</strong> and kept here.{info.source === 'env' && <> (Using the server's own settings.)</>}</>
+            : <>Messages are kept here, but emails are <strong>not being sent</strong> yet.{!info.to && <> Set a real email under <em>Contact &amp; brand</em>.</>}{!info.configured && <> Add your mail account below.</>}</>}
+        </p>
+        <button type="button" className="cms-btn" onClick={() => setOpen((v) => !v)}>{open ? 'Hide email settings' : 'Email settings'}</button>
+      </div>
+      {open && (
+        <div className="cms-mail-body">
+          <div className="cms-presets" role="group" aria-label="Mail provider">
+            {MAIL_PRESETS.map((p) => (
+              <button type="button" key={p.name} className={`cms-chip ${p.name === preset.name ? 'on' : ''}`}
+                onClick={() => setF((o) => ({ ...o, host: p.host || o.host, port: p.port }))}>{p.name}</button>
+            ))}
+          </div>
+          <p className="cms-hint">{preset.help}</p>
+          <div className="cms-mail-grid">
+            <label>Mail server<input type="text" value={f.host} onChange={set('host')} placeholder="smtp.gmail.com" autoComplete="off" /></label>
+            <label>Port<input type="text" inputMode="numeric" value={f.port} onChange={set('port')} placeholder="465" autoComplete="off" /></label>
+            <label>Email / username<input type="text" value={f.user} onChange={set('user')} placeholder="you@gmail.com" autoComplete="off" /></label>
+            <label>Password<input type="password" value={f.pass} onChange={set('pass')} placeholder={info.hasPass ? 'Saved. Leave empty to keep it.' : 'App password'} autoComplete="new-password" /></label>
+            <label className="wide">Sender name (optional)<input type="text" value={f.from} onChange={set('from')} placeholder={'"Creator Souls website" <you@gmail.com>'} autoComplete="off" /></label>
+          </div>
+          <div className="cms-mail-actions">
+            <button type="button" className="cms-btn primary" onClick={save} disabled={!!busy}>{busy === 'save' ? 'Saving…' : 'Save'}</button>
+            <button type="button" className="cms-btn" onClick={test} disabled={!!busy || !info.configured}>{busy === 'test' ? 'Sending…' : 'Send a test email'}</button>
+            {info.source === 'admin' && <button type="button" className="cms-btn" onClick={remove} disabled={!!busy}>Remove</button>}
+          </div>
+          {note && <p className={`cms-mail-note ${note.ok ? 'ok' : 'bad'}`} role="status">{note.text}</p>}
+          <p className="cms-hint">The password is stored encrypted and is never shown again. The email that receives the messages is the one set under <em>Contact &amp; brand</em>.</p>
+        </div>
+      )}
+    </section>
+  );
+}
+
+// Messages sent through the contact and join forms
+function Leads() {
+  const [data, setData] = useState(null);
+  const [err, setErr] = useState('');
+  const load = useCallback(() => { api.leads().then(setData).catch((e) => setErr(e.message)); }, []);
+  useEffect(load, [load]);
+  const remove = async (id) => {
+    if (!window.confirm('Delete this message for good?')) return;
+    try { await api.deleteLead(id); load(); } catch (e) { setErr(e.message); }
+  };
+  if (err) return <p className="cms-hint">{err}</p>;
+  if (!data) return <p className="cms-hint">Loading…</p>;
+  const { leads, mail } = data;
+  return (
+    <>
+      <MailSetup key={`${mail.host}|${mail.user}|${mail.hasPass}|${mail.source}`} info={mail} onChange={load} />
+      {!leads.length && <p className="cms-hint">No messages yet. They appear here as soon as someone fills in the contact form.</p>}
+      {leads.map((l) => (
+        <article className="cms-lead" key={l.id}>
+          <header>
+            <strong>{l.name}</strong>
+            <span>{l.form === 'join' ? 'Member request' : 'Project enquiry'} · {new Date(l.at).toLocaleString()}{l.emailed ? ' · emailed' : ''}</span>
+          </header>
+          <dl>
+            <dt>Email</dt><dd><a href={`mailto:${l.email}`}>{l.email}</a></dd>
+            {l.phone && <><dt>Phone</dt><dd><a href={`tel:${l.phone.replace(/[^\d+]/g, '')}`}>{l.phone}</a></dd></>}
+            {(l.service || l.interest) && <><dt>{l.form === 'join' ? 'Interest' : 'Service'}</dt><dd>{l.service || l.interest}</dd></>}
+            {l.budget && <><dt>Budget</dt><dd>{l.budget}</dd></>}
+            {l.message && <><dt>Message</dt><dd className="msg">{l.message}</dd></>}
+          </dl>
+          <div className="cms-lead-actions">
+            <a className="cms-btn primary" href={`mailto:${l.email}?subject=${encodeURIComponent('Re: your enquiry')}`}>Reply</a>
+            <button type="button" className="cms-btn" onClick={() => remove(l.id)}>Delete</button>
+          </div>
+        </article>
+      ))}
+    </>
+  );
+}
+
 function Library() {
   const [items, setItems] = useState(null); const [err, setErr] = useState(''); const [progress, setProgress] = useState(null);
   const [filter, setFilter] = useState('all'); const fileRef = useRef(null);
@@ -471,6 +587,7 @@ function Workspace({ onLogout }) {
           <i />
           <button className={view === 'settings' ? 'on' : ''} onClick={() => setView('settings')}>⚙ Contact &amp; brand</button>
           <button className={view === 'media' ? 'on' : ''} onClick={() => setView('media')}>🖼 Pictures &amp; videos</button>
+          <button className={view === 'leads' ? 'on' : ''} onClick={() => setView('leads')}>✉ Messages</button>
           <button className={view === 'theme' ? 'on' : ''} onClick={() => setView('theme')}>🎨 Theme</button>
           <button className={view === 'advanced' ? 'on subtle' : 'subtle'} onClick={() => setView('advanced')}>All text</button>
         </nav>
@@ -531,6 +648,7 @@ function Workspace({ onLogout }) {
         )}
 
         {view === 'media' && (<main className="cms-main"><h2>Pictures &amp; videos</h2><Library /></main>)}
+        {view === 'leads' && (<main className="cms-main"><h2>Messages from the website</h2><Leads /></main>)}
 
         {view === 'advanced' && (
           <>
@@ -559,6 +677,8 @@ function Workspace({ onLogout }) {
           </>
         )}
       </div>
+
+      <Credit />
 
       {(dirty > 0 || toast) && (
         <div className="cms-savebar">
