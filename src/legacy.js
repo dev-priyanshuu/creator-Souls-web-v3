@@ -9,6 +9,8 @@ let bucket = [];
 const rawWindowAdd = window.addEventListener.bind(window);
 const rawDocumentAdd = document.addEventListener.bind(document);
 const rawRAF = window.requestAnimationFrame.bind(window);
+// React components (not legacy page scripts) that run their own animation loop use this unpatched version
+window.__rawRAF = rawRAF;
 const rawSetInterval = window.setInterval.bind(window);
 const rawClearInterval = window.clearInterval.bind(window);
 

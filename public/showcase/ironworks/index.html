@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ironworks Strength Club | Lift heavy, get strong (concept design)</title>
+  <meta name="description" content="Concept website for Ironworks Strength Club, a strength gym: programmes, live timetable with reservations, membership plans and a free trial form. Designed by Creator Souls.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#F4F4F0">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ironworks Strength Club (concept design)">
+  <meta property="og:description" content="A strength gym website with a live timetable, plans and a free trial form, designed by Creator Souls.">
+  <meta property="og:image" content="/assets/showcase/ironworks.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230E0E0E'/%3E%3Crect x='7' y='7' width='18' height='18' fill='%23E61919'/%3E%3C/svg%3E">
+  <link rel="preload" href="../_shared/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../_shared/fonts/archivo.css">
+  <link rel="stylesheet" href="../_shared/fonts/jetbrains-mono.css">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"HealthClub","name":"Ironworks Strength Club","description":"Strength and conditioning gym with coached classes, open floor access and a free trial session.","openingHours":"Mo-Su 05:00-23:00","priceRange":"INR 399 to INR 19999"}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="bar" id="top">
+    <nav class="bar-in" aria-label="Main">
+      <a class="b-logo" href="#top" aria-label="Ironworks Strength Club, home"><span class="b-sq" aria-hidden="true"></span><span>IRONWORKS<sup>&reg;</sup></span></a>
+      <ul class="b-links" id="nav-links">
+        <li><a href="#programmes"><i>01</i>Programmes</a></li>
+        <li><a href="#timetable"><i>02</i>Timetable</a></li>
+        <li><a href="#plans"><i>03</i>Plans</a></li>
+        <li><a href="#coaches"><i>04</i>Coaches</a></li>
+      </ul>
+      <p class="b-status" id="status"><span class="dot" aria-hidden="true"></span><span id="status-text">Open 05:00 to 23:00</span></p>
+      <a class="b-cta" href="#trial"><span>Free trial</span><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M220.24,132.24l-72,72a6,6,0,0,1-8.48-8.48L201.51,134H40a6,6,0,0,1,0-12H201.51L139.76,60.24a6,6,0,0,1,8.48-8.48l72,72A6,6,0,0,1,220.24,132.24Z"/></svg></a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span class="bl">Menu</span><span class="bx" aria-hidden="true"></span></button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-meta"><span>[ Strength club ]</span><span>Pune, India</span><span>Est. 2016</span><span class="hide-s">Rev 4.2</span></div>
+        <h1>Lift heavy.<br><span class="red">Get strong.</span></h1>
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p>A coached strength gym with 48 racks, calibrated plates and no mirrors on the platform. Come in for a class, or train on the open floor at your own pace.</p>
+            <div class="hero-cta">
+              <a class="btn" href="#trial"><span>Book a free session</span><i><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M198,64V168a6,6,0,0,1-12,0V78.48L68.24,196.24a6,6,0,0,1-8.48-8.48L177.52,70H88a6,6,0,0,1,0-12H192A6,6,0,0,1,198,64Z"/></svg></i></a>
+              <a class="btn btn-line" href="#timetable"><span>See the timetable</span></a>
+            </div>
+          </div>
+          <dl class="spec">
+            <div><dt>Floor area</dt><dd>14,000 sq ft</dd></div>
+            <div><dt>Power racks</dt><dd>48</dd></div>
+            <div><dt>Coach to member</dt><dd>1 : 12</dd></div>
+            <div><dt>Hours</dt><dd>05:00 to 23:00</dd></div>
+          </dl>
+          <div class="live" aria-live="polite">
+            <p class="tag">[ On the floor now ]</p>
+            <p class="live-num"><data id="live-n" value="0">0</data><span>/ 120</span></p>
+            <div class="meter" aria-hidden="true"><i id="live-bar"></i></div>
+            <p class="live-note" id="live-note">Plenty of racks free</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="hazard" aria-hidden="true"></div>
+
+    <!-- PROGRAMMES -->
+    <section class="section" id="programmes">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="tag">[ 01 / Programmes ]</p>
+          <h2>Six ways to train under a coach</h2>
+          <p class="lead">Every class caps at twelve people. You get a plan, a barbell and someone watching your form.</p>
+        </header>
+        <ul class="progs">
+          <li><span class="pn">P-01</span><h3>Strength 101</h3><p>Squat, bench, deadlift and press from an empty bar. The place to start, however old you are.</p><span class="pm">60 min / Beginner</span></li>
+          <li><span class="pn">P-02</span><h3>Olympic lifting</h3><p>Snatch and clean and jerk, taught in progressions with bumper plates and platforms.</p><span class="pm">75 min / Intermediate</span></li>
+          <li><span class="pn">P-03</span><h3>Powerlifting</h3><p>Twelve week blocks that peak into a meet day, with a coach in your corner on the platform.</p><span class="pm">90 min / Advanced</span></li>
+          <li><span class="pn">P-04</span><h3>Conditioning</h3><p>Sleds, rowers and kettlebells in short hard rounds. Builds the engine without the boredom.</p><span class="pm">45 min / All levels</span></li>
+          <li><span class="pn">P-05</span><h3>Mobility lab</h3><p>Slow, guided work on hips, shoulders and spine so the heavy days feel better.</p><span class="pm">45 min / All levels</span></li>
+          <li><span class="pn">P-06</span><h3>Youth strength</h3><p>Ages 12 to 17. Movement quality first, loading second, parents welcome to watch.</p><span class="pm">60 min / Under 18</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- TIMETABLE -->
+    <section class="section section-ink" id="timetable">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="tag">[ 02 / Timetable ]</p>
+          <h2>The next seven days on the platform</h2>
+          <p class="lead">Pick a day, filter by type and reserve a spot. Reservations are held until ten minutes before the start.</p>
+        </header>
+
+        <div class="tt-controls">
+          <div class="days" role="group" aria-label="Day of the week" id="days"></div>
+          <div class="filters" role="group" aria-label="Class type" id="filters">
+            <button type="button" class="chip is-on" data-f="all" aria-pressed="true">All</button>
+            <button type="button" class="chip" data-f="strength" aria-pressed="false">Strength</button>
+            <button type="button" class="chip" data-f="lifting" aria-pressed="false">Lifting</button>
+            <button type="button" class="chip" data-f="engine" aria-pressed="false">Conditioning</button>
+            <button type="button" class="chip" data-f="recover" aria-pressed="false">Mobility</button>
+          </div>
+        </div>
+
+        <div class="tt" id="tt" aria-live="polite"></div>
+        <p class="tt-note" id="tt-note">Concept demo: reservations are stored only in this page.</p>
+      </div>
+    </section>
+
+    <!-- FACILITY -->
+    <section class="stats" aria-label="Facility in numbers">
+      <ul class="stats-in">
+        <li><span class="sn">48</span><span class="sl">Power racks</span></li>
+        <li><span class="sn">12</span><span class="sl">Lifting platforms</span></li>
+        <li><span class="sn">6</span><span class="sl">Coaches on staff</span></li>
+        <li><span class="sn">0</span><span class="sl">Joining fees</span></li>
+      </ul>
+    </section>
+
+    <!-- PLANS -->
+    <section class="section" id="plans">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="tag">[ 03 / Plans ]</p>
+          <h2>Pay for the floor, add coaching when you want it</h2>
+          <p class="lead">No joining fee and no lock-in. Cancel from the front desk or the app before your next billing date.</p>
+        </header>
+        <div class="plans">
+          <article class="plan">
+            <p class="tag">[ Drop in ]</p>
+            <h3>Day pass</h3>
+            <p class="price"><span>&#8377;</span>399<small>/ visit</small></p>
+            <ul><li><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.24,76.24l-128,128a6,6,0,0,1-8.48,0l-56-56a6,6,0,0,1,8.48-8.48L96,191.51,219.76,67.76a6,6,0,0,1,8.48,8.48Z"/></svg>Open floor, 05:00 to 23:00</li><li><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.24,76.24l-128,128a6,6,0,0,1-8.48,0l-56-56a6,6,0,0,1,8.48-8.48L96,191.51,219.76,67.76a6,6,0,0,1,8.48,8.48Z"/></svg>Lockers and showers</li><li><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.24,76.24l-128,128a6,6,0,0,1-8.48,0l-56-56a6,6,0,0,1,8.48-8.48L96,191.51,219.76,67.76a6,6,0,0,1,8.48,8.48Z"/></svg>One safety briefing</li></ul>
+            <a class="btn btn-line" href="#trial"><span>Choose day pass</span></a>
+          </article>
+          <article class="plan plan-hot">
+            <p class="plan-flag">Most chosen</p>
+            <p class="tag">[ Monthly ]</p>
+            <h3>Club</h3>
+            <p class="price"><span>&#8377;</span>2,499<small>/ month</small></p>
+            <ul><li><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.24,76.24l-128,128a6,6,0,0,1-8.48,0l-56-56a6,6,0,0,1,8.48-8.48L96,191.51,219.76,67.76a6,6,0,0,1,8.48,8.48Z"/></svg>Open floor, every day</li><li><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.24,76.24l-128,128a6,6,0,0,1-8.48,0l-56-56a6,6,0,0,1,8.48-8.48L96,191.51,219.76,67.76a6,6,0,0,1,8.48,8.48Z"/></svg>Four coached classes a month</li><li><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.24,76.24l-128,128a6,6,0,0,1-8.48,0l-56-56a6,6,0,0,1,8.48-8.48L96,191.51,219.76,67.76a6,6,0,0,1,8.48,8.48Z"/></svg>Free monthly strength test</li><li><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.24,76.24l-128,128a6,6,0,0,1-8.48,0l-56-56a6,6,0,0,1,8.48-8.48L96,191.51,219.76,67.76a6,6,0,0,1,8.48,8.48Z"/></svg>Bring a guest twice a month</li></ul>
+            <a class="btn btn-red" href="#trial"><span>Start with a free trial</span><i><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M198,64V168a6,6,0,0,1-12,0V78.48L68.24,196.24a6,6,0,0,1-8.48-8.48L177.52,70H88a6,6,0,0,1,0-12H192A6,6,0,0,1,198,64Z"/></svg></i></a>
+          </article>
+          <article class="plan">
+            <p class="tag">[ Annual ]</p>
+            <h3>Year-round</h3>
+            <p class="price"><span>&#8377;</span>19,999<small>/ year</small></p>
+            <ul><li><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.24,76.24l-128,128a6,6,0,0,1-8.48,0l-56-56a6,6,0,0,1,8.48-8.48L96,191.51,219.76,67.76a6,6,0,0,1,8.48,8.48Z"/></svg>Everything in Club</li><li><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.24,76.24l-128,128a6,6,0,0,1-8.48,0l-56-56a6,6,0,0,1,8.48-8.48L96,191.51,219.76,67.76a6,6,0,0,1,8.48,8.48Z"/></svg>Unlimited coached classes</li><li><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.24,76.24l-128,128a6,6,0,0,1-8.48,0l-56-56a6,6,0,0,1,8.48-8.48L96,191.51,219.76,67.76a6,6,0,0,1,8.48,8.48Z"/></svg>Two personal sessions</li><li><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.24,76.24l-128,128a6,6,0,0,1-8.48,0l-56-56a6,6,0,0,1,8.48-8.48L96,191.51,219.76,67.76a6,6,0,0,1,8.48,8.48Z"/></svg>Freeze for up to 30 days</li></ul>
+            <a class="btn btn-line" href="#trial"><span>Choose year-round</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- COACHES -->
+    <section class="section section-tint" id="coaches">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="tag">[ 04 / Coaches ]</p>
+          <h2>The people who spot you</h2>
+          <p class="lead">Every coach here still trains under the bar they teach from.</p>
+        </header>
+        <ul class="coaches">
+          <li><span class="ci">RK</span><h3>Rohan Kulkarni</h3><p class="role">Head coach, powerlifting</p><p>National level lifter. Fifteen years coaching, nine of them at this club.</p><span class="cr">Cert: IPF coach L2</span></li>
+          <li><span class="ci">NI</span><h3>Neha Iyer</h3><p class="role">Olympic lifting</p><p>Former state champion in the 59 kg class. Teaches the lifts from the ground up.</p><span class="cr">Cert: IWF Sport Level 2</span></li>
+          <li><span class="ci">AM</span><h3>Arjun Mehta</h3><p class="role">Conditioning and mobility</p><p>Physiotherapist by training. Runs the mobility lab and the Saturday conditioning round.</p><span class="cr">Cert: BPT, FMS L2</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- TRIAL -->
+    <section class="section section-red" id="trial">
+      <div class="wrap trial">
+        <div class="trial-copy">
+          <p class="tag">[ 05 / Free trial ]</p>
+          <h2>Your first session is on us</h2>
+          <p class="lead">Fill in the form and the front desk will call to fix a time. Wear flat shoes and bring water. We provide the rest.</p>
+          <ul class="trial-list"><li><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.24,76.24l-128,128a6,6,0,0,1-8.48,0l-56-56a6,6,0,0,1,8.48-8.48L96,191.51,219.76,67.76a6,6,0,0,1,8.48,8.48Z"/></svg>45 minute guided session</li><li><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.24,76.24l-128,128a6,6,0,0,1-8.48,0l-56-56a6,6,0,0,1,8.48-8.48L96,191.51,219.76,67.76a6,6,0,0,1,8.48,8.48Z"/></svg>Form check on the main lifts</li><li><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.24,76.24l-128,128a6,6,0,0,1-8.48,0l-56-56a6,6,0,0,1,8.48-8.48L96,191.51,219.76,67.76a6,6,0,0,1,8.48,8.48Z"/></svg>No card needed, no pressure</li></ul>
+        </div>
+        <form class="form" id="trial-form" novalidate>
+          <div class="fields">
+            <label class="fld"><span>Full name</span><input name="name" type="text" autocomplete="name" placeholder="Your name" required></label>
+            <label class="fld"><span>Mobile number</span><input name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="10 digit number" required></label>
+            <label class="fld"><span>Main goal</span>
+              <select name="goal" required>
+                <option value="">Choose one</option>
+                <option>Get stronger</option>
+                <option>Lose body fat</option>
+                <option>Learn the lifts</option>
+                <option>Train for a meet</option>
+                <option>Recover from injury</option>
+              </select>
+            </label>
+            <label class="fld"><span>Preferred time</span>
+              <select name="slot" required>
+                <option value="">Choose one</option>
+                <option>Early morning, 05:00 to 08:00</option>
+                <option>Late morning, 08:00 to 12:00</option>
+                <option>Evening, 17:00 to 20:00</option>
+                <option>Night, 20:00 to 23:00</option>
+              </select>
+            </label>
+          </div>
+          <p class="form-msg" id="form-msg" role="alert"></p>
+          <button class="btn btn-ink" type="submit"><span>Request my free session</span><i><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M198,64V168a6,6,0,0,1-12,0V78.48L68.24,196.24a6,6,0,0,1-8.48-8.48L177.52,70H88a6,6,0,0,1,0-12H192A6,6,0,0,1,198,64Z"/></svg></i></button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div><p class="tag">[ Visit ]</p><address>Plot 00, Industrial Estate Road<br>Pune, Maharashtra 411000</address></div>
+        <div><p class="tag">[ Hours ]</p><p>Every day<br>05:00 to 23:00</p></div>
+        <div><p class="tag">[ Contact ]</p><p><a href="tel:+910000000000">+91 00000 00000</a><br><a href="mailto:hello@example.com">hello@example.com</a></p></div>
+        <div><p class="tag">[ Rules ]</p><p>Chalk is welcome.<br>Re-rack your plates.</p></div>
+      </div>
+      <p class="foot-mark" aria-hidden="true">IRONWORKS</p>
+      <p class="foot-note">&copy; 2026 Ironworks Strength Club. Concept design by Creator Souls for portfolio use. Business name, address and contact details are placeholders.</p>
+    </div>
+  </footer>
+
+  <a class="showcase-pill" href="/work">Concept by Creator Souls <span><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M198,64V168a6,6,0,0,1-12,0V78.48L68.24,196.24a6,6,0,0,1-8.48-8.48L177.52,70H88a6,6,0,0,1,0-12H192A6,6,0,0,1,198,64Z"/></svg></span></a>
+  <script src="app.js" defer></script>
+</body>
+</html>

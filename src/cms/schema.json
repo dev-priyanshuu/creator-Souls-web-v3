@@ -64,6 +64,10 @@
     "label": "Results That Speak for Themselves"
    },
    {
+    "id": "web",
+    "label": "Web design and development showcase"
+   },
+   {
     "id": "s08",
     "label": "Meet Our Team"
    },
@@ -136,6 +140,10 @@
     "label": "Shoots"
    },
    {
+    "id": "web",
+    "label": "Web design and development showcase"
+   },
+   {
     "id": "s05",
     "label": "Ready to create something great?"
    },
@@ -151,7 +159,7 @@
   "about": [
    {
     "id": "s01",
-    "label": "Creativity, strategy and technology \u2014 combined"
+    "label": "Creativity, strategy and technology — combined"
    },
    {
     "id": "s02",
@@ -358,7 +366,7 @@
    "label": "Hero headline (the words before the rotating word)",
    "order": 1002,
    "heading": true,
-   "help": "The last word of the headline cycles through the list in Settings \u2192 \u201cHome hero rotating words\u201d."
+   "help": "The last word of the headline cycles through the list in Settings → “Home hero rotating words”."
   },
   "home.007": {
    "page": "home",
@@ -378,7 +386,7 @@
    "page": "home",
    "section": "s01",
    "type": "text",
-   "label": "\u2197",
+   "label": "↗",
    "order": 1009
   },
   "home.010": {
@@ -392,7 +400,7 @@
    "page": "home",
    "section": "s01",
    "type": "text",
-   "label": "\u25b8",
+   "label": "▸",
    "order": 1011
   },
   "home.020": {
@@ -605,14 +613,14 @@
    "page": "home",
    "section": "s03",
    "type": "longtext",
-   "label": "From the first cut to the final line of code \u2014 [brand] covers the full",
+   "label": "From the first cut to the final line of code — [brand] covers the full",
    "order": 1054
   },
   "home.055": {
    "page": "home",
    "section": "s03",
    "type": "text",
-   "label": "\u25b6",
+   "label": "▶",
    "order": 1055
   },
   "home.056": {
@@ -640,7 +648,7 @@
    "page": "home",
    "section": "s03",
    "type": "text",
-   "label": "\u274d",
+   "label": "❍",
    "order": 1059
   },
   "home.060": {
@@ -668,7 +676,7 @@
    "page": "home",
    "section": "s03",
    "type": "text",
-   "label": "\u25c8",
+   "label": "◈",
    "order": 1063
   },
   "home.064": {
@@ -696,7 +704,7 @@
    "page": "home",
    "section": "s03",
    "type": "text",
-   "label": "\u25c9",
+   "label": "◉",
    "order": 1067
   },
   "home.068": {
@@ -724,7 +732,7 @@
    "page": "home",
    "section": "s03",
    "type": "text",
-   "label": "\u270e",
+   "label": "✎",
    "order": 1071
   },
   "home.072": {
@@ -752,7 +760,7 @@
    "page": "home",
    "section": "s03",
    "type": "text",
-   "label": "\u2737",
+   "label": "✷",
    "order": 1075
   },
   "home.076": {
@@ -780,7 +788,7 @@
    "page": "home",
    "section": "s03",
    "type": "text",
-   "label": "\u25ce",
+   "label": "◎",
    "order": 1079
   },
   "home.080": {
@@ -808,7 +816,7 @@
    "page": "home",
    "section": "s03",
    "type": "text",
-   "label": "\u2733",
+   "label": "✳",
    "order": 1083
   },
   "home.084": {
@@ -851,7 +859,7 @@
    "page": "home",
    "section": "s04",
    "type": "longtext",
-   "label": "No account-manager runaround, no template shortcuts \u2014 just fast, senio",
+   "label": "No account-manager runaround, no template shortcuts — just fast, senio",
    "order": 1089
   },
   "home.090": {
@@ -872,7 +880,7 @@
    "page": "home",
    "section": "s04",
    "type": "text",
-   "label": "\u25d0",
+   "label": "◐",
    "order": 1092
   },
   "home.093": {
@@ -900,7 +908,7 @@
    "page": "home",
    "section": "s04",
    "type": "longtext",
-   "label": "We refine until it's right \u2014 polish is part of the process, not an ups",
+   "label": "We refine until it's right — polish is part of the process, not an ups",
    "order": 1096
   },
   "home.097": {
@@ -958,7 +966,7 @@
    "page": "home",
    "section": "s05",
    "type": "longtext",
-   "label": "\u25b6",
+   "label": "▶",
    "order": 1104
   },
   "home.105": {
@@ -987,14 +995,14 @@
    "page": "home",
    "section": "s06",
    "type": "text",
-   "label": "\u2039",
+   "label": "‹",
    "order": 1108
   },
   "home.109": {
    "page": "home",
    "section": "s06",
    "type": "text",
-   "label": "\u203a",
+   "label": "›",
    "order": 1109
   },
   "home.110": {
@@ -1108,21 +1116,21 @@
    "page": "home",
    "section": "s07",
    "type": "longtext",
-   "label": "Real screenshots from creator & brand accounts we've worked with \u2014 not",
+   "label": "Real screenshots from creator & brand accounts we've worked with — not",
    "order": 1124
   },
   "home.125": {
    "page": "home",
    "section": "s07",
    "type": "text",
-   "label": "\u2039",
+   "label": "‹",
    "order": 1125
   },
   "home.126": {
    "page": "home",
    "section": "s07",
    "type": "text",
-   "label": "\u203a",
+   "label": "›",
    "order": 1126
   },
   "home.127": {
@@ -1151,7 +1159,7 @@
    "page": "home",
    "section": "s07",
    "type": "text",
-   "label": "\u2192",
+   "label": "→",
    "order": 1130
   },
   "home.131": {
@@ -1321,7 +1329,7 @@
    "page": "home",
    "section": "s08",
    "type": "text",
-   "label": "\u2014",
+   "label": "—",
    "order": 1153
   },
   "home.154": {
@@ -1335,7 +1343,7 @@
    "page": "home",
    "section": "s08",
    "type": "text",
-   "label": "\u2014",
+   "label": "—",
    "order": 1155
   },
   "home.156": {
@@ -1448,7 +1456,7 @@
    "page": "home",
    "section": "s08",
    "type": "text",
-   "label": "\u2014",
+   "label": "—",
    "order": 1171
   },
   "home.172": {
@@ -1462,7 +1470,7 @@
    "page": "home",
    "section": "s08",
    "type": "text",
-   "label": "\u2014",
+   "label": "—",
    "order": 1173
   },
   "home.174": {
@@ -1575,21 +1583,21 @@
    "page": "home",
    "section": "s09",
    "type": "text",
-   "label": "\u25b6",
+   "label": "▶",
    "order": 1189
   },
   "home.190": {
    "page": "home",
    "section": "s09",
    "type": "text",
-   "label": "\u25b6",
+   "label": "▶",
    "order": 1190
   },
   "home.191": {
    "page": "home",
    "section": "s09",
    "type": "text",
-   "label": "\u25b6",
+   "label": "▶",
    "order": 1191
   },
   "home.192": {
@@ -1603,7 +1611,7 @@
    "page": "home",
    "section": "s09",
    "type": "text",
-   "label": "\u25b8",
+   "label": "▸",
    "order": 1193
   },
   "home.194": {
@@ -1667,7 +1675,7 @@
    "page": "home",
    "section": "s10",
    "type": "longtext",
-   "label": "You get a clear timeline, deliverables and pricing \u2014 no surprises half",
+   "label": "You get a clear timeline, deliverables and pricing — no surprises half",
    "order": 1202
   },
   "home.203": {
@@ -1731,7 +1739,7 @@
    "page": "home",
    "section": "s11",
    "type": "longtext",
-   "label": "Tell us a little about your project and we'll figure it out together \u2014",
+   "label": "Tell us a little about your project and we'll figure it out together —",
    "order": 1211
   },
   "home.212": {
@@ -1797,7 +1805,7 @@
    "page": "home",
    "section": "s11",
    "type": "text",
-   "label": "Select a service\u2026",
+   "label": "Select a service…",
    "order": 1220
   },
   "home.221": {
@@ -1874,7 +1882,7 @@
    "page": "home",
    "section": "s11",
    "type": "text",
-   "label": "placeholder: Describe what you're looking for \u2014 platform, goals, timeline",
+   "label": "placeholder: Describe what you're looking for — platform, goals, timeline",
    "order": 1231,
    "group": "Image descriptions & hints"
   },
@@ -1889,14 +1897,14 @@
    "page": "home",
    "section": "s11",
    "type": "text",
-   "label": "\u2197",
+   "label": "↗",
    "order": 1233
   },
   "home.234": {
    "page": "home",
    "section": "s11",
    "type": "text",
-   "label": "\u2713",
+   "label": "✓",
    "order": 1234
   },
   "home.235": {
@@ -1945,7 +1953,7 @@
    "page": "services",
    "section": "s01",
    "type": "longtext",
-   "label": "Seven creative disciplines, one dedicated team \u2014 built to move at the ",
+   "label": "Seven creative disciplines, one dedicated team — built to move at the ",
    "order": 1004
   },
   "services.005": {
@@ -2023,14 +2031,14 @@
    "page": "services",
    "section": "s02",
    "type": "text",
-   "label": "01 \u00b7 Video",
+   "label": "01 · Video",
    "order": 1015
   },
   "services.016": {
    "page": "services",
    "section": "s02",
    "type": "text",
-   "label": "\u25b6",
+   "label": "▶",
    "order": 1016
   },
   "services.017": {
@@ -2093,7 +2101,7 @@
    "page": "services",
    "section": "s02",
    "type": "text",
-   "label": "\u2197",
+   "label": "↗",
    "order": 1025
   },
   "services.026": {
@@ -2115,14 +2123,14 @@
    "page": "services",
    "section": "s02",
    "type": "text",
-   "label": "02 \u00b7 Videography",
+   "label": "02 · Videography",
    "order": 1028
   },
   "services.029": {
    "page": "services",
    "section": "s02",
    "type": "text",
-   "label": "\u274d",
+   "label": "❍",
    "order": 1029
   },
   "services.030": {
@@ -2185,7 +2193,7 @@
    "page": "services",
    "section": "s02",
    "type": "text",
-   "label": "\u2197",
+   "label": "↗",
    "order": 1038
   },
   "services.039": {
@@ -2207,14 +2215,14 @@
    "page": "services",
    "section": "s02",
    "type": "text",
-   "label": "03 \u00b7 Web",
+   "label": "03 · Web",
    "order": 1041
   },
   "services.042": {
    "page": "services",
    "section": "s02",
    "type": "text",
-   "label": "\u25c8",
+   "label": "◈",
    "order": 1042
   },
   "services.043": {
@@ -2277,7 +2285,7 @@
    "page": "services",
    "section": "s02",
    "type": "text",
-   "label": "\u2197",
+   "label": "↗",
    "order": 1051
   },
   "services.052": {
@@ -2299,14 +2307,14 @@
    "page": "services",
    "section": "s02",
    "type": "text",
-   "label": "04 \u00b7 Social",
+   "label": "04 · Social",
    "order": 1054
   },
   "services.055": {
    "page": "services",
    "section": "s02",
    "type": "text",
-   "label": "\u25c9",
+   "label": "◉",
    "order": 1055
   },
   "services.056": {
@@ -2369,7 +2377,7 @@
    "page": "services",
    "section": "s02",
    "type": "text",
-   "label": "\u2197",
+   "label": "↗",
    "order": 1064
   },
   "services.065": {
@@ -2391,14 +2399,14 @@
    "page": "services",
    "section": "s02",
    "type": "text",
-   "label": "05 \u00b7 Design",
+   "label": "05 · Design",
    "order": 1067
   },
   "services.068": {
    "page": "services",
    "section": "s02",
    "type": "text",
-   "label": "\u270e",
+   "label": "✎",
    "order": 1068
   },
   "services.069": {
@@ -2461,7 +2469,7 @@
    "page": "services",
    "section": "s02",
    "type": "text",
-   "label": "\u2197",
+   "label": "↗",
    "order": 1077
   },
   "services.078": {
@@ -2483,14 +2491,14 @@
    "page": "services",
    "section": "s02",
    "type": "text",
-   "label": "06 \u00b7 Motion",
+   "label": "06 · Motion",
    "order": 1080
   },
   "services.081": {
    "page": "services",
    "section": "s02",
    "type": "text",
-   "label": "\u2737",
+   "label": "✷",
    "order": 1081
   },
   "services.082": {
@@ -2553,7 +2561,7 @@
    "page": "services",
    "section": "s02",
    "type": "text",
-   "label": "\u2197",
+   "label": "↗",
    "order": 1090
   },
   "services.091": {
@@ -2575,14 +2583,14 @@
    "page": "services",
    "section": "s02",
    "type": "text",
-   "label": "07 \u00b7 UGC",
+   "label": "07 · UGC",
    "order": 1093
   },
   "services.094": {
    "page": "services",
    "section": "s02",
    "type": "text",
-   "label": "\u25ce",
+   "label": "◎",
    "order": 1094
   },
   "services.095": {
@@ -2645,7 +2653,7 @@
    "page": "services",
    "section": "s02",
    "type": "text",
-   "label": "\u2197",
+   "label": "↗",
    "order": 1103
   },
   "services.104": {
@@ -2667,14 +2675,14 @@
    "page": "services",
    "section": "s02",
    "type": "text",
-   "label": "08 \u00b7 Leads",
+   "label": "08 · Leads",
    "order": 1106
   },
   "services.107": {
    "page": "services",
    "section": "s02",
    "type": "text",
-   "label": "\u2733",
+   "label": "✳",
    "order": 1107
   },
   "services.108": {
@@ -2737,7 +2745,7 @@
    "page": "services",
    "section": "s02",
    "type": "text",
-   "label": "\u2197",
+   "label": "↗",
    "order": 1116
   },
   "services.117": {
@@ -3117,7 +3125,7 @@
    "page": "services",
    "section": "s04",
    "type": "longtext",
-   "label": "From D2C startups to personal brands \u2014 if you create, sell, or grow on",
+   "label": "From D2C startups to personal brands — if you create, sell, or grow on",
    "order": 1170
   },
   "services.171": {
@@ -3461,7 +3469,7 @@
    "page": "services",
    "section": "s05",
    "type": "text",
-   "label": "You get a clear timeline, deliverables and pricing \u2014 no surprises half",
+   "label": "You get a clear timeline, deliverables and pricing — no surprises half",
    "order": 1219
   },
   "services.220": {
@@ -3545,7 +3553,7 @@
    "page": "work",
    "section": "s01",
    "type": "text",
-   "label": "Shoots, edits and creative content \u2014 delivered for brands and creators",
+   "label": "Shoots, edits and creative content — delivered for brands and creators",
    "order": 1004
   },
   "work.005": {
@@ -3704,7 +3712,7 @@
    "page": "work",
    "section": "s03",
    "type": "text",
-   "label": "Edit",
+   "label": "Edit 01: category",
    "order": 1025
   },
   "work.026": {
@@ -3734,7 +3742,7 @@
    "page": "work",
    "section": "s03",
    "type": "text",
-   "label": "Edit",
+   "label": "Edit 02: category",
    "order": 1029
   },
   "work.030": {
@@ -3756,7 +3764,7 @@
    "page": "work",
    "section": "s03",
    "type": "text",
-   "label": "Edit",
+   "label": "Edit 03: category",
    "order": 1032
   },
   "work.033": {
@@ -3786,7 +3794,7 @@
    "page": "work",
    "section": "s03",
    "type": "text",
-   "label": "Edit",
+   "label": "Edit 04: category",
    "order": 1036
   },
   "work.037": {
@@ -3808,7 +3816,7 @@
    "page": "work",
    "section": "s03",
    "type": "text",
-   "label": "Edit",
+   "label": "Edit 05: category",
    "order": 1039
   },
   "work.040": {
@@ -3838,7 +3846,7 @@
    "page": "work",
    "section": "s03",
    "type": "text",
-   "label": "Edit",
+   "label": "Edit 06: category",
    "order": 1043
   },
   "work.044": {
@@ -3868,7 +3876,7 @@
    "page": "work",
    "section": "s03",
    "type": "text",
-   "label": "Edit",
+   "label": "Edit 07: category",
    "order": 1047
   },
   "work.048": {
@@ -3898,7 +3906,7 @@
    "page": "work",
    "section": "s03",
    "type": "text",
-   "label": "Edit",
+   "label": "Edit 08: category",
    "order": 1051
   },
   "work.052": {
@@ -3928,7 +3936,7 @@
    "page": "work",
    "section": "s03",
    "type": "text",
-   "label": "Edit",
+   "label": "Edit 09: category",
    "order": 1055
   },
   "work.056": {
@@ -3958,7 +3966,7 @@
    "page": "work",
    "section": "s03",
    "type": "text",
-   "label": "Edit",
+   "label": "Edit 10: category",
    "order": 1059
   },
   "work.060": {
@@ -3988,7 +3996,7 @@
    "page": "work",
    "section": "s03",
    "type": "text",
-   "label": "Edit",
+   "label": "Edit 11: category",
    "order": 1063
   },
   "work.064": {
@@ -4018,7 +4026,7 @@
    "page": "work",
    "section": "s03",
    "type": "text",
-   "label": "Edit",
+   "label": "Edit 12: category",
    "order": 1067
   },
   "work.068": {
@@ -4048,7 +4056,7 @@
    "page": "work",
    "section": "s03",
    "type": "text",
-   "label": "Edit",
+   "label": "Edit 13: category",
    "order": 1071
   },
   "work.072": {
@@ -4078,7 +4086,7 @@
    "page": "work",
    "section": "s03",
    "type": "text",
-   "label": "Edit",
+   "label": "Edit 14: category",
    "order": 1075
   },
   "work.076": {
@@ -4108,7 +4116,7 @@
    "page": "work",
    "section": "s03",
    "type": "text",
-   "label": "Edit",
+   "label": "Edit 15: category",
    "order": 1079
   },
   "work.080": {
@@ -4138,7 +4146,7 @@
    "page": "work",
    "section": "s03",
    "type": "text",
-   "label": "Edit",
+   "label": "Edit 16: category",
    "order": 1083
   },
   "work.084": {
@@ -4168,7 +4176,7 @@
    "page": "work",
    "section": "s03",
    "type": "text",
-   "label": "Edit",
+   "label": "Edit 17: category",
    "order": 1087
   },
   "work.088": {
@@ -4198,7 +4206,7 @@
    "page": "work",
    "section": "s03",
    "type": "text",
-   "label": "Edit",
+   "label": "Edit 18: category",
    "order": 1091
   },
   "work.092": {
@@ -4228,7 +4236,7 @@
    "page": "work",
    "section": "s03",
    "type": "text",
-   "label": "Edit",
+   "label": "Edit 19: category",
    "order": 1095
   },
   "work.096": {
@@ -4258,7 +4266,7 @@
    "page": "work",
    "section": "s03",
    "type": "text",
-   "label": "Edit",
+   "label": "Edit 20: category",
    "order": 1099
   },
   "work.100": {
@@ -4288,7 +4296,7 @@
    "page": "work",
    "section": "s03",
    "type": "text",
-   "label": "Edit",
+   "label": "Edit 21: category",
    "order": 1103
   },
   "work.104": {
@@ -4310,315 +4318,8 @@
    "page": "work",
    "section": "s03",
    "type": "text",
-   "label": "Edit",
+   "label": "Edit 22: category",
    "order": 1106
-  },
-  "work.107": {
-   "page": "work",
-   "section": "s03",
-   "type": "text",
-   "label": "Before & After",
-   "order": 1107
-  },
-  "work.108": {
-   "page": "work",
-   "section": "s03",
-   "type": "text",
-   "label": "YouTube video ID: 7h3WZ7RAiWI",
-   "order": 1108,
-   "group": "Embedded videos"
-  },
-  "work.109": {
-   "page": "work",
-   "section": "s03",
-   "type": "image",
-   "label": "Image: hqdefault-7baf3b.jpg",
-   "order": 1109
-  },
-  "work.110": {
-   "page": "work",
-   "section": "s03",
-   "type": "text",
-   "label": "alt: Before/After video thumbnail",
-   "order": 1110,
-   "group": "Image descriptions & hints"
-  },
-  "work.111": {
-   "page": "work",
-   "section": "s03",
-   "type": "text",
-   "label": "Before/After",
-   "order": 1111
-  },
-  "work.112": {
-   "page": "work",
-   "section": "s03",
-   "type": "text",
-   "label": "YouTube video ID: hW_pfEaaAss",
-   "order": 1112,
-   "group": "Embedded videos"
-  },
-  "work.113": {
-   "page": "work",
-   "section": "s03",
-   "type": "image",
-   "label": "Image: hqdefault-c3576b.jpg",
-   "order": 1113
-  },
-  "work.114": {
-   "page": "work",
-   "section": "s03",
-   "type": "text",
-   "label": "alt: Before/After video thumbnail",
-   "order": 1114,
-   "group": "Image descriptions & hints"
-  },
-  "work.115": {
-   "page": "work",
-   "section": "s03",
-   "type": "text",
-   "label": "Before/After",
-   "order": 1115
-  },
-  "work.116": {
-   "page": "work",
-   "section": "s03",
-   "type": "text",
-   "label": "YouTube video ID: ycpC2I-mSfc",
-   "order": 1116,
-   "group": "Embedded videos"
-  },
-  "work.117": {
-   "page": "work",
-   "section": "s03",
-   "type": "image",
-   "label": "Image: hqdefault-9841f6.jpg",
-   "order": 1117
-  },
-  "work.118": {
-   "page": "work",
-   "section": "s03",
-   "type": "text",
-   "label": "alt: Before/After video thumbnail",
-   "order": 1118,
-   "group": "Image descriptions & hints"
-  },
-  "work.119": {
-   "page": "work",
-   "section": "s03",
-   "type": "text",
-   "label": "Before/After",
-   "order": 1119
-  },
-  "work.120": {
-   "page": "work",
-   "section": "s03",
-   "type": "text",
-   "label": "YouTube video ID: saDz8L0jtAE",
-   "order": 1120,
-   "group": "Embedded videos"
-  },
-  "work.121": {
-   "page": "work",
-   "section": "s03",
-   "type": "image",
-   "label": "Image: hqdefault-bb0e5c.jpg",
-   "order": 1121
-  },
-  "work.122": {
-   "page": "work",
-   "section": "s03",
-   "type": "text",
-   "label": "alt: Before/After video thumbnail",
-   "order": 1122,
-   "group": "Image descriptions & hints"
-  },
-  "work.123": {
-   "page": "work",
-   "section": "s03",
-   "type": "text",
-   "label": "Before/After",
-   "order": 1123
-  },
-  "work.124": {
-   "page": "work",
-   "section": "s03",
-   "type": "text",
-   "label": "YouTube video ID: kJf6wjQG5Vc",
-   "order": 1124,
-   "group": "Embedded videos"
-  },
-  "work.125": {
-   "page": "work",
-   "section": "s03",
-   "type": "image",
-   "label": "Image: hqdefault-fabb32.jpg",
-   "order": 1125
-  },
-  "work.126": {
-   "page": "work",
-   "section": "s03",
-   "type": "text",
-   "label": "alt: Before/After video thumbnail",
-   "order": 1126,
-   "group": "Image descriptions & hints"
-  },
-  "work.127": {
-   "page": "work",
-   "section": "s03",
-   "type": "text",
-   "label": "Before/After",
-   "order": 1127
-  },
-  "work.128": {
-   "page": "work",
-   "section": "s03",
-   "type": "text",
-   "label": "YouTube video ID: 8bjNhSQnXgQ",
-   "order": 1128,
-   "group": "Embedded videos"
-  },
-  "work.129": {
-   "page": "work",
-   "section": "s03",
-   "type": "image",
-   "label": "Image: hqdefault-cb1fc2.jpg",
-   "order": 1129
-  },
-  "work.130": {
-   "page": "work",
-   "section": "s03",
-   "type": "text",
-   "label": "alt: Before/After video thumbnail",
-   "order": 1130,
-   "group": "Image descriptions & hints"
-  },
-  "work.131": {
-   "page": "work",
-   "section": "s03",
-   "type": "text",
-   "label": "Before/After",
-   "order": 1131
-  },
-  "work.132": {
-   "page": "work",
-   "section": "s03",
-   "type": "text",
-   "label": "YouTube video ID: xHBt5c9qXrc",
-   "order": 1132,
-   "group": "Embedded videos"
-  },
-  "work.133": {
-   "page": "work",
-   "section": "s03",
-   "type": "image",
-   "label": "Image: hqdefault-d4200a.jpg",
-   "order": 1133
-  },
-  "work.134": {
-   "page": "work",
-   "section": "s03",
-   "type": "text",
-   "label": "alt: Before/After video thumbnail",
-   "order": 1134,
-   "group": "Image descriptions & hints"
-  },
-  "work.135": {
-   "page": "work",
-   "section": "s03",
-   "type": "text",
-   "label": "Before/After",
-   "order": 1135
-  },
-  "work.136": {
-   "page": "work",
-   "section": "s03",
-   "type": "text",
-   "label": "YouTube video ID: n7Pll-85PQc",
-   "order": 1136,
-   "group": "Embedded videos"
-  },
-  "work.137": {
-   "page": "work",
-   "section": "s03",
-   "type": "image",
-   "label": "Image: hqdefault-5764c4.jpg",
-   "order": 1137
-  },
-  "work.138": {
-   "page": "work",
-   "section": "s03",
-   "type": "text",
-   "label": "alt: Before/After video thumbnail",
-   "order": 1138,
-   "group": "Image descriptions & hints"
-  },
-  "work.139": {
-   "page": "work",
-   "section": "s03",
-   "type": "text",
-   "label": "Before/After",
-   "order": 1139
-  },
-  "work.140": {
-   "page": "work",
-   "section": "s03",
-   "type": "text",
-   "label": "YouTube video ID: jT3h0XWeNE4",
-   "order": 1140,
-   "group": "Embedded videos"
-  },
-  "work.141": {
-   "page": "work",
-   "section": "s03",
-   "type": "image",
-   "label": "Image: hqdefault-398b2c.jpg",
-   "order": 1141
-  },
-  "work.142": {
-   "page": "work",
-   "section": "s03",
-   "type": "text",
-   "label": "alt: Before/After video thumbnail",
-   "order": 1142,
-   "group": "Image descriptions & hints"
-  },
-  "work.143": {
-   "page": "work",
-   "section": "s03",
-   "type": "text",
-   "label": "Before/After",
-   "order": 1143
-  },
-  "work.144": {
-   "page": "work",
-   "section": "s03",
-   "type": "text",
-   "label": "YouTube video ID: aYYxasS72Rg",
-   "order": 1144,
-   "group": "Embedded videos"
-  },
-  "work.145": {
-   "page": "work",
-   "section": "s03",
-   "type": "image",
-   "label": "Image: hqdefault-fd329e.jpg",
-   "order": 1145
-  },
-  "work.146": {
-   "page": "work",
-   "section": "s03",
-   "type": "text",
-   "label": "alt: Before/After video thumbnail",
-   "order": 1146,
-   "group": "Image descriptions & hints"
-  },
-  "work.147": {
-   "page": "work",
-   "section": "s03",
-   "type": "text",
-   "label": "Before/After",
-   "order": 1147
   },
   "work.148": {
    "page": "work",
@@ -5167,7 +4868,7 @@
    "page": "work",
    "section": "s05",
    "type": "text",
-   "label": "Tell us about your project \u2014 we'll handle the rest.",
+   "label": "Tell us about your project — we'll handle the rest.",
    "order": 1221
   },
   "work.222": {
@@ -5181,14 +4882,14 @@
    "page": "work",
    "section": "s05",
    "type": "text",
-   "label": "\u2197",
+   "label": "↗",
    "order": 1223
   },
   "work.224": {
    "page": "work",
    "section": "s05",
    "type": "url",
-   "label": "Link: WhatsApp Us \u25b8",
+   "label": "Link: WhatsApp Us ▸",
    "order": 1224,
    "group": "Links"
   },
@@ -5203,7 +4904,7 @@
    "page": "work",
    "section": "s05",
    "type": "text",
-   "label": "\u25b8",
+   "label": "▸",
    "order": 1226
   },
   "work.meta.title": {
@@ -5231,7 +4932,7 @@
    "page": "about",
    "section": "s01",
    "type": "text",
-   "label": "Creativity, strategy and technology \u2014 combined",
+   "label": "Creativity, strategy and technology — combined",
    "order": 1002
   },
   "about.003": {
@@ -5301,7 +5002,7 @@
    "page": "about",
    "section": "s02",
    "type": "text",
-   "label": "No templated shortcuts \u2014 every deliverable is built for the brand it's",
+   "label": "No templated shortcuts — every deliverable is built for the brand it's",
    "order": 1012
   },
   "about.013": {
@@ -5373,7 +5074,7 @@
    "page": "about",
    "section": "s03",
    "type": "text",
-   "label": "\u2014",
+   "label": "—",
    "order": 1022
   },
   "about.023": {
@@ -5387,7 +5088,7 @@
    "page": "about",
    "section": "s03",
    "type": "text",
-   "label": "\u2014",
+   "label": "—",
    "order": 1024
   },
   "about.025": {
@@ -5500,7 +5201,7 @@
    "page": "about",
    "section": "s03",
    "type": "text",
-   "label": "\u2014",
+   "label": "—",
    "order": 1040
   },
   "about.041": {
@@ -5514,7 +5215,7 @@
    "page": "about",
    "section": "s03",
    "type": "text",
-   "label": "\u2014",
+   "label": "—",
    "order": 1042
   },
   "about.043": {
@@ -5803,7 +5504,7 @@
    "page": "blog",
    "section": "s02",
    "type": "text",
-   "label": "\u00b7",
+   "label": "·",
    "order": 1010
   },
   "blog.011": {
@@ -5824,7 +5525,7 @@
    "page": "blog",
    "section": "s02",
    "type": "text",
-   "label": " By [brand] Team \u00b7 Updated Aug 2026",
+   "label": " By [brand] Team · Updated Aug 2026",
    "order": 1013
   },
   "blog.014": {
@@ -5901,7 +5602,7 @@
    "page": "blog",
    "section": "s03",
    "type": "text",
-   "label": "placeholder: Search articles\u2026",
+   "label": "placeholder: Search articles…",
    "order": 1024,
    "group": "Image descriptions & hints"
   },
@@ -5938,7 +5639,7 @@
    "page": "blog",
    "section": "s03",
    "type": "longtext",
-   "label": "A slow, outdated, or confusing website doesn't just cost you leads \u2014 i",
+   "label": "A slow, outdated, or confusing website doesn't just cost you leads — i",
    "order": 1029
   },
   "blog.030": {
@@ -5952,7 +5653,7 @@
    "page": "blog",
    "section": "s03",
    "type": "text",
-   "label": "\u00b7",
+   "label": "·",
    "order": 1031
   },
   "blog.032": {
@@ -5995,7 +5696,7 @@
    "page": "blog",
    "section": "s03",
    "type": "longtext",
-   "label": "Growing a social media account from scratch isn't luck \u2014 it's a repeat",
+   "label": "Growing a social media account from scratch isn't luck — it's a repeat",
    "order": 1037
   },
   "blog.038": {
@@ -6009,7 +5710,7 @@
    "page": "blog",
    "section": "s03",
    "type": "text",
-   "label": "\u00b7",
+   "label": "·",
    "order": 1039
   },
   "blog.040": {
@@ -6066,7 +5767,7 @@
    "page": "blog",
    "section": "s03",
    "type": "text",
-   "label": "\u00b7",
+   "label": "·",
    "order": 1047
   },
   "blog.048": {
@@ -6109,7 +5810,7 @@
    "page": "blog",
    "section": "s03",
    "type": "longtext",
-   "label": "Static content is forgettable. Motion graphics \u2014 logo reveals, animate",
+   "label": "Static content is forgettable. Motion graphics — logo reveals, animate",
    "order": 1053
   },
   "blog.054": {
@@ -6123,7 +5824,7 @@
    "page": "blog",
    "section": "s03",
    "type": "text",
-   "label": "\u00b7",
+   "label": "·",
    "order": 1055
   },
   "blog.056": {
@@ -6180,7 +5881,7 @@
    "page": "blog",
    "section": "s03",
    "type": "text",
-   "label": "\u00b7",
+   "label": "·",
    "order": 1063
   },
   "blog.064": {
@@ -6223,7 +5924,7 @@
    "page": "blog",
    "section": "s03",
    "type": "longtext",
-   "label": "Most businesses don't have a lead problem \u2014 they have a system problem",
+   "label": "Most businesses don't have a lead problem — they have a system problem",
    "order": 1069
   },
   "blog.070": {
@@ -6237,7 +5938,7 @@
    "page": "blog",
    "section": "s03",
    "type": "text",
-   "label": "\u00b7",
+   "label": "·",
    "order": 1071
   },
   "blog.072": {
@@ -6294,7 +5995,7 @@
    "page": "blog",
    "section": "s03",
    "type": "text",
-   "label": "\u00b7",
+   "label": "·",
    "order": 1079
   },
   "blog.080": {
@@ -6351,7 +6052,7 @@
    "page": "blog",
    "section": "s03",
    "type": "text",
-   "label": "\u00b7",
+   "label": "·",
    "order": 1087
   },
   "blog.088": {
@@ -6394,7 +6095,7 @@
    "page": "blog",
    "section": "s03",
    "type": "longtext",
-   "label": "The most efficient brands don't film more \u2014 they edit smarter. A singl",
+   "label": "The most efficient brands don't film more — they edit smarter. A singl",
    "order": 1093
   },
   "blog.094": {
@@ -6408,7 +6109,7 @@
    "page": "blog",
    "section": "s03",
    "type": "text",
-   "label": "\u00b7",
+   "label": "·",
    "order": 1095
   },
   "blog.096": {
@@ -6465,7 +6166,7 @@
    "page": "blog",
    "section": "s03",
    "type": "text",
-   "label": "\u00b7",
+   "label": "·",
    "order": 1103
   },
   "blog.104": {
@@ -6515,7 +6216,7 @@
    "page": "blog",
    "section": "s03",
    "type": "text",
-   "label": "\u00b7",
+   "label": "·",
    "order": 1110
   },
   "blog.111": {
@@ -6565,7 +6266,7 @@
    "page": "blog",
    "section": "s03",
    "type": "text",
-   "label": "\u00b7",
+   "label": "·",
    "order": 1117
   },
   "blog.118": {
@@ -6615,7 +6316,7 @@
    "page": "blog",
    "section": "s03",
    "type": "text",
-   "label": "\u00b7",
+   "label": "·",
    "order": 1124
   },
   "blog.125": {
@@ -6651,7 +6352,7 @@
    "page": "blog",
    "section": "s03",
    "type": "longtext",
-   "label": "Bad UGC briefs produce content that feels scripted and stiff \u2014 which d",
+   "label": "Bad UGC briefs produce content that feels scripted and stiff — which d",
    "order": 1129
   },
   "blog.130": {
@@ -6665,7 +6366,7 @@
    "page": "blog",
    "section": "s03",
    "type": "text",
-   "label": "\u00b7",
+   "label": "·",
    "order": 1131
   },
   "blog.132": {
@@ -6715,7 +6416,7 @@
    "page": "blog",
    "section": "s03",
    "type": "text",
-   "label": "\u00b7",
+   "label": "·",
    "order": 1138
   },
   "blog.139": {
@@ -6751,7 +6452,7 @@
    "page": "blog",
    "section": "s03",
    "type": "longtext",
-   "label": "Most content burnout doesn't come from filming too much \u2014 it comes fro",
+   "label": "Most content burnout doesn't come from filming too much — it comes fro",
    "order": 1143
   },
   "blog.144": {
@@ -6765,7 +6466,7 @@
    "page": "blog",
    "section": "s03",
    "type": "text",
-   "label": "\u00b7",
+   "label": "·",
    "order": 1145
   },
   "blog.146": {
@@ -6801,7 +6502,7 @@
    "page": "blog",
    "section": "s03",
    "type": "longtext",
-   "label": "The wrong agency doesn't just waste your budget \u2014 it wastes months you",
+   "label": "The wrong agency doesn't just waste your budget — it wastes months you",
    "order": 1150
   },
   "blog.151": {
@@ -6815,7 +6516,7 @@
    "page": "blog",
    "section": "s03",
    "type": "text",
-   "label": "\u00b7",
+   "label": "·",
    "order": 1152
   },
   "blog.153": {
@@ -6865,7 +6566,7 @@
    "page": "blog",
    "section": "s03",
    "type": "text",
-   "label": "\u00b7",
+   "label": "·",
    "order": 1159
   },
   "blog.160": {
@@ -6893,7 +6594,7 @@
    "page": "blog",
    "section": "s03",
    "type": "text",
-   "label": "\u2193",
+   "label": "↓",
    "order": 1163
   },
   "blog.164": {
@@ -6998,14 +6699,14 @@
    "page": "blog",
    "section": "s03",
    "type": "longtext",
-   "label": "One practical email a month \u2014 no fluff, no spam. Real tactics on video",
+   "label": "One practical email a month — no fluff, no spam. Real tactics on video",
    "order": 1178
   },
   "blog.179": {
    "page": "blog",
    "section": "s03",
    "type": "text",
-   "label": "\u2713 Thanks! Please check your inbox to confirm.",
+   "label": "✓ Thanks! Please check your inbox to confirm.",
    "order": 1179
   },
   "blog.180": {
@@ -7027,7 +6728,7 @@
    "page": "blog",
    "section": "s03",
    "type": "text",
-   "label": "\u2197",
+   "label": "↗",
    "order": 1182
   },
   "blog.183": {
@@ -7111,7 +6812,7 @@
    "page": "contact",
    "section": "s01",
    "type": "text",
-   "label": "Send your project brief, files or questions \u2014 we reply within one busi",
+   "label": "Send your project brief, files or questions — we reply within one busi",
    "order": 1009
   },
   "contact.010": {
@@ -7139,7 +6840,7 @@
    "page": "contact",
    "section": "s01",
    "type": "longtext",
-   "label": "Based in Delhi, India \u00b7 Working with clients worldwide",
+   "label": "Based in Delhi, India · Working with clients worldwide",
    "order": 1013
   },
   "contact.014": {
@@ -7174,7 +6875,7 @@
    "page": "contact",
    "section": "s03",
    "type": "url",
-   "label": "Link: Chat on WhatsApp +91 00000 00000 \u2014 faste",
+   "label": "Link: Chat on WhatsApp +91 00000 00000 — faste",
    "order": 1018,
    "group": "Links"
   },
@@ -7189,7 +6890,7 @@
    "page": "contact",
    "section": "s03",
    "type": "text",
-   "label": "+91 00000 00000 \u2014 fastest response",
+   "label": "+91 00000 00000 — fastest response",
    "order": 1020
   },
   "contact.021": {
@@ -7305,7 +7006,7 @@
    "page": "contact",
    "section": "s03",
    "type": "text",
-   "label": "Select a service\u2026",
+   "label": "Select a service…",
    "order": 1036
   },
   "contact.037": {
@@ -7396,35 +7097,35 @@
    "page": "contact",
    "section": "s03",
    "type": "text",
-   "label": "Under \u20b910,000",
+   "label": "Under ₹10,000",
    "order": 1049
   },
   "contact.050": {
    "page": "contact",
    "section": "s03",
    "type": "text",
-   "label": "\u20b910,000 \u2013 \u20b925,000",
+   "label": "₹10,000 – ₹25,000",
    "order": 1050
   },
   "contact.051": {
    "page": "contact",
    "section": "s03",
    "type": "text",
-   "label": "\u20b925,000 \u2013 \u20b950,000",
+   "label": "₹25,000 – ₹50,000",
    "order": 1051
   },
   "contact.052": {
    "page": "contact",
    "section": "s03",
    "type": "text",
-   "label": "\u20b950,000 \u2013 \u20b91,00,000",
+   "label": "₹50,000 – ₹1,00,000",
    "order": 1052
   },
   "contact.053": {
    "page": "contact",
    "section": "s03",
    "type": "text",
-   "label": "\u20b91,00,000+",
+   "label": "₹1,00,000+",
    "order": 1053
   },
   "contact.054": {
@@ -7438,7 +7139,7 @@
    "page": "contact",
    "section": "s03",
    "type": "text",
-   "label": "placeholder: Describe what you're looking for \u2014 platform, goals, timeline",
+   "label": "placeholder: Describe what you're looking for — platform, goals, timeline",
    "order": 1055,
    "group": "Image descriptions & hints"
   },
@@ -7453,14 +7154,14 @@
    "page": "contact",
    "section": "s03",
    "type": "text",
-   "label": "\u2197",
+   "label": "↗",
    "order": 1057
   },
   "contact.058": {
    "page": "contact",
    "section": "s03",
    "type": "text",
-   "label": "\u2713",
+   "label": "✓",
    "order": 1058
   },
   "contact.059": {
@@ -7488,7 +7189,7 @@
    "page": "contact",
    "section": "s05",
    "type": "longtext",
-   "label": "Become a part of the [brand] community \u2014 get early access to opportuni",
+   "label": "Become a part of the [brand] community — get early access to opportuni",
    "order": 1062
   },
   "contact.063": {
@@ -7547,7 +7248,7 @@
    "page": "contact",
    "section": "s05",
    "type": "text",
-   "label": "Select an area\u2026",
+   "label": "Select an area…",
    "order": 1070
   },
   "contact.071": {
@@ -7639,14 +7340,14 @@
    "page": "contact",
    "section": "s05",
    "type": "text",
-   "label": "\u2197",
+   "label": "↗",
    "order": 1083
   },
   "contact.084": {
    "page": "contact",
    "section": "s05",
    "type": "text",
-   "label": "\u2713",
+   "label": "✓",
    "order": 1084
   },
   "contact.085": {
@@ -7697,14 +7398,14 @@
    "page": "layout",
    "section": "s01",
    "type": "text",
-   "label": "\u2197",
+   "label": "↗",
    "order": 1004
   },
   "layout.005": {
    "page": "layout",
    "section": "s01",
    "type": "text",
-   "label": "\u2630",
+   "label": "☰",
    "order": 1005
   },
   "layout.006": {
@@ -7853,7 +7554,7 @@
    "page": "layout",
    "section": "s03",
    "type": "text",
-   "label": "\u00a9 2026 [brand]. All rights reserved.",
+   "label": "© 2026 [brand]. All rights reserved.",
    "order": 1026
   },
   "layout.nav.home": {
@@ -8169,7 +7870,7 @@
    "page": "home",
    "section": "s08",
    "type": "text",
-   "label": "Person 3: \u2014",
+   "label": "Person 3: —",
    "order": 2171
   },
   "home.team.3.05": {
@@ -8183,7 +7884,7 @@
    "page": "home",
    "section": "s08",
    "type": "text",
-   "label": "Person 3: \u2014",
+   "label": "Person 3: —",
    "order": 2173
   },
   "home.team.3.07": {
@@ -8296,7 +7997,7 @@
    "page": "about",
    "section": "s03",
    "type": "text",
-   "label": "Person 3: \u2014",
+   "label": "Person 3: —",
    "order": 2040
   },
   "about.team.3.05": {
@@ -8310,7 +8011,7 @@
    "page": "about",
    "section": "s03",
    "type": "text",
-   "label": "Person 3: \u2014",
+   "label": "Person 3: —",
    "order": 2042
   },
   "about.team.3.07": {
@@ -8418,6 +8119,409 @@
     }
    ],
    "help": "Choose how many people appear. To fill in each person, open the Home or About page and click their photo or text."
+  },
+  "work.web.num": {
+   "page": "work",
+   "section": "web",
+   "type": "text",
+   "label": "Section number",
+   "order": 1300
+  },
+  "work.web.title": {
+   "page": "work",
+   "section": "web",
+   "type": "text",
+   "label": "Section title",
+   "order": 1301
+  },
+  "work.web.desc": {
+   "page": "work",
+   "section": "web",
+   "type": "longtext",
+   "label": "Section intro",
+   "order": 1302
+  },
+  "work.web.note": {
+   "page": "work",
+   "section": "web",
+   "type": "longtext",
+   "label": "Small note under the cards",
+   "order": 1303
+  },
+  "work.web.cta": {
+   "page": "work",
+   "section": "web",
+   "type": "text",
+   "label": "Card button text",
+   "order": 1304
+  },
+  "work.web.s1.image": {
+   "page": "work",
+   "section": "web",
+   "type": "image",
+   "label": "S1: preview image",
+   "order": 1305
+  },
+  "work.web.s1.kind": {
+   "page": "work",
+   "section": "web",
+   "type": "text",
+   "label": "S1: type of website",
+   "order": 1306
+  },
+  "work.web.s1.title": {
+   "page": "work",
+   "section": "web",
+   "type": "text",
+   "label": "S1: name",
+   "order": 1307
+  },
+  "work.web.s1.desc": {
+   "page": "work",
+   "section": "web",
+   "type": "longtext",
+   "label": "S1: description",
+   "order": 1308
+  },
+  "work.web.s1.tags": {
+   "page": "work",
+   "section": "web",
+   "type": "text",
+   "label": "S1: highlights (separate with a dot)",
+   "order": 1309
+  },
+  "work.web.s1.link": {
+   "page": "work",
+   "section": "web",
+   "type": "url",
+   "label": "S1: link to the website",
+   "order": 1310,
+   "group": "Links"
+  },
+  "work.web.s2.image": {
+   "page": "work",
+   "section": "web",
+   "type": "image",
+   "label": "S2: preview image",
+   "order": 1311
+  },
+  "work.web.s2.kind": {
+   "page": "work",
+   "section": "web",
+   "type": "text",
+   "label": "S2: type of website",
+   "order": 1312
+  },
+  "work.web.s2.title": {
+   "page": "work",
+   "section": "web",
+   "type": "text",
+   "label": "S2: name",
+   "order": 1313
+  },
+  "work.web.s2.desc": {
+   "page": "work",
+   "section": "web",
+   "type": "longtext",
+   "label": "S2: description",
+   "order": 1314
+  },
+  "work.web.s2.tags": {
+   "page": "work",
+   "section": "web",
+   "type": "text",
+   "label": "S2: highlights (separate with a dot)",
+   "order": 1315
+  },
+  "work.web.s2.link": {
+   "page": "work",
+   "section": "web",
+   "type": "url",
+   "label": "S2: link to the website",
+   "order": 1316,
+   "group": "Links"
+  },
+  "work.web.s3.image": {
+   "page": "work",
+   "section": "web",
+   "type": "image",
+   "label": "S3: preview image",
+   "order": 1317
+  },
+  "work.web.s3.kind": {
+   "page": "work",
+   "section": "web",
+   "type": "text",
+   "label": "S3: type of website",
+   "order": 1318
+  },
+  "work.web.s3.title": {
+   "page": "work",
+   "section": "web",
+   "type": "text",
+   "label": "S3: name",
+   "order": 1319
+  },
+  "work.web.s3.desc": {
+   "page": "work",
+   "section": "web",
+   "type": "longtext",
+   "label": "S3: description",
+   "order": 1320
+  },
+  "work.web.s3.tags": {
+   "page": "work",
+   "section": "web",
+   "type": "text",
+   "label": "S3: highlights (separate with a dot)",
+   "order": 1321
+  },
+  "work.web.s3.link": {
+   "page": "work",
+   "section": "web",
+   "type": "url",
+   "label": "S3: link to the website",
+   "order": 1322,
+   "group": "Links"
+  },
+  "work.web.s4.image": {
+   "page": "work",
+   "section": "web",
+   "type": "image",
+   "label": "S4: preview image",
+   "order": 1323
+  },
+  "work.web.s4.kind": {
+   "page": "work",
+   "section": "web",
+   "type": "text",
+   "label": "S4: type of website",
+   "order": 1324
+  },
+  "work.web.s4.title": {
+   "page": "work",
+   "section": "web",
+   "type": "text",
+   "label": "S4: name",
+   "order": 1325
+  },
+  "work.web.s4.desc": {
+   "page": "work",
+   "section": "web",
+   "type": "longtext",
+   "label": "S4: description",
+   "order": 1326
+  },
+  "work.web.s4.tags": {
+   "page": "work",
+   "section": "web",
+   "type": "text",
+   "label": "S4: highlights (separate with a dot)",
+   "order": 1327
+  },
+  "work.web.s4.link": {
+   "page": "work",
+   "section": "web",
+   "type": "url",
+   "label": "S4: link to the website",
+   "order": 1328,
+   "group": "Links"
+  },
+  "home.web.eyebrow": {
+   "page": "home",
+   "section": "web",
+   "type": "text",
+   "label": "Small label",
+   "order": 3000
+  },
+  "home.web.title": {
+   "page": "home",
+   "section": "web",
+   "type": "text",
+   "label": "Title",
+   "order": 3001
+  },
+  "home.web.desc": {
+   "page": "home",
+   "section": "web",
+   "type": "longtext",
+   "label": "Intro",
+   "order": 3002
+  },
+  "home.web.cta": {
+   "page": "home",
+   "section": "web",
+   "type": "text",
+   "label": "Button text",
+   "order": 3003
+  },
+  "work.edit.e01.title": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Edit 01: title",
+   "order": 4000
+  },
+  "work.edit.e02.title": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Edit 02: title",
+   "order": 4001
+  },
+  "work.edit.e03.title": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Edit 03: title",
+   "order": 4002
+  },
+  "work.edit.e04.title": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Edit 04: title",
+   "order": 4003
+  },
+  "work.edit.e05.title": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Edit 05: title",
+   "order": 4004
+  },
+  "work.edit.e06.title": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Edit 06: title",
+   "order": 4005
+  },
+  "work.edit.e07.title": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Edit 07: title",
+   "order": 4006
+  },
+  "work.edit.e08.title": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Edit 08: title",
+   "order": 4007
+  },
+  "work.edit.e09.title": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Edit 09: title",
+   "order": 4008
+  },
+  "work.edit.e10.title": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Edit 10: title",
+   "order": 4009
+  },
+  "work.edit.e11.title": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Edit 11: title",
+   "order": 4010
+  },
+  "work.edit.e12.title": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Edit 12: title",
+   "order": 4011
+  },
+  "work.edit.e13.title": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Edit 13: title",
+   "order": 4012
+  },
+  "work.edit.e14.title": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Edit 14: title",
+   "order": 4013
+  },
+  "work.edit.e15.title": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Edit 15: title",
+   "order": 4014
+  },
+  "work.edit.e16.title": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Edit 16: title",
+   "order": 4015
+  },
+  "work.edit.e17.title": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Edit 17: title",
+   "order": 4016
+  },
+  "work.edit.e18.title": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Edit 18: title",
+   "order": 4017
+  },
+  "work.edit.e19.title": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Edit 19: title",
+   "order": 4018
+  },
+  "work.edit.e20.title": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Edit 20: title",
+   "order": 4019
+  },
+  "work.edit.e21.title": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Edit 21: title",
+   "order": 4020
+  },
+  "work.edit.e22.title": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Edit 22: title",
+   "order": 4021
+  },
+  "work.edit.blurb": {
+   "page": "work",
+   "section": "s03",
+   "type": "longtext",
+   "label": "Reel viewer: text under each title",
+   "order": 4100
+  },
+  "work.edit.cta": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Reel viewer: link text",
+   "order": 4101
   }
  }
 }

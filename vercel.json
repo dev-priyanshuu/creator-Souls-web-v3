@@ -1,3 +1,7 @@
 {
-  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+  "redirects": [{ "source": "/showcase/:slug", "destination": "/showcase/:slug/", "permanent": false }],
+  "rewrites": [
+    { "source": "/showcase/:slug/", "destination": "/showcase/:slug/index.html" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
 }

@@ -259,6 +259,8 @@ app.use('/uploads', express.static(UPLOADS, {
 }));
 
 if (fs.existsSync(DIST)) {
+  // the concept websites are plain folders with their own index.html
+  app.use('/showcase', express.static(path.join(DIST, 'showcase'), { index: 'index.html', maxAge: '1h' }));
   app.use(express.static(DIST, { index: false, maxAge: '1h' }));
   app.get('*', (req, res) => { res.set('Cache-Control', 'no-cache'); res.sendFile(path.join(DIST, 'index.html')); });
 } else {

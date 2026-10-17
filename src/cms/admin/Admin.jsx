@@ -357,6 +357,8 @@ function Workspace({ onLogout }) {
   const [picked, setPicked] = useState(null);
   const [picker, setPicker] = useState(null);
   const [saving, setSaving] = useState(false);
+  const [loadError, setLoadError] = useState('');
+  const [reload, setReload] = useState(0);
   const [toast, setToast] = useState('');
   const [phone, setPhone] = useState(false);
   const [themePage, setThemePage] = useState('home');
@@ -365,8 +367,9 @@ function Workspace({ onLogout }) {
   const frame = useRef(null);
 
   useEffect(() => {
-    api.content().then((d) => setOverrides(d.overrides || {})).catch((e) => (e instanceof AuthError ? onLogout() : setToast(e.message)));
-  }, [onLogout]);
+    setLoadError('');
+    api.content().then((d) => setOverrides(d.overrides || {})).catch((e) => (e instanceof AuthError ? onLogout() : setLoadError(e.message || 'Could not load the content.')));
+  }, [onLogout, reload]);
   useEffect(() => { try { localStorage.setItem('cms-view', view); } catch { /* ignore */ } setPicked(null); }, [view]);
 
   const effective = useMemo(() => {
@@ -435,6 +438,19 @@ function Workspace({ onLogout }) {
     return (page, section) => all.filter(([k, f]) => f.page === page && f.section === section && !hiddenField(k)).sort((a, b) => a[1].order - b[1].order).map(([k]) => k);
   }, []);
 
+  if (!overrides && loadError) {
+    return (
+      <div className="cms-login">
+        <div className="cms-card">
+          <h1>Could not open the admin</h1>
+          <div className="cms-err">{loadError}</div>
+          <p>Fix this in your hosting settings, then try again.</p>
+          <button className="cms-btn primary" onClick={() => setReload((n) => n + 1)}>Try again</button>
+          <button className="cms-btn" onClick={onLogout}>Sign out</button>
+        </div>
+      </div>
+    );
+  }
   if (!overrides) return <div className="cms-loading">Loading…</div>;
 
   const advField = (k) => (
