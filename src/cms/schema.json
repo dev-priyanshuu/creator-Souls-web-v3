@@ -1,0 +1,8147 @@
+{
+ "pages": [
+  {
+   "id": "home",
+   "label": "Home"
+  },
+  {
+   "id": "services",
+   "label": "Services"
+  },
+  {
+   "id": "work",
+   "label": "Work"
+  },
+  {
+   "id": "about",
+   "label": "About Us"
+  },
+  {
+   "id": "blog",
+   "label": "Blog"
+  },
+  {
+   "id": "contact",
+   "label": "Contact"
+  },
+  {
+   "id": "layout",
+   "label": "Header & Footer"
+  },
+  {
+   "id": "site",
+   "label": "Settings"
+  }
+ ],
+ "sections": {
+  "home": [
+   {
+    "id": "s01",
+    "label": "Building Brands That Actually Grow"
+   },
+   {
+    "id": "s02",
+    "label": "250+"
+   },
+   {
+    "id": "s03",
+    "label": "One agency, every creative discipline"
+   },
+   {
+    "id": "s04",
+    "label": "Built to feel like an in-house team"
+   },
+   {
+    "id": "s05",
+    "label": "See our edit style in motion"
+   },
+   {
+    "id": "s06",
+    "label": "What clients say"
+   },
+   {
+    "id": "s07",
+    "label": "Results That Speak for Themselves"
+   },
+   {
+    "id": "s08",
+    "label": "Meet Our Founders"
+   },
+   {
+    "id": "s09",
+    "label": "A Glimpse of Craft"
+   },
+   {
+    "id": "s10",
+    "label": "From brief to delivery"
+   },
+   {
+    "id": "s11",
+    "label": "Not sure what you need?"
+   },
+   {
+    "id": "seo",
+    "label": "Page title & search description"
+   },
+   {
+    "id": "general",
+    "label": "Other"
+   }
+  ],
+  "services": [
+   {
+    "id": "s01",
+    "label": "Everything your brand needs,under one roof"
+   },
+   {
+    "id": "s02",
+    "label": "Video Editing"
+   },
+   {
+    "id": "s03",
+    "label": "Industry-standard tools, expert hands"
+   },
+   {
+    "id": "s04",
+    "label": "We speak every niche's language"
+   },
+   {
+    "id": "s05",
+    "label": "From brief to delivery"
+   },
+   {
+    "id": "seo",
+    "label": "Page title & search description"
+   },
+   {
+    "id": "general",
+    "label": "Other"
+   }
+  ],
+  "work": [
+   {
+    "id": "s01",
+    "label": "Real work.Real results."
+   },
+   {
+    "id": "s02",
+    "label": "Showreel"
+   },
+   {
+    "id": "s03",
+    "label": "Edits"
+   },
+   {
+    "id": "s04",
+    "label": "Shoots"
+   },
+   {
+    "id": "s05",
+    "label": "Ready to create something great?"
+   },
+   {
+    "id": "seo",
+    "label": "Page title & search description"
+   },
+   {
+    "id": "general",
+    "label": "Other"
+   }
+  ],
+  "about": [
+   {
+    "id": "s01",
+    "label": "Creativity, strategy and technology \u2014 combined"
+   },
+   {
+    "id": "s02",
+    "label": "Detail-first"
+   },
+   {
+    "id": "s03",
+    "label": "Meet Our Founders"
+   },
+   {
+    "id": "s04",
+    "label": "Questions, answered"
+   },
+   {
+    "id": "seo",
+    "label": "Page title & search description"
+   },
+   {
+    "id": "general",
+    "label": "Other"
+   }
+  ],
+  "blog": [
+   {
+    "id": "s01",
+    "label": "Insights That Help Your Brand Grow"
+   },
+   {
+    "id": "s02",
+    "label": "How Professional Video Editing Can 10x Your Brand's Content "
+   },
+   {
+    "id": "s03",
+    "label": "Why Your Website Is Losing Customers (And How to Fix It)"
+   },
+   {
+    "id": "seo",
+    "label": "Page title & search description"
+   },
+   {
+    "id": "general",
+    "label": "Other"
+   }
+  ],
+  "contact": [
+   {
+    "id": "s01",
+    "label": "Let's build somethinggreat together"
+   },
+   {
+    "id": "s02",
+    "label": "hr.section-divider"
+   },
+   {
+    "id": "s03",
+    "label": "Ready to startyour project?"
+   },
+   {
+    "id": "s04",
+    "label": "hr.section-divider"
+   },
+   {
+    "id": "s05",
+    "label": "Join as a Member"
+   },
+   {
+    "id": "seo",
+    "label": "Page title & search description"
+   },
+   {
+    "id": "general",
+    "label": "Other"
+   }
+  ],
+  "layout": [
+   {
+    "id": "s01",
+    "label": "div.nav-wrap"
+   },
+   {
+    "id": "s02",
+    "label": "div.mobile-menu"
+   },
+   {
+    "id": "s03",
+    "label": "footer"
+   },
+   {
+    "id": "seo",
+    "label": "Page title & search description"
+   },
+   {
+    "id": "general",
+    "label": "Other"
+   }
+  ],
+  "site": [
+   {
+    "id": "settings",
+    "label": "Brand & contact details"
+   }
+  ]
+ },
+ "fields": {
+  "site.brand": {
+   "page": "site",
+   "section": "settings",
+   "type": "text",
+   "label": "Brand name",
+   "help": "Shown in the header, footer, page titles and body copy.",
+   "order": 0
+  },
+  "site.email": {
+   "page": "site",
+   "section": "settings",
+   "type": "text",
+   "label": "Email address",
+   "help": "Used for the footer and contact page.",
+   "order": 1
+  },
+  "site.phone1": {
+   "page": "site",
+   "section": "settings",
+   "type": "text",
+   "label": "Phone number 1",
+   "help": "Displayed as written. The tap-to-call link uses only the digits.",
+   "order": 2
+  },
+  "site.phone2": {
+   "page": "site",
+   "section": "settings",
+   "type": "text",
+   "label": "Phone number 2",
+   "help": "",
+   "order": 3
+  },
+  "site.whatsapp": {
+   "page": "site",
+   "section": "settings",
+   "type": "url",
+   "label": "WhatsApp link",
+   "help": "Example: https://wa.me/919876543210",
+   "order": 4
+  },
+  "site.instagram": {
+   "page": "site",
+   "section": "settings",
+   "type": "url",
+   "label": "Instagram link",
+   "help": "",
+   "order": 5
+  },
+  "site.facebook": {
+   "page": "site",
+   "section": "settings",
+   "type": "url",
+   "label": "Facebook link",
+   "help": "",
+   "order": 6
+  },
+  "site.logoDark": {
+   "page": "site",
+   "section": "settings",
+   "type": "image",
+   "label": "Logo for light backgrounds (header)",
+   "help": "Shown in the white header pill.",
+   "order": 7
+  },
+  "site.logoLight": {
+   "page": "site",
+   "section": "settings",
+   "type": "image",
+   "label": "Logo for dark backgrounds (footer)",
+   "help": "Shown in the footer.",
+   "order": 8
+  },
+  "site.favicon": {
+   "page": "site",
+   "section": "settings",
+   "type": "image",
+   "label": "Browser tab icon",
+   "help": "",
+   "order": 9
+  },
+  "site.rotateWords": {
+   "page": "site",
+   "section": "settings",
+   "type": "text",
+   "label": "Home hero rotating words",
+   "help": "Comma separated. The last word of the home page headline cycles through these.",
+   "order": 10
+  },
+  "home.001": {
+   "page": "home",
+   "section": "s01",
+   "type": "text",
+   "label": "250+ Projects Delivered",
+   "order": 1001
+  },
+  "home.002": {
+   "page": "home",
+   "section": "s01",
+   "type": "text",
+   "label": "Hero headline (the words before the rotating word)",
+   "order": 1002,
+   "heading": true,
+   "help": "The last word of the headline cycles through the list in Settings \u2192 \u201cHome hero rotating words\u201d."
+  },
+  "home.007": {
+   "page": "home",
+   "section": "s01",
+   "type": "longtext",
+   "label": "[brand] blends video editing, web development, graphic design and moti",
+   "order": 1007
+  },
+  "home.008": {
+   "page": "home",
+   "section": "s01",
+   "type": "text",
+   "label": "Get in Touch ",
+   "order": 1008
+  },
+  "home.009": {
+   "page": "home",
+   "section": "s01",
+   "type": "text",
+   "label": "\u2197",
+   "order": 1009
+  },
+  "home.010": {
+   "page": "home",
+   "section": "s01",
+   "type": "text",
+   "label": "See Work ",
+   "order": 1010
+  },
+  "home.011": {
+   "page": "home",
+   "section": "s01",
+   "type": "text",
+   "label": "\u25b8",
+   "order": 1011
+  },
+  "home.020": {
+   "page": "home",
+   "section": "s01",
+   "type": "video",
+   "label": "Video: hero-video-1.mp4",
+   "order": 1020,
+   "pair": "home.021"
+  },
+  "home.021": {
+   "page": "home",
+   "section": "s01",
+   "type": "image",
+   "label": "Video poster: dbfb6aca.jpg",
+   "order": 1021
+  },
+  "home.023": {
+   "page": "home",
+   "section": "s01",
+   "type": "video",
+   "label": "Video: hero-video-2.mp4",
+   "order": 1023,
+   "pair": "home.024"
+  },
+  "home.024": {
+   "page": "home",
+   "section": "s01",
+   "type": "image",
+   "label": "Video poster: d8375052.jpg",
+   "order": 1024
+  },
+  "home.026": {
+   "page": "home",
+   "section": "s01",
+   "type": "video",
+   "label": "Video: hero-video-3.mp4",
+   "order": 1026,
+   "pair": "home.027"
+  },
+  "home.027": {
+   "page": "home",
+   "section": "s01",
+   "type": "image",
+   "label": "Video poster: c1f81ed4.jpg",
+   "order": 1027
+  },
+  "home.029": {
+   "page": "home",
+   "section": "s01",
+   "type": "video",
+   "label": "Video: hero-video-4.mp4",
+   "order": 1029,
+   "pair": "home.030"
+  },
+  "home.030": {
+   "page": "home",
+   "section": "s01",
+   "type": "image",
+   "label": "Video poster: 5164cc42.jpg",
+   "order": 1030
+  },
+  "home.032": {
+   "page": "home",
+   "section": "s01",
+   "type": "video",
+   "label": "Video: hero-video-5.mp4",
+   "order": 1032,
+   "pair": "home.033"
+  },
+  "home.033": {
+   "page": "home",
+   "section": "s01",
+   "type": "image",
+   "label": "Video poster: d02800b2.jpg",
+   "order": 1033
+  },
+  "home.035": {
+   "page": "home",
+   "section": "s01",
+   "type": "video",
+   "label": "Video: hero-video-6.mp4",
+   "order": 1035,
+   "pair": "home.036"
+  },
+  "home.036": {
+   "page": "home",
+   "section": "s01",
+   "type": "image",
+   "label": "Video poster: a6f3c124.jpg",
+   "order": 1036
+  },
+  "home.038": {
+   "page": "home",
+   "section": "s01",
+   "type": "video",
+   "label": "Video: hero-video-7.mp4",
+   "order": 1038,
+   "pair": "home.039"
+  },
+  "home.039": {
+   "page": "home",
+   "section": "s01",
+   "type": "image",
+   "label": "Video poster: a5cbb92e.jpg",
+   "order": 1039
+  },
+  "home.041": {
+   "page": "home",
+   "section": "s02",
+   "type": "text",
+   "label": "Counter number (250)",
+   "order": 1041,
+   "group": "Counters",
+   "suffixKey": "home.042"
+  },
+  "home.042": {
+   "page": "home",
+   "section": "s02",
+   "type": "text",
+   "label": "Counter suffix after 250",
+   "order": 1042,
+   "group": "Counters"
+  },
+  "home.043": {
+   "page": "home",
+   "section": "s02",
+   "type": "text",
+   "label": "Projects Delivered",
+   "order": 1043
+  },
+  "home.044": {
+   "page": "home",
+   "section": "s02",
+   "type": "text",
+   "label": "Counter number (8)",
+   "order": 1044,
+   "group": "Counters",
+   "suffixKey": "home.045"
+  },
+  "home.045": {
+   "page": "home",
+   "section": "s02",
+   "type": "text",
+   "label": "Counter suffix after 8",
+   "order": 1045,
+   "group": "Counters"
+  },
+  "home.046": {
+   "page": "home",
+   "section": "s02",
+   "type": "text",
+   "label": "Core services",
+   "order": 1046
+  },
+  "home.047": {
+   "page": "home",
+   "section": "s02",
+   "type": "text",
+   "label": "Counter number (100)",
+   "order": 1047,
+   "group": "Counters",
+   "suffixKey": "home.048"
+  },
+  "home.048": {
+   "page": "home",
+   "section": "s02",
+   "type": "text",
+   "label": "Counter suffix after 100",
+   "order": 1048,
+   "group": "Counters"
+  },
+  "home.049": {
+   "page": "home",
+   "section": "s02",
+   "type": "text",
+   "label": "Private & secure content",
+   "order": 1049
+  },
+  "home.050": {
+   "page": "home",
+   "section": "s02",
+   "type": "text",
+   "label": "Global",
+   "order": 1050
+  },
+  "home.051": {
+   "page": "home",
+   "section": "s02",
+   "type": "text",
+   "label": "Clients worldwide",
+   "order": 1051
+  },
+  "home.052": {
+   "page": "home",
+   "section": "s03",
+   "type": "text",
+   "label": "What we do",
+   "order": 1052
+  },
+  "home.053": {
+   "page": "home",
+   "section": "s03",
+   "type": "text",
+   "label": "Heading: One agency, every creative discipline",
+   "order": 1053,
+   "heading": true
+  },
+  "home.054": {
+   "page": "home",
+   "section": "s03",
+   "type": "longtext",
+   "label": "From the first cut to the final line of code \u2014 [brand] covers the full",
+   "order": 1054
+  },
+  "home.055": {
+   "page": "home",
+   "section": "s03",
+   "type": "text",
+   "label": "\u25b6",
+   "order": 1055
+  },
+  "home.056": {
+   "page": "home",
+   "section": "s03",
+   "type": "text",
+   "label": "01",
+   "order": 1056
+  },
+  "home.057": {
+   "page": "home",
+   "section": "s03",
+   "type": "text",
+   "label": "Video Editing",
+   "order": 1057
+  },
+  "home.058": {
+   "page": "home",
+   "section": "s03",
+   "type": "longtext",
+   "label": "Professional edits for brands, creators, podcasts, YouTube, Reels and ",
+   "order": 1058
+  },
+  "home.059": {
+   "page": "home",
+   "section": "s03",
+   "type": "text",
+   "label": "\u274d",
+   "order": 1059
+  },
+  "home.060": {
+   "page": "home",
+   "section": "s03",
+   "type": "text",
+   "label": "02",
+   "order": 1060
+  },
+  "home.061": {
+   "page": "home",
+   "section": "s03",
+   "type": "text",
+   "label": "Videography",
+   "order": 1061
+  },
+  "home.062": {
+   "page": "home",
+   "section": "s03",
+   "type": "longtext",
+   "label": "On-location and studio filming for brands, products, events and corpor",
+   "order": 1062
+  },
+  "home.063": {
+   "page": "home",
+   "section": "s03",
+   "type": "text",
+   "label": "\u25c8",
+   "order": 1063
+  },
+  "home.064": {
+   "page": "home",
+   "section": "s03",
+   "type": "text",
+   "label": "03",
+   "order": 1064
+  },
+  "home.065": {
+   "page": "home",
+   "section": "s03",
+   "type": "text",
+   "label": "Website Design & Development",
+   "order": 1065
+  },
+  "home.066": {
+   "page": "home",
+   "section": "s03",
+   "type": "longtext",
+   "label": "Fast, responsive and modern websites designed to convert visitors into",
+   "order": 1066
+  },
+  "home.067": {
+   "page": "home",
+   "section": "s03",
+   "type": "text",
+   "label": "\u25c9",
+   "order": 1067
+  },
+  "home.068": {
+   "page": "home",
+   "section": "s03",
+   "type": "text",
+   "label": "04",
+   "order": 1068
+  },
+  "home.069": {
+   "page": "home",
+   "section": "s03",
+   "type": "text",
+   "label": "Social Media Marketing",
+   "order": 1069
+  },
+  "home.070": {
+   "page": "home",
+   "section": "s03",
+   "type": "longtext",
+   "label": "Strategic social media management, content planning and paid campaigns",
+   "order": 1070
+  },
+  "home.071": {
+   "page": "home",
+   "section": "s03",
+   "type": "text",
+   "label": "\u270e",
+   "order": 1071
+  },
+  "home.072": {
+   "page": "home",
+   "section": "s03",
+   "type": "text",
+   "label": "05",
+   "order": 1072
+  },
+  "home.073": {
+   "page": "home",
+   "section": "s03",
+   "type": "text",
+   "label": "Graphic Designing",
+   "order": 1073
+  },
+  "home.074": {
+   "page": "home",
+   "section": "s03",
+   "type": "longtext",
+   "label": "Logos, social media posts, banners, brochures, business cards, brand i",
+   "order": 1074
+  },
+  "home.075": {
+   "page": "home",
+   "section": "s03",
+   "type": "text",
+   "label": "\u2737",
+   "order": 1075
+  },
+  "home.076": {
+   "page": "home",
+   "section": "s03",
+   "type": "text",
+   "label": "06",
+   "order": 1076
+  },
+  "home.077": {
+   "page": "home",
+   "section": "s03",
+   "type": "text",
+   "label": "Motion Graphics",
+   "order": 1077
+  },
+  "home.078": {
+   "page": "home",
+   "section": "s03",
+   "type": "longtext",
+   "label": "Premium animations, logo reveals, explainer videos and visual effects.",
+   "order": 1078
+  },
+  "home.079": {
+   "page": "home",
+   "section": "s03",
+   "type": "text",
+   "label": "\u25ce",
+   "order": 1079
+  },
+  "home.080": {
+   "page": "home",
+   "section": "s03",
+   "type": "text",
+   "label": "07",
+   "order": 1080
+  },
+  "home.081": {
+   "page": "home",
+   "section": "s03",
+   "type": "text",
+   "label": "UGC Ads",
+   "order": 1081
+  },
+  "home.082": {
+   "page": "home",
+   "section": "s03",
+   "type": "longtext",
+   "label": "Authentic user-generated style advertisements that increase engagement",
+   "order": 1082
+  },
+  "home.083": {
+   "page": "home",
+   "section": "s03",
+   "type": "text",
+   "label": "\u2733",
+   "order": 1083
+  },
+  "home.084": {
+   "page": "home",
+   "section": "s03",
+   "type": "text",
+   "label": "08",
+   "order": 1084
+  },
+  "home.085": {
+   "page": "home",
+   "section": "s03",
+   "type": "text",
+   "label": "Lead Generation",
+   "order": 1085
+  },
+  "home.086": {
+   "page": "home",
+   "section": "s03",
+   "type": "longtext",
+   "label": "Data-driven campaigns and funnels designed to attract qualified leads ",
+   "order": 1086
+  },
+  "home.087": {
+   "page": "home",
+   "section": "s04",
+   "type": "text",
+   "label": "Why [brand]",
+   "order": 1087
+  },
+  "home.088": {
+   "page": "home",
+   "section": "s04",
+   "type": "text",
+   "label": "Heading: Built to feel like an in-house team",
+   "order": 1088,
+   "heading": true
+  },
+  "home.089": {
+   "page": "home",
+   "section": "s04",
+   "type": "longtext",
+   "label": "No account-manager runaround, no template shortcuts \u2014 just fast, senio",
+   "order": 1089
+  },
+  "home.090": {
+   "page": "home",
+   "section": "s04",
+   "type": "text",
+   "label": "Fast turnaround",
+   "order": 1090
+  },
+  "home.091": {
+   "page": "home",
+   "section": "s04",
+   "type": "longtext",
+   "label": "Most edits and designs land in your inbox within days, not weeks.",
+   "order": 1091
+  },
+  "home.092": {
+   "page": "home",
+   "section": "s04",
+   "type": "text",
+   "label": "\u25d0",
+   "order": 1092
+  },
+  "home.093": {
+   "page": "home",
+   "section": "s04",
+   "type": "text",
+   "label": "One creative lead",
+   "order": 1093
+  },
+  "home.094": {
+   "page": "home",
+   "section": "s04",
+   "type": "longtext",
+   "label": "A single point of contact who actually understands your brand voice.",
+   "order": 1094
+  },
+  "home.095": {
+   "page": "home",
+   "section": "s04",
+   "type": "text",
+   "label": "Built-in revisions",
+   "order": 1095
+  },
+  "home.096": {
+   "page": "home",
+   "section": "s04",
+   "type": "longtext",
+   "label": "We refine until it's right \u2014 polish is part of the process, not an ups",
+   "order": 1096
+  },
+  "home.097": {
+   "page": "home",
+   "section": "s04",
+   "type": "text",
+   "label": "Privacy-first",
+   "order": 1097
+  },
+  "home.098": {
+   "page": "home",
+   "section": "s04",
+   "type": "longtext",
+   "label": "Your raw footage, files and unreleased campaigns stay fully confidenti",
+   "order": 1098
+  },
+  "home.099": {
+   "page": "home",
+   "section": "s05",
+   "type": "text",
+   "label": "Featured Work",
+   "order": 1099
+  },
+  "home.100": {
+   "page": "home",
+   "section": "s05",
+   "type": "text",
+   "label": "Heading: See our edit style in motion",
+   "order": 1100,
+   "heading": true
+  },
+  "home.101": {
+   "page": "home",
+   "section": "s05",
+   "type": "longtext",
+   "label": "A sample of the pace, color and sound design we bring to every project",
+   "order": 1101
+  },
+  "home.102": {
+   "page": "home",
+   "section": "s05",
+   "type": "video",
+   "label": "Video: veyroxmedia-showreel.mp4",
+   "order": 1102,
+   "pair": "home.103"
+  },
+  "home.103": {
+   "page": "home",
+   "section": "s05",
+   "type": "image",
+   "label": "Video poster: showreel-poster.jpg",
+   "order": 1103
+  },
+  "home.104": {
+   "page": "home",
+   "section": "s05",
+   "type": "longtext",
+   "label": "\u25b6",
+   "order": 1104
+  },
+  "home.105": {
+   "page": "home",
+   "section": "s06",
+   "type": "text",
+   "label": "Client Feedback",
+   "order": 1105
+  },
+  "home.106": {
+   "page": "home",
+   "section": "s06",
+   "type": "text",
+   "label": "Heading: What clients say",
+   "order": 1106,
+   "heading": true
+  },
+  "home.107": {
+   "page": "home",
+   "section": "s06",
+   "type": "text",
+   "label": "A few words from brands we've worked alongside recently.",
+   "order": 1107
+  },
+  "home.108": {
+   "page": "home",
+   "section": "s06",
+   "type": "text",
+   "label": "\u2039",
+   "order": 1108
+  },
+  "home.109": {
+   "page": "home",
+   "section": "s06",
+   "type": "text",
+   "label": "\u203a",
+   "order": 1109
+  },
+  "home.110": {
+   "page": "home",
+   "section": "s06",
+   "type": "image",
+   "label": "Image: testimonial-1.jpg",
+   "order": 1110
+  },
+  "home.111": {
+   "page": "home",
+   "section": "s06",
+   "type": "text",
+   "label": "alt: Testimonial from @madte.ch, Tech & AI Creator",
+   "order": 1111,
+   "group": "Image descriptions & hints"
+  },
+  "home.112": {
+   "page": "home",
+   "section": "s06",
+   "type": "image",
+   "label": "Image: testimonial-2.jpg",
+   "order": 1112
+  },
+  "home.113": {
+   "page": "home",
+   "section": "s06",
+   "type": "text",
+   "label": "alt: Testimonial from @tecotech_47, Tech Creator",
+   "order": 1113,
+   "group": "Image descriptions & hints"
+  },
+  "home.114": {
+   "page": "home",
+   "section": "s06",
+   "type": "image",
+   "label": "Image: testimonial-3.jpg",
+   "order": 1114
+  },
+  "home.115": {
+   "page": "home",
+   "section": "s06",
+   "type": "text",
+   "label": "alt: Testimonial from @skinhausluxe, Skincare Brand",
+   "order": 1115,
+   "group": "Image descriptions & hints"
+  },
+  "home.116": {
+   "page": "home",
+   "section": "s06",
+   "type": "image",
+   "label": "Image: testimonial-4.jpg",
+   "order": 1116
+  },
+  "home.117": {
+   "page": "home",
+   "section": "s06",
+   "type": "text",
+   "label": "alt: Testimonial from @creator_swift, Content Creator",
+   "order": 1117,
+   "group": "Image descriptions & hints"
+  },
+  "home.118": {
+   "page": "home",
+   "section": "s06",
+   "type": "text",
+   "label": "alt: Testimonial from @madte.ch, Tech & AI Creator",
+   "order": 1118,
+   "group": "Image descriptions & hints"
+  },
+  "home.119": {
+   "page": "home",
+   "section": "s06",
+   "type": "text",
+   "label": "alt: Testimonial from @tecotech_47, Tech Creator",
+   "order": 1119,
+   "group": "Image descriptions & hints"
+  },
+  "home.120": {
+   "page": "home",
+   "section": "s06",
+   "type": "text",
+   "label": "alt: Testimonial from @skinhausluxe, Skincare Brand",
+   "order": 1120,
+   "group": "Image descriptions & hints"
+  },
+  "home.121": {
+   "page": "home",
+   "section": "s06",
+   "type": "text",
+   "label": "alt: Testimonial from @creator_swift, Content Creator",
+   "order": 1121,
+   "group": "Image descriptions & hints"
+  },
+  "home.122": {
+   "page": "home",
+   "section": "s07",
+   "type": "text",
+   "label": "Real Client Growth",
+   "order": 1122
+  },
+  "home.123": {
+   "page": "home",
+   "section": "s07",
+   "type": "text",
+   "label": "Heading: Results That Speak for Themselves",
+   "order": 1123,
+   "heading": true
+  },
+  "home.124": {
+   "page": "home",
+   "section": "s07",
+   "type": "longtext",
+   "label": "Real screenshots from creator & brand accounts we've worked with \u2014 not",
+   "order": 1124
+  },
+  "home.125": {
+   "page": "home",
+   "section": "s07",
+   "type": "text",
+   "label": "\u2039",
+   "order": 1125
+  },
+  "home.126": {
+   "page": "home",
+   "section": "s07",
+   "type": "text",
+   "label": "\u203a",
+   "order": 1126
+  },
+  "home.127": {
+   "page": "home",
+   "section": "s07",
+   "type": "image",
+   "label": "Image: growth-views-before.jpg",
+   "order": 1127
+  },
+  "home.128": {
+   "page": "home",
+   "section": "s07",
+   "type": "text",
+   "label": "alt: Instagram profile with 30.6K followers before working with C",
+   "order": 1128,
+   "group": "Image descriptions & hints"
+  },
+  "home.129": {
+   "page": "home",
+   "section": "s07",
+   "type": "text",
+   "label": "Before",
+   "order": 1129
+  },
+  "home.130": {
+   "page": "home",
+   "section": "s07",
+   "type": "text",
+   "label": "\u2192",
+   "order": 1130
+  },
+  "home.131": {
+   "page": "home",
+   "section": "s07",
+   "type": "image",
+   "label": "Image: growth-views-after.jpg",
+   "order": 1131
+  },
+  "home.132": {
+   "page": "home",
+   "section": "s07",
+   "type": "text",
+   "label": "alt: Same Instagram profile grown to 209K followers after working",
+   "order": 1132,
+   "group": "Image descriptions & hints"
+  },
+  "home.133": {
+   "page": "home",
+   "section": "s07",
+   "type": "text",
+   "label": "After",
+   "order": 1133
+  },
+  "home.134": {
+   "page": "home",
+   "section": "s07",
+   "type": "text",
+   "label": "Followers",
+   "order": 1134
+  },
+  "home.135": {
+   "page": "home",
+   "section": "s07",
+   "type": "text",
+   "label": "30.6K ",
+   "order": 1135
+  },
+  "home.136": {
+   "page": "home",
+   "section": "s07",
+   "type": "text",
+   "label": " 209K",
+   "order": 1136
+  },
+  "home.137": {
+   "page": "home",
+   "section": "s07",
+   "type": "image",
+   "label": "Image: client-views-before.jpg",
+   "order": 1137
+  },
+  "home.138": {
+   "page": "home",
+   "section": "s07",
+   "type": "text",
+   "label": "alt: Instagram reels with a few thousand views before working wit",
+   "order": 1138,
+   "group": "Image descriptions & hints"
+  },
+  "home.139": {
+   "page": "home",
+   "section": "s07",
+   "type": "image",
+   "label": "Image: client-views-after.jpg",
+   "order": 1139
+  },
+  "home.140": {
+   "page": "home",
+   "section": "s07",
+   "type": "text",
+   "label": "alt: Same account's reels reaching millions of views after workin",
+   "order": 1140,
+   "group": "Image descriptions & hints"
+  },
+  "home.141": {
+   "page": "home",
+   "section": "s07",
+   "type": "text",
+   "label": "Reel Views",
+   "order": 1141
+  },
+  "home.142": {
+   "page": "home",
+   "section": "s07",
+   "type": "text",
+   "label": "2.9K ",
+   "order": 1142
+  },
+  "home.143": {
+   "page": "home",
+   "section": "s07",
+   "type": "text",
+   "label": " 11.5M",
+   "order": 1143
+  },
+  "home.144": {
+   "page": "home",
+   "section": "s07",
+   "type": "text",
+   "label": "alt: Instagram profile with 30.6K followers before working with C",
+   "order": 1144,
+   "group": "Image descriptions & hints"
+  },
+  "home.145": {
+   "page": "home",
+   "section": "s07",
+   "type": "text",
+   "label": "alt: Same Instagram profile grown to 209K followers after working",
+   "order": 1145,
+   "group": "Image descriptions & hints"
+  },
+  "home.146": {
+   "page": "home",
+   "section": "s07",
+   "type": "text",
+   "label": "alt: Instagram reels with a few thousand views before working wit",
+   "order": 1146,
+   "group": "Image descriptions & hints"
+  },
+  "home.147": {
+   "page": "home",
+   "section": "s07",
+   "type": "text",
+   "label": "alt: Same account's reels reaching millions of views after workin",
+   "order": 1147,
+   "group": "Image descriptions & hints"
+  },
+  "home.148": {
+   "page": "home",
+   "section": "s08",
+   "type": "text",
+   "label": "The People Behind [brand]",
+   "order": 1148
+  },
+  "home.149": {
+   "page": "home",
+   "section": "s08",
+   "type": "text",
+   "label": "Heading: Meet Our Founders",
+   "order": 1149,
+   "heading": true
+  },
+  "home.150": {
+   "page": "home",
+   "section": "s08",
+   "type": "image",
+   "label": "Image: founder.jpg",
+   "order": 1150
+  },
+  "home.151": {
+   "page": "home",
+   "section": "s08",
+   "type": "text",
+   "label": "alt: Founder Name, Founder of Creator Souls",
+   "order": 1151,
+   "group": "Image descriptions & hints"
+  },
+  "home.152": {
+   "page": "home",
+   "section": "s08",
+   "type": "longtext",
+   "label": "Founder Name \u2014 Founder, [brand]",
+   "order": 1152
+  },
+  "home.153": {
+   "page": "home",
+   "section": "s08",
+   "type": "text",
+   "label": "\u2014",
+   "order": 1153
+  },
+  "home.154": {
+   "page": "home",
+   "section": "s08",
+   "type": "text",
+   "label": "Years Experience",
+   "order": 1154
+  },
+  "home.155": {
+   "page": "home",
+   "section": "s08",
+   "type": "text",
+   "label": "\u2014",
+   "order": 1155
+  },
+  "home.156": {
+   "page": "home",
+   "section": "s08",
+   "type": "text",
+   "label": "Projects Delivered",
+   "order": 1156
+  },
+  "home.157": {
+   "page": "home",
+   "section": "s08",
+   "type": "text",
+   "label": "Video Editing",
+   "order": 1157
+  },
+  "home.158": {
+   "page": "home",
+   "section": "s08",
+   "type": "text",
+   "label": "Videography",
+   "order": 1158
+  },
+  "home.159": {
+   "page": "home",
+   "section": "s08",
+   "type": "text",
+   "label": "Web Development",
+   "order": 1159
+  },
+  "home.160": {
+   "page": "home",
+   "section": "s08",
+   "type": "text",
+   "label": "Graphic Design",
+   "order": 1160
+  },
+  "home.161": {
+   "page": "home",
+   "section": "s08",
+   "type": "text",
+   "label": "Motion Graphics",
+   "order": 1161
+  },
+  "home.162": {
+   "page": "home",
+   "section": "s08",
+   "type": "text",
+   "label": "UGC Ads",
+   "order": 1162
+  },
+  "home.163": {
+   "page": "home",
+   "section": "s08",
+   "type": "text",
+   "label": "Lead Generation",
+   "order": 1163
+  },
+  "home.164": {
+   "page": "home",
+   "section": "s08",
+   "type": "text",
+   "label": "Social Media Marketing",
+   "order": 1164
+  },
+  "home.165": {
+   "page": "home",
+   "section": "s08",
+   "type": "text",
+   "label": "Founder Name",
+   "order": 1165
+  },
+  "home.166": {
+   "page": "home",
+   "section": "s08",
+   "type": "text",
+   "label": "Founder, [brand]",
+   "order": 1166
+  },
+  "home.167": {
+   "page": "home",
+   "section": "s08",
+   "type": "text",
+   "label": "Add the founder's story here.",
+   "order": 1167
+  },
+  "home.168": {
+   "page": "home",
+   "section": "s08",
+   "type": "image",
+   "label": "Image: founder-ajay.jpg",
+   "order": 1168
+  },
+  "home.169": {
+   "page": "home",
+   "section": "s08",
+   "type": "text",
+   "label": "alt: Co-Founder Name, Co-Founder of Creator Souls",
+   "order": 1169,
+   "group": "Image descriptions & hints"
+  },
+  "home.170": {
+   "page": "home",
+   "section": "s08",
+   "type": "longtext",
+   "label": "Co-Founder Name \u2014 Co-Founder, [brand]",
+   "order": 1170
+  },
+  "home.171": {
+   "page": "home",
+   "section": "s08",
+   "type": "text",
+   "label": "\u2014",
+   "order": 1171
+  },
+  "home.172": {
+   "page": "home",
+   "section": "s08",
+   "type": "text",
+   "label": "Years Experience",
+   "order": 1172
+  },
+  "home.173": {
+   "page": "home",
+   "section": "s08",
+   "type": "text",
+   "label": "\u2014",
+   "order": 1173
+  },
+  "home.174": {
+   "page": "home",
+   "section": "s08",
+   "type": "text",
+   "label": "Projects Delivered",
+   "order": 1174
+  },
+  "home.175": {
+   "page": "home",
+   "section": "s08",
+   "type": "text",
+   "label": "Cinematography",
+   "order": 1175
+  },
+  "home.176": {
+   "page": "home",
+   "section": "s08",
+   "type": "text",
+   "label": "Camera Operation",
+   "order": 1176
+  },
+  "home.177": {
+   "page": "home",
+   "section": "s08",
+   "type": "text",
+   "label": "Video Production",
+   "order": 1177
+  },
+  "home.178": {
+   "page": "home",
+   "section": "s08",
+   "type": "text",
+   "label": "Brand & Commercial Shoots",
+   "order": 1178
+  },
+  "home.179": {
+   "page": "home",
+   "section": "s08",
+   "type": "text",
+   "label": "Social Media & Reels",
+   "order": 1179
+  },
+  "home.180": {
+   "page": "home",
+   "section": "s08",
+   "type": "text",
+   "label": "Short Films",
+   "order": 1180
+  },
+  "home.181": {
+   "page": "home",
+   "section": "s08",
+   "type": "text",
+   "label": "Content Creation",
+   "order": 1181
+  },
+  "home.182": {
+   "page": "home",
+   "section": "s08",
+   "type": "text",
+   "label": "Brand Collaborations",
+   "order": 1182
+  },
+  "home.183": {
+   "page": "home",
+   "section": "s08",
+   "type": "text",
+   "label": "Co-Founder Name",
+   "order": 1183
+  },
+  "home.184": {
+   "page": "home",
+   "section": "s08",
+   "type": "text",
+   "label": "Co-Founder, [brand]",
+   "order": 1184
+  },
+  "home.185": {
+   "page": "home",
+   "section": "s08",
+   "type": "text",
+   "label": "Add the founder's story here.",
+   "order": 1185
+  },
+  "home.186": {
+   "page": "home",
+   "section": "s09",
+   "type": "text",
+   "label": "Behind The Lens",
+   "order": 1186
+  },
+  "home.187": {
+   "page": "home",
+   "section": "s09",
+   "type": "text",
+   "label": "Heading: A Glimpse of Craft",
+   "order": 1187,
+   "heading": true
+  },
+  "home.188": {
+   "page": "home",
+   "section": "s09",
+   "type": "longtext",
+   "label": "A closer look at the visual storytelling, motion and production qualit",
+   "order": 1188
+  },
+  "home.189": {
+   "page": "home",
+   "section": "s09",
+   "type": "text",
+   "label": "\u25b6",
+   "order": 1189
+  },
+  "home.190": {
+   "page": "home",
+   "section": "s09",
+   "type": "text",
+   "label": "\u25b6",
+   "order": 1190
+  },
+  "home.191": {
+   "page": "home",
+   "section": "s09",
+   "type": "text",
+   "label": "\u25b6",
+   "order": 1191
+  },
+  "home.192": {
+   "page": "home",
+   "section": "s09",
+   "type": "text",
+   "label": "View All Works ",
+   "order": 1192
+  },
+  "home.193": {
+   "page": "home",
+   "section": "s09",
+   "type": "text",
+   "label": "\u25b8",
+   "order": 1193
+  },
+  "home.194": {
+   "page": "home",
+   "section": "s10",
+   "type": "text",
+   "label": "How we work",
+   "order": 1194
+  },
+  "home.195": {
+   "page": "home",
+   "section": "s10",
+   "type": "text",
+   "label": "Heading: From brief to delivery",
+   "order": 1195,
+   "heading": true
+  },
+  "home.196": {
+   "page": "home",
+   "section": "s10",
+   "type": "longtext",
+   "label": "A simple four-step process that keeps every project on time and on bra",
+   "order": 1196
+  },
+  "home.197": {
+   "page": "home",
+   "section": "s10",
+   "type": "text",
+   "label": "01",
+   "order": 1197
+  },
+  "home.198": {
+   "page": "home",
+   "section": "s10",
+   "type": "text",
+   "label": "Discovery call",
+   "order": 1198
+  },
+  "home.199": {
+   "page": "home",
+   "section": "s10",
+   "type": "longtext",
+   "label": "We learn about your brand, goals and audience before a single pixel or",
+   "order": 1199
+  },
+  "home.200": {
+   "page": "home",
+   "section": "s10",
+   "type": "text",
+   "label": "02",
+   "order": 1200
+  },
+  "home.201": {
+   "page": "home",
+   "section": "s10",
+   "type": "text",
+   "label": "Plan & scope",
+   "order": 1201
+  },
+  "home.202": {
+   "page": "home",
+   "section": "s10",
+   "type": "longtext",
+   "label": "You get a clear timeline, deliverables and pricing \u2014 no surprises half",
+   "order": 1202
+  },
+  "home.203": {
+   "page": "home",
+   "section": "s10",
+   "type": "text",
+   "label": "03",
+   "order": 1203
+  },
+  "home.204": {
+   "page": "home",
+   "section": "s10",
+   "type": "text",
+   "label": "Create & refine",
+   "order": 1204
+  },
+  "home.205": {
+   "page": "home",
+   "section": "s10",
+   "type": "longtext",
+   "label": "We build, edit and design, then revise based on your feedback until it",
+   "order": 1205
+  },
+  "home.206": {
+   "page": "home",
+   "section": "s10",
+   "type": "text",
+   "label": "04",
+   "order": 1206
+  },
+  "home.207": {
+   "page": "home",
+   "section": "s10",
+   "type": "text",
+   "label": "Deliver & support",
+   "order": 1207
+  },
+  "home.208": {
+   "page": "home",
+   "section": "s10",
+   "type": "longtext",
+   "label": "Final files land on time, with support after delivery whenever you nee",
+   "order": 1208
+  },
+  "home.209": {
+   "page": "home",
+   "section": "s11",
+   "type": "text",
+   "label": "Get In Touch",
+   "order": 1209
+  },
+  "home.210": {
+   "page": "home",
+   "section": "s11",
+   "type": "text",
+   "label": "Heading: Not sure what you need?",
+   "order": 1210,
+   "heading": true
+  },
+  "home.211": {
+   "page": "home",
+   "section": "s11",
+   "type": "longtext",
+   "label": "Tell us a little about your project and we'll figure it out together \u2014",
+   "order": 1211
+  },
+  "home.212": {
+   "page": "home",
+   "section": "s11",
+   "type": "text",
+   "label": "Your Name",
+   "order": 1212
+  },
+  "home.213": {
+   "page": "home",
+   "section": "s11",
+   "type": "text",
+   "label": "placeholder: Amit Sharma",
+   "order": 1213,
+   "group": "Image descriptions & hints"
+  },
+  "home.214": {
+   "page": "home",
+   "section": "s11",
+   "type": "text",
+   "label": "Email Address",
+   "order": 1214
+  },
+  "home.215": {
+   "page": "home",
+   "section": "s11",
+   "type": "text",
+   "label": "placeholder: amit@example.com",
+   "order": 1215,
+   "group": "Image descriptions & hints"
+  },
+  "home.216": {
+   "page": "home",
+   "section": "s11",
+   "type": "text",
+   "label": "Phone / WhatsApp ",
+   "order": 1216
+  },
+  "home.217": {
+   "page": "home",
+   "section": "s11",
+   "type": "text",
+   "label": "(optional)",
+   "order": 1217
+  },
+  "home.218": {
+   "page": "home",
+   "section": "s11",
+   "type": "text",
+   "label": "placeholder: +91 98765 43210",
+   "order": 1218,
+   "group": "Image descriptions & hints"
+  },
+  "home.219": {
+   "page": "home",
+   "section": "s11",
+   "type": "text",
+   "label": "Service You Need",
+   "order": 1219
+  },
+  "home.220": {
+   "page": "home",
+   "section": "s11",
+   "type": "text",
+   "label": "Select a service\u2026",
+   "order": 1220
+  },
+  "home.221": {
+   "page": "home",
+   "section": "s11",
+   "type": "text",
+   "label": "Video Editing",
+   "order": 1221
+  },
+  "home.222": {
+   "page": "home",
+   "section": "s11",
+   "type": "text",
+   "label": "Videography",
+   "order": 1222
+  },
+  "home.223": {
+   "page": "home",
+   "section": "s11",
+   "type": "text",
+   "label": "Website Design & Development",
+   "order": 1223
+  },
+  "home.224": {
+   "page": "home",
+   "section": "s11",
+   "type": "text",
+   "label": "Graphic Designing",
+   "order": 1224
+  },
+  "home.225": {
+   "page": "home",
+   "section": "s11",
+   "type": "text",
+   "label": "Motion Graphics",
+   "order": 1225
+  },
+  "home.226": {
+   "page": "home",
+   "section": "s11",
+   "type": "text",
+   "label": "UGC Ads",
+   "order": 1226
+  },
+  "home.227": {
+   "page": "home",
+   "section": "s11",
+   "type": "text",
+   "label": "Lead Generation",
+   "order": 1227
+  },
+  "home.228": {
+   "page": "home",
+   "section": "s11",
+   "type": "text",
+   "label": "Social Media Marketing",
+   "order": 1228
+  },
+  "home.229": {
+   "page": "home",
+   "section": "s11",
+   "type": "text",
+   "label": "Not sure yet",
+   "order": 1229
+  },
+  "home.230": {
+   "page": "home",
+   "section": "s11",
+   "type": "text",
+   "label": "Tell us about your project",
+   "order": 1230
+  },
+  "home.231": {
+   "page": "home",
+   "section": "s11",
+   "type": "text",
+   "label": "placeholder: Describe what you're looking for \u2014 platform, goals, timeline",
+   "order": 1231,
+   "group": "Image descriptions & hints"
+  },
+  "home.232": {
+   "page": "home",
+   "section": "s11",
+   "type": "text",
+   "label": "Send Message ",
+   "order": 1232
+  },
+  "home.233": {
+   "page": "home",
+   "section": "s11",
+   "type": "text",
+   "label": "\u2197",
+   "order": 1233
+  },
+  "home.234": {
+   "page": "home",
+   "section": "s11",
+   "type": "text",
+   "label": "\u2713",
+   "order": 1234
+  },
+  "home.235": {
+   "page": "home",
+   "section": "s11",
+   "type": "longtext",
+   "label": "Thanks! We'll get back to you within one business day.",
+   "order": 1235
+  },
+  "home.meta.title": {
+   "page": "home",
+   "section": "seo",
+   "type": "text",
+   "label": "Browser tab title",
+   "order": 1
+  },
+  "home.meta.description": {
+   "page": "home",
+   "section": "seo",
+   "type": "longtext",
+   "label": "Search-engine description",
+   "order": 2
+  },
+  "services.001": {
+   "page": "services",
+   "section": "s01",
+   "type": "text",
+   "label": "What We Offer",
+   "order": 1001
+  },
+  "services.002": {
+   "page": "services",
+   "section": "s01",
+   "type": "longtext",
+   "label": "Everything your brand needs,",
+   "order": 1002
+  },
+  "services.003": {
+   "page": "services",
+   "section": "s01",
+   "type": "text",
+   "label": "under one roof",
+   "order": 1003
+  },
+  "services.004": {
+   "page": "services",
+   "section": "s01",
+   "type": "longtext",
+   "label": "Seven creative disciplines, one dedicated team \u2014 built to move at the ",
+   "order": 1004
+  },
+  "services.005": {
+   "page": "services",
+   "section": "s01",
+   "type": "text",
+   "label": "Video Editing",
+   "order": 1005
+  },
+  "services.006": {
+   "page": "services",
+   "section": "s01",
+   "type": "text",
+   "label": "Videography",
+   "order": 1006
+  },
+  "services.007": {
+   "page": "services",
+   "section": "s01",
+   "type": "text",
+   "label": "Web Development",
+   "order": 1007
+  },
+  "services.008": {
+   "page": "services",
+   "section": "s01",
+   "type": "text",
+   "label": "Graphic Design",
+   "order": 1008
+  },
+  "services.009": {
+   "page": "services",
+   "section": "s01",
+   "type": "text",
+   "label": "Motion Graphics",
+   "order": 1009
+  },
+  "services.010": {
+   "page": "services",
+   "section": "s01",
+   "type": "text",
+   "label": "UGC Ads",
+   "order": 1010
+  },
+  "services.011": {
+   "page": "services",
+   "section": "s01",
+   "type": "text",
+   "label": "Lead Generation",
+   "order": 1011
+  },
+  "services.012": {
+   "page": "services",
+   "section": "s01",
+   "type": "text",
+   "label": "Social Media Marketing",
+   "order": 1012
+  },
+  "services.013": {
+   "page": "services",
+   "section": "s02",
+   "type": "image",
+   "label": "Image: 01-video-editing.jpg",
+   "order": 1013
+  },
+  "services.014": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "alt: Video editing workspace",
+   "order": 1014,
+   "group": "Image descriptions & hints"
+  },
+  "services.015": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "01 \u00b7 Video",
+   "order": 1015
+  },
+  "services.016": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "\u25b6",
+   "order": 1016
+  },
+  "services.017": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "Video Editing",
+   "order": 1017
+  },
+  "services.018": {
+   "page": "services",
+   "section": "s02",
+   "type": "longtext",
+   "label": "Professional edits for brands, creators, podcasts, YouTube, Reels and ",
+   "order": 1018
+  },
+  "services.019": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "YouTube, podcast & long-form editing",
+   "order": 1019
+  },
+  "services.020": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "Reels, Shorts & TikTok-ready cuts",
+   "order": 1020
+  },
+  "services.021": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "Color grading & sound design",
+   "order": 1021
+  },
+  "services.022": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "Subtitles, captions & motion text",
+   "order": 1022
+  },
+  "services.023": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "Thumbnail design included",
+   "order": 1023
+  },
+  "services.024": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "Start a Project ",
+   "order": 1024
+  },
+  "services.025": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "\u2197",
+   "order": 1025
+  },
+  "services.026": {
+   "page": "services",
+   "section": "s02",
+   "type": "image",
+   "label": "Image: 02-videography.jpg",
+   "order": 1026
+  },
+  "services.027": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "alt: Professional videography shoot setup",
+   "order": 1027,
+   "group": "Image descriptions & hints"
+  },
+  "services.028": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "02 \u00b7 Videography",
+   "order": 1028
+  },
+  "services.029": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "\u274d",
+   "order": 1029
+  },
+  "services.030": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "Videography",
+   "order": 1030
+  },
+  "services.031": {
+   "page": "services",
+   "section": "s02",
+   "type": "longtext",
+   "label": "On-location and studio filming for brands, products, events and corpor",
+   "order": 1031
+  },
+  "services.032": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "On-location & studio shoots",
+   "order": 1032
+  },
+  "services.033": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "Corporate & brand videography",
+   "order": 1033
+  },
+  "services.034": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "Event & product filming",
+   "order": 1034
+  },
+  "services.035": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "Multi-camera & gimbal setups",
+   "order": 1035
+  },
+  "services.036": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "Professional lighting & audio gear",
+   "order": 1036
+  },
+  "services.037": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "Start a Project ",
+   "order": 1037
+  },
+  "services.038": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "\u2197",
+   "order": 1038
+  },
+  "services.039": {
+   "page": "services",
+   "section": "s02",
+   "type": "image",
+   "label": "Image: 03-website.jpg",
+   "order": 1039
+  },
+  "services.040": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "alt: Website design on screen",
+   "order": 1040,
+   "group": "Image descriptions & hints"
+  },
+  "services.041": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "03 \u00b7 Web",
+   "order": 1041
+  },
+  "services.042": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "\u25c8",
+   "order": 1042
+  },
+  "services.043": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "Website Design & Development",
+   "order": 1043
+  },
+  "services.044": {
+   "page": "services",
+   "section": "s02",
+   "type": "longtext",
+   "label": "Fast, responsive and modern websites designed to convert visitors into",
+   "order": 1044
+  },
+  "services.045": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "Custom design, not a recycled template",
+   "order": 1045
+  },
+  "services.046": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "Mobile-first, fully responsive builds",
+   "order": 1046
+  },
+  "services.047": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "Fast load times & clean code",
+   "order": 1047
+  },
+  "services.048": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "SEO-ready structure out of the box",
+   "order": 1048
+  },
+  "services.049": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "Ongoing support & easy updates",
+   "order": 1049
+  },
+  "services.050": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "Start a Project ",
+   "order": 1050
+  },
+  "services.051": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "\u2197",
+   "order": 1051
+  },
+  "services.052": {
+   "page": "services",
+   "section": "s02",
+   "type": "image",
+   "label": "Image: 04-social-media.jpg",
+   "order": 1052
+  },
+  "services.053": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "alt: Social media marketing on mobile",
+   "order": 1053,
+   "group": "Image descriptions & hints"
+  },
+  "services.054": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "04 \u00b7 Social",
+   "order": 1054
+  },
+  "services.055": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "\u25c9",
+   "order": 1055
+  },
+  "services.056": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "Social Media Marketing",
+   "order": 1056
+  },
+  "services.057": {
+   "page": "services",
+   "section": "s02",
+   "type": "longtext",
+   "label": "Strategic social media management, content planning and paid campaigns",
+   "order": 1057
+  },
+  "services.058": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "Full social media account management",
+   "order": 1058
+  },
+  "services.059": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "Content strategy & posting calendars",
+   "order": 1059
+  },
+  "services.060": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "Paid social ad campaigns (Meta, TikTok)",
+   "order": 1060
+  },
+  "services.061": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "Community management & engagement",
+   "order": 1061
+  },
+  "services.062": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "Monthly analytics & growth reports",
+   "order": 1062
+  },
+  "services.063": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "Start a Project ",
+   "order": 1063
+  },
+  "services.064": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "\u2197",
+   "order": 1064
+  },
+  "services.065": {
+   "page": "services",
+   "section": "s02",
+   "type": "image",
+   "label": "Image: 05-graphic-design.jpg",
+   "order": 1065
+  },
+  "services.066": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "alt: Logo and graphic design workspace",
+   "order": 1066,
+   "group": "Image descriptions & hints"
+  },
+  "services.067": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "05 \u00b7 Design",
+   "order": 1067
+  },
+  "services.068": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "\u270e",
+   "order": 1068
+  },
+  "services.069": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "Graphic Designing",
+   "order": 1069
+  },
+  "services.070": {
+   "page": "services",
+   "section": "s02",
+   "type": "longtext",
+   "label": "Logos, social media posts, banners, brochures, business cards, brand i",
+   "order": 1070
+  },
+  "services.071": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "Logo design & brand identity kits",
+   "order": 1071
+  },
+  "services.072": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "Social media post templates",
+   "order": 1072
+  },
+  "services.073": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "Banners, brochures & business cards",
+   "order": 1073
+  },
+  "services.074": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "Print-ready & digital-ready files",
+   "order": 1074
+  },
+  "services.075": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "Unlimited revisions until perfect",
+   "order": 1075
+  },
+  "services.076": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "Start a Project ",
+   "order": 1076
+  },
+  "services.077": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "\u2197",
+   "order": 1077
+  },
+  "services.078": {
+   "page": "services",
+   "section": "s02",
+   "type": "image",
+   "label": "Image: 06-motion-graphics.jpg",
+   "order": 1078
+  },
+  "services.079": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "alt: Motion graphics and 3D animation",
+   "order": 1079,
+   "group": "Image descriptions & hints"
+  },
+  "services.080": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "06 \u00b7 Motion",
+   "order": 1080
+  },
+  "services.081": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "\u2737",
+   "order": 1081
+  },
+  "services.082": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "Motion Graphics",
+   "order": 1082
+  },
+  "services.083": {
+   "page": "services",
+   "section": "s02",
+   "type": "longtext",
+   "label": "Premium animations, logo reveals, explainer videos and visual effects ",
+   "order": 1083
+  },
+  "services.084": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "Logo reveals & brand animations",
+   "order": 1084
+  },
+  "services.085": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "Explainer & product videos",
+   "order": 1085
+  },
+  "services.086": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "Kinetic typography & text animation",
+   "order": 1086
+  },
+  "services.087": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "Visual effects & compositing",
+   "order": 1087
+  },
+  "services.088": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "Intro & outro sequences",
+   "order": 1088
+  },
+  "services.089": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "Start a Project ",
+   "order": 1089
+  },
+  "services.090": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "\u2197",
+   "order": 1090
+  },
+  "services.091": {
+   "page": "services",
+   "section": "s02",
+   "type": "image",
+   "label": "Image: 07-ugc-ads.jpg",
+   "order": 1091
+  },
+  "services.092": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "alt: Creator filming UGC content on phone",
+   "order": 1092,
+   "group": "Image descriptions & hints"
+  },
+  "services.093": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "07 \u00b7 UGC",
+   "order": 1093
+  },
+  "services.094": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "\u25ce",
+   "order": 1094
+  },
+  "services.095": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "UGC Ads",
+   "order": 1095
+  },
+  "services.096": {
+   "page": "services",
+   "section": "s02",
+   "type": "longtext",
+   "label": "Authentic user-generated style advertisements that increase engagement",
+   "order": 1096
+  },
+  "services.097": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "Scripted & authentic-style creator ads",
+   "order": 1097
+  },
+  "services.098": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "Built for Meta, TikTok & YouTube Ads",
+   "order": 1098
+  },
+  "services.099": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "Hook-first, scroll-stopping edits",
+   "order": 1099
+  },
+  "services.100": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "Multiple variants for A/B testing",
+   "order": 1100
+  },
+  "services.101": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "Fast turnaround for campaign launches",
+   "order": 1101
+  },
+  "services.102": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "Start a Project ",
+   "order": 1102
+  },
+  "services.103": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "\u2197",
+   "order": 1103
+  },
+  "services.104": {
+   "page": "services",
+   "section": "s02",
+   "type": "image",
+   "label": "Image: 08-lead-generation.jpg",
+   "order": 1104
+  },
+  "services.105": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "alt: Lead generation funnel and analytics",
+   "order": 1105,
+   "group": "Image descriptions & hints"
+  },
+  "services.106": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "08 \u00b7 Leads",
+   "order": 1106
+  },
+  "services.107": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "\u2733",
+   "order": 1107
+  },
+  "services.108": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "Lead Generation",
+   "order": 1108
+  },
+  "services.109": {
+   "page": "services",
+   "section": "s02",
+   "type": "longtext",
+   "label": "Data-driven campaigns and optimised funnels designed to attract qualif",
+   "order": 1109
+  },
+  "services.110": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "Targeted ad campaigns (Meta, Google)",
+   "order": 1110
+  },
+  "services.111": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "Landing page design & copywriting",
+   "order": 1111
+  },
+  "services.112": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "Lead funnel setup & automation",
+   "order": 1112
+  },
+  "services.113": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "CRM integration & lead tracking",
+   "order": 1113
+  },
+  "services.114": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "Performance reporting & optimisation",
+   "order": 1114
+  },
+  "services.115": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "Start a Project ",
+   "order": 1115
+  },
+  "services.116": {
+   "page": "services",
+   "section": "s02",
+   "type": "text",
+   "label": "\u2197",
+   "order": 1116
+  },
+  "services.117": {
+   "page": "services",
+   "section": "s03",
+   "type": "text",
+   "label": "Tools & Platforms",
+   "order": 1117
+  },
+  "services.118": {
+   "page": "services",
+   "section": "s03",
+   "type": "text",
+   "label": "Heading: Industry-standard tools, expert hands",
+   "order": 1118,
+   "heading": true
+  },
+  "services.119": {
+   "page": "services",
+   "section": "s03",
+   "type": "text",
+   "label": "We work with the same software used by top studios and agencies worldw",
+   "order": 1119
+  },
+  "services.120": {
+   "page": "services",
+   "section": "s03",
+   "type": "text",
+   "label": "Pr",
+   "order": 1120
+  },
+  "services.121": {
+   "page": "services",
+   "section": "s03",
+   "type": "text",
+   "label": " Premiere Pro",
+   "order": 1121
+  },
+  "services.122": {
+   "page": "services",
+   "section": "s03",
+   "type": "text",
+   "label": "Ae",
+   "order": 1122
+  },
+  "services.123": {
+   "page": "services",
+   "section": "s03",
+   "type": "text",
+   "label": " After Effects",
+   "order": 1123
+  },
+  "services.124": {
+   "page": "services",
+   "section": "s03",
+   "type": "text",
+   "label": "Ps",
+   "order": 1124
+  },
+  "services.125": {
+   "page": "services",
+   "section": "s03",
+   "type": "text",
+   "label": " Photoshop",
+   "order": 1125
+  },
+  "services.126": {
+   "page": "services",
+   "section": "s03",
+   "type": "text",
+   "label": "Ai",
+   "order": 1126
+  },
+  "services.127": {
+   "page": "services",
+   "section": "s03",
+   "type": "text",
+   "label": " Illustrator",
+   "order": 1127
+  },
+  "services.128": {
+   "page": "services",
+   "section": "s03",
+   "type": "text",
+   "label": "Fi",
+   "order": 1128
+  },
+  "services.129": {
+   "page": "services",
+   "section": "s03",
+   "type": "text",
+   "label": " Figma",
+   "order": 1129
+  },
+  "services.130": {
+   "page": "services",
+   "section": "s03",
+   "type": "text",
+   "label": "DV",
+   "order": 1130
+  },
+  "services.131": {
+   "page": "services",
+   "section": "s03",
+   "type": "text",
+   "label": " DaVinci Resolve",
+   "order": 1131
+  },
+  "services.132": {
+   "page": "services",
+   "section": "s03",
+   "type": "text",
+   "label": "Cv",
+   "order": 1132
+  },
+  "services.133": {
+   "page": "services",
+   "section": "s03",
+   "type": "text",
+   "label": " Canva Pro",
+   "order": 1133
+  },
+  "services.134": {
+   "page": "services",
+   "section": "s03",
+   "type": "text",
+   "label": "Wp",
+   "order": 1134
+  },
+  "services.135": {
+   "page": "services",
+   "section": "s03",
+   "type": "text",
+   "label": " WordPress",
+   "order": 1135
+  },
+  "services.136": {
+   "page": "services",
+   "section": "s03",
+   "type": "text",
+   "label": "Wf",
+   "order": 1136
+  },
+  "services.137": {
+   "page": "services",
+   "section": "s03",
+   "type": "text",
+   "label": " Webflow",
+   "order": 1137
+  },
+  "services.138": {
+   "page": "services",
+   "section": "s03",
+   "type": "text",
+   "label": "Id",
+   "order": 1138
+  },
+  "services.139": {
+   "page": "services",
+   "section": "s03",
+   "type": "text",
+   "label": " InDesign",
+   "order": 1139
+  },
+  "services.140": {
+   "page": "services",
+   "section": "s03",
+   "type": "text",
+   "label": "FC",
+   "order": 1140
+  },
+  "services.141": {
+   "page": "services",
+   "section": "s03",
+   "type": "text",
+   "label": " Final Cut Pro",
+   "order": 1141
+  },
+  "services.142": {
+   "page": "services",
+   "section": "s03",
+   "type": "text",
+   "label": "CC",
+   "order": 1142
+  },
+  "services.143": {
+   "page": "services",
+   "section": "s03",
+   "type": "text",
+   "label": " CapCut",
+   "order": 1143
+  },
+  "services.144": {
+   "page": "services",
+   "section": "s03",
+   "type": "text",
+   "label": "Pr",
+   "order": 1144
+  },
+  "services.145": {
+   "page": "services",
+   "section": "s03",
+   "type": "text",
+   "label": " Premiere Pro",
+   "order": 1145
+  },
+  "services.146": {
+   "page": "services",
+   "section": "s03",
+   "type": "text",
+   "label": "Ae",
+   "order": 1146
+  },
+  "services.147": {
+   "page": "services",
+   "section": "s03",
+   "type": "text",
+   "label": " After Effects",
+   "order": 1147
+  },
+  "services.148": {
+   "page": "services",
+   "section": "s03",
+   "type": "text",
+   "label": "Ps",
+   "order": 1148
+  },
+  "services.149": {
+   "page": "services",
+   "section": "s03",
+   "type": "text",
+   "label": " Photoshop",
+   "order": 1149
+  },
+  "services.150": {
+   "page": "services",
+   "section": "s03",
+   "type": "text",
+   "label": "Ai",
+   "order": 1150
+  },
+  "services.151": {
+   "page": "services",
+   "section": "s03",
+   "type": "text",
+   "label": " Illustrator",
+   "order": 1151
+  },
+  "services.152": {
+   "page": "services",
+   "section": "s03",
+   "type": "text",
+   "label": "Fi",
+   "order": 1152
+  },
+  "services.153": {
+   "page": "services",
+   "section": "s03",
+   "type": "text",
+   "label": " Figma",
+   "order": 1153
+  },
+  "services.154": {
+   "page": "services",
+   "section": "s03",
+   "type": "text",
+   "label": "DV",
+   "order": 1154
+  },
+  "services.155": {
+   "page": "services",
+   "section": "s03",
+   "type": "text",
+   "label": " DaVinci Resolve",
+   "order": 1155
+  },
+  "services.156": {
+   "page": "services",
+   "section": "s03",
+   "type": "text",
+   "label": "Cv",
+   "order": 1156
+  },
+  "services.157": {
+   "page": "services",
+   "section": "s03",
+   "type": "text",
+   "label": " Canva Pro",
+   "order": 1157
+  },
+  "services.158": {
+   "page": "services",
+   "section": "s03",
+   "type": "text",
+   "label": "Wp",
+   "order": 1158
+  },
+  "services.159": {
+   "page": "services",
+   "section": "s03",
+   "type": "text",
+   "label": " WordPress",
+   "order": 1159
+  },
+  "services.160": {
+   "page": "services",
+   "section": "s03",
+   "type": "text",
+   "label": "Wf",
+   "order": 1160
+  },
+  "services.161": {
+   "page": "services",
+   "section": "s03",
+   "type": "text",
+   "label": " Webflow",
+   "order": 1161
+  },
+  "services.162": {
+   "page": "services",
+   "section": "s03",
+   "type": "text",
+   "label": "Id",
+   "order": 1162
+  },
+  "services.163": {
+   "page": "services",
+   "section": "s03",
+   "type": "text",
+   "label": " InDesign",
+   "order": 1163
+  },
+  "services.164": {
+   "page": "services",
+   "section": "s03",
+   "type": "text",
+   "label": "FC",
+   "order": 1164
+  },
+  "services.165": {
+   "page": "services",
+   "section": "s03",
+   "type": "text",
+   "label": " Final Cut Pro",
+   "order": 1165
+  },
+  "services.166": {
+   "page": "services",
+   "section": "s03",
+   "type": "text",
+   "label": "CC",
+   "order": 1166
+  },
+  "services.167": {
+   "page": "services",
+   "section": "s03",
+   "type": "text",
+   "label": " CapCut",
+   "order": 1167
+  },
+  "services.168": {
+   "page": "services",
+   "section": "s04",
+   "type": "text",
+   "label": "Industries",
+   "order": 1168
+  },
+  "services.169": {
+   "page": "services",
+   "section": "s04",
+   "type": "text",
+   "label": "Heading: We speak every niche's language",
+   "order": 1169,
+   "heading": true
+  },
+  "services.170": {
+   "page": "services",
+   "section": "s04",
+   "type": "longtext",
+   "label": "From D2C startups to personal brands \u2014 if you create, sell, or grow on",
+   "order": 1170
+  },
+  "services.171": {
+   "page": "services",
+   "section": "s04",
+   "type": "text",
+   "label": "Fashion & Lifestyle",
+   "order": 1171
+  },
+  "services.172": {
+   "page": "services",
+   "section": "s04",
+   "type": "longtext",
+   "label": "Aesthetic reels, lookbook visuals, and brand storytelling that drives ",
+   "order": 1172
+  },
+  "services.173": {
+   "page": "services",
+   "section": "s04",
+   "type": "text",
+   "label": "Reels",
+   "order": 1173
+  },
+  "services.174": {
+   "page": "services",
+   "section": "s04",
+   "type": "text",
+   "label": "Lookbooks",
+   "order": 1174
+  },
+  "services.175": {
+   "page": "services",
+   "section": "s04",
+   "type": "text",
+   "label": "Brand Films",
+   "order": 1175
+  },
+  "services.176": {
+   "page": "services",
+   "section": "s04",
+   "type": "text",
+   "label": "Food & Beverage",
+   "order": 1176
+  },
+  "services.177": {
+   "page": "services",
+   "section": "s04",
+   "type": "longtext",
+   "label": "Scroll-stopping food videos and menus that make people hungry before t",
+   "order": 1177
+  },
+  "services.178": {
+   "page": "services",
+   "section": "s04",
+   "type": "text",
+   "label": "Product Videos",
+   "order": 1178
+  },
+  "services.179": {
+   "page": "services",
+   "section": "s04",
+   "type": "text",
+   "label": "Menus",
+   "order": 1179
+  },
+  "services.180": {
+   "page": "services",
+   "section": "s04",
+   "type": "text",
+   "label": "Ads",
+   "order": 1180
+  },
+  "services.181": {
+   "page": "services",
+   "section": "s04",
+   "type": "text",
+   "label": "Fitness & Wellness",
+   "order": 1181
+  },
+  "services.182": {
+   "page": "services",
+   "section": "s04",
+   "type": "longtext",
+   "label": "High-energy edits, transformation content, and coaching brand visuals ",
+   "order": 1182
+  },
+  "services.183": {
+   "page": "services",
+   "section": "s04",
+   "type": "text",
+   "label": "Transformation",
+   "order": 1183
+  },
+  "services.184": {
+   "page": "services",
+   "section": "s04",
+   "type": "text",
+   "label": "Coaching Ads",
+   "order": 1184
+  },
+  "services.185": {
+   "page": "services",
+   "section": "s04",
+   "type": "text",
+   "label": "Reels",
+   "order": 1185
+  },
+  "services.186": {
+   "page": "services",
+   "section": "s04",
+   "type": "text",
+   "label": "Tech & SaaS",
+   "order": 1186
+  },
+  "services.187": {
+   "page": "services",
+   "section": "s04",
+   "type": "longtext",
+   "label": "Clean, modern websites and motion graphics that explain complex produc",
+   "order": 1187
+  },
+  "services.188": {
+   "page": "services",
+   "section": "s04",
+   "type": "text",
+   "label": "Landing Pages",
+   "order": 1188
+  },
+  "services.189": {
+   "page": "services",
+   "section": "s04",
+   "type": "text",
+   "label": "Explainers",
+   "order": 1189
+  },
+  "services.190": {
+   "page": "services",
+   "section": "s04",
+   "type": "text",
+   "label": "Motion",
+   "order": 1190
+  },
+  "services.191": {
+   "page": "services",
+   "section": "s04",
+   "type": "text",
+   "label": "Real Estate",
+   "order": 1191
+  },
+  "services.192": {
+   "page": "services",
+   "section": "s04",
+   "type": "longtext",
+   "label": "Cinematic property walkthroughs, social ads, and branding that positio",
+   "order": 1192
+  },
+  "services.193": {
+   "page": "services",
+   "section": "s04",
+   "type": "text",
+   "label": "Walkthroughs",
+   "order": 1193
+  },
+  "services.194": {
+   "page": "services",
+   "section": "s04",
+   "type": "text",
+   "label": "Social Ads",
+   "order": 1194
+  },
+  "services.195": {
+   "page": "services",
+   "section": "s04",
+   "type": "text",
+   "label": "Branding",
+   "order": 1195
+  },
+  "services.196": {
+   "page": "services",
+   "section": "s04",
+   "type": "text",
+   "label": "Creators & Personal Brands",
+   "order": 1196
+  },
+  "services.197": {
+   "page": "services",
+   "section": "s04",
+   "type": "longtext",
+   "label": "Channel branding, viral-format editing, and thumbnails built to grow y",
+   "order": 1197
+  },
+  "services.198": {
+   "page": "services",
+   "section": "s04",
+   "type": "text",
+   "label": "YouTube",
+   "order": 1198
+  },
+  "services.199": {
+   "page": "services",
+   "section": "s04",
+   "type": "text",
+   "label": "Thumbnails",
+   "order": 1199
+  },
+  "services.200": {
+   "page": "services",
+   "section": "s04",
+   "type": "text",
+   "label": "Branding",
+   "order": 1200
+  },
+  "services.201": {
+   "page": "services",
+   "section": "s04",
+   "type": "text",
+   "label": "E-Commerce & D2C",
+   "order": 1201
+  },
+  "services.202": {
+   "page": "services",
+   "section": "s04",
+   "type": "longtext",
+   "label": "UGC-style ads, product reels, and performance creatives designed for R",
+   "order": 1202
+  },
+  "services.203": {
+   "page": "services",
+   "section": "s04",
+   "type": "text",
+   "label": "UGC Ads",
+   "order": 1203
+  },
+  "services.204": {
+   "page": "services",
+   "section": "s04",
+   "type": "text",
+   "label": "Product Reels",
+   "order": 1204
+  },
+  "services.205": {
+   "page": "services",
+   "section": "s04",
+   "type": "text",
+   "label": "Meta Ads",
+   "order": 1205
+  },
+  "services.206": {
+   "page": "services",
+   "section": "s04",
+   "type": "text",
+   "label": "Music & Entertainment",
+   "order": 1206
+  },
+  "services.207": {
+   "page": "services",
+   "section": "s04",
+   "type": "longtext",
+   "label": "Lyric videos, artist branding, event promos, and visualisers that matc",
+   "order": 1207
+  },
+  "services.208": {
+   "page": "services",
+   "section": "s04",
+   "type": "text",
+   "label": "Lyric Videos",
+   "order": 1208
+  },
+  "services.209": {
+   "page": "services",
+   "section": "s04",
+   "type": "text",
+   "label": "Promos",
+   "order": 1209
+  },
+  "services.210": {
+   "page": "services",
+   "section": "s04",
+   "type": "text",
+   "label": "Artist Brand",
+   "order": 1210
+  },
+  "services.211": {
+   "page": "services",
+   "section": "s05",
+   "type": "text",
+   "label": "How We Work",
+   "order": 1211
+  },
+  "services.212": {
+   "page": "services",
+   "section": "s05",
+   "type": "text",
+   "label": "Heading: From brief to delivery",
+   "order": 1212,
+   "heading": true
+  },
+  "services.213": {
+   "page": "services",
+   "section": "s05",
+   "type": "text",
+   "label": "A simple four-step process that keeps every project on time and on bra",
+   "order": 1213
+  },
+  "services.214": {
+   "page": "services",
+   "section": "s05",
+   "type": "text",
+   "label": "01",
+   "order": 1214
+  },
+  "services.215": {
+   "page": "services",
+   "section": "s05",
+   "type": "text",
+   "label": "Discovery call",
+   "order": 1215
+  },
+  "services.216": {
+   "page": "services",
+   "section": "s05",
+   "type": "text",
+   "label": "We learn about your brand, goals and audience before a single pixel or",
+   "order": 1216
+  },
+  "services.217": {
+   "page": "services",
+   "section": "s05",
+   "type": "text",
+   "label": "02",
+   "order": 1217
+  },
+  "services.218": {
+   "page": "services",
+   "section": "s05",
+   "type": "text",
+   "label": "Plan & scope",
+   "order": 1218
+  },
+  "services.219": {
+   "page": "services",
+   "section": "s05",
+   "type": "text",
+   "label": "You get a clear timeline, deliverables and pricing \u2014 no surprises half",
+   "order": 1219
+  },
+  "services.220": {
+   "page": "services",
+   "section": "s05",
+   "type": "text",
+   "label": "03",
+   "order": 1220
+  },
+  "services.221": {
+   "page": "services",
+   "section": "s05",
+   "type": "text",
+   "label": "Create & refine",
+   "order": 1221
+  },
+  "services.222": {
+   "page": "services",
+   "section": "s05",
+   "type": "text",
+   "label": "We build, edit and design, then revise based on your feedback until it",
+   "order": 1222
+  },
+  "services.223": {
+   "page": "services",
+   "section": "s05",
+   "type": "text",
+   "label": "04",
+   "order": 1223
+  },
+  "services.224": {
+   "page": "services",
+   "section": "s05",
+   "type": "text",
+   "label": "Deliver & support",
+   "order": 1224
+  },
+  "services.225": {
+   "page": "services",
+   "section": "s05",
+   "type": "text",
+   "label": "Final files land on time, with support after delivery whenever you nee",
+   "order": 1225
+  },
+  "services.meta.title": {
+   "page": "services",
+   "section": "seo",
+   "type": "text",
+   "label": "Browser tab title",
+   "order": 1
+  },
+  "services.meta.description": {
+   "page": "services",
+   "section": "seo",
+   "type": "longtext",
+   "label": "Search-engine description",
+   "order": 2
+  },
+  "work.001": {
+   "page": "work",
+   "section": "s01",
+   "type": "text",
+   "label": "Portfolio",
+   "order": 1001
+  },
+  "work.002": {
+   "page": "work",
+   "section": "s01",
+   "type": "text",
+   "label": "Real work.",
+   "order": 1002
+  },
+  "work.003": {
+   "page": "work",
+   "section": "s01",
+   "type": "text",
+   "label": "Real results.",
+   "order": 1003
+  },
+  "work.004": {
+   "page": "work",
+   "section": "s01",
+   "type": "text",
+   "label": "Shoots, edits and creative content \u2014 delivered for brands and creators",
+   "order": 1004
+  },
+  "work.005": {
+   "page": "work",
+   "section": "s01",
+   "type": "text",
+   "label": "Counter number (250)",
+   "order": 1005,
+   "group": "Counters",
+   "suffixKey": "work.006"
+  },
+  "work.006": {
+   "page": "work",
+   "section": "s01",
+   "type": "text",
+   "label": "Counter suffix after 250",
+   "order": 1006,
+   "group": "Counters"
+  },
+  "work.007": {
+   "page": "work",
+   "section": "s01",
+   "type": "text",
+   "label": "Projects Delivered",
+   "order": 1007
+  },
+  "work.008": {
+   "page": "work",
+   "section": "s01",
+   "type": "text",
+   "label": "Counter number (100)",
+   "order": 1008,
+   "group": "Counters",
+   "suffixKey": "work.009"
+  },
+  "work.009": {
+   "page": "work",
+   "section": "s01",
+   "type": "text",
+   "label": "Counter suffix after 100",
+   "order": 1009,
+   "group": "Counters"
+  },
+  "work.010": {
+   "page": "work",
+   "section": "s01",
+   "type": "text",
+   "label": "Happy Clients",
+   "order": 1010
+  },
+  "work.011": {
+   "page": "work",
+   "section": "s01",
+   "type": "text",
+   "label": "Counter number (3)",
+   "order": 1011,
+   "group": "Counters",
+   "suffixKey": "work.012"
+  },
+  "work.012": {
+   "page": "work",
+   "section": "s01",
+   "type": "text",
+   "label": "Counter suffix after 3",
+   "order": 1012,
+   "group": "Counters"
+  },
+  "work.013": {
+   "page": "work",
+   "section": "s01",
+   "type": "text",
+   "label": "Years Experience",
+   "order": 1013
+  },
+  "work.014": {
+   "page": "work",
+   "section": "s02",
+   "type": "text",
+   "label": "01",
+   "order": 1014
+  },
+  "work.015": {
+   "page": "work",
+   "section": "s02",
+   "type": "text",
+   "label": "Showreel",
+   "order": 1015
+  },
+  "work.016": {
+   "page": "work",
+   "section": "s02",
+   "type": "text",
+   "label": "A sample of the pace, color and sound design we bring to every project",
+   "order": 1016
+  },
+  "work.017": {
+   "page": "work",
+   "section": "s02",
+   "type": "video",
+   "label": "Video: veyroxmedia-showreel.mp4",
+   "order": 1017,
+   "pair": "work.018"
+  },
+  "work.018": {
+   "page": "work",
+   "section": "s02",
+   "type": "image",
+   "label": "Video poster: showreel-poster.jpg",
+   "order": 1018
+  },
+  "work.019": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "02",
+   "order": 1019
+  },
+  "work.020": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Edits",
+   "order": 1020
+  },
+  "work.021": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Reels, before & after edits and brand content.",
+   "order": 1021
+  },
+  "work.022": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "YouTube video ID: t-jDBYXkpTg",
+   "order": 1022,
+   "group": "Embedded videos"
+  },
+  "work.023": {
+   "page": "work",
+   "section": "s03",
+   "type": "image",
+   "label": "Image: hqdefault.jpg",
+   "order": 1023
+  },
+  "work.024": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "alt: Edit video thumbnail",
+   "order": 1024,
+   "group": "Image descriptions & hints"
+  },
+  "work.025": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Edit",
+   "order": 1025
+  },
+  "work.026": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "YouTube video ID: nDS2IUQ2DvA",
+   "order": 1026,
+   "group": "Embedded videos"
+  },
+  "work.027": {
+   "page": "work",
+   "section": "s03",
+   "type": "image",
+   "label": "Image: hqdefault-c51fab.jpg",
+   "order": 1027
+  },
+  "work.028": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "alt: Edit video thumbnail",
+   "order": 1028,
+   "group": "Image descriptions & hints"
+  },
+  "work.029": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Edit",
+   "order": 1029
+  },
+  "work.030": {
+   "page": "work",
+   "section": "s03",
+   "type": "video",
+   "label": "Video: vidssave.com IMG 3225 480P.mp4",
+   "order": 1030,
+   "pair": "work.031"
+  },
+  "work.031": {
+   "page": "work",
+   "section": "s03",
+   "type": "image",
+   "label": "Video poster: vidssave.com IMG 3225 480P-poster.jpg",
+   "order": 1031
+  },
+  "work.032": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Edit",
+   "order": 1032
+  },
+  "work.033": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "YouTube video ID: eYzVMSgjbhU",
+   "order": 1033,
+   "group": "Embedded videos"
+  },
+  "work.034": {
+   "page": "work",
+   "section": "s03",
+   "type": "image",
+   "label": "Image: hqdefault-ba32fd.jpg",
+   "order": 1034
+  },
+  "work.035": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "alt: Edit video thumbnail",
+   "order": 1035,
+   "group": "Image descriptions & hints"
+  },
+  "work.036": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Edit",
+   "order": 1036
+  },
+  "work.037": {
+   "page": "work",
+   "section": "s03",
+   "type": "video",
+   "label": "Video: vidssave.com veyrox media x power of coffee 720P.mp4",
+   "order": 1037,
+   "pair": "work.038"
+  },
+  "work.038": {
+   "page": "work",
+   "section": "s03",
+   "type": "image",
+   "label": "Video poster: 8d6e9c1b.jpg",
+   "order": 1038
+  },
+  "work.039": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Edit",
+   "order": 1039
+  },
+  "work.040": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "YouTube video ID: sS0dGcTQDPA",
+   "order": 1040,
+   "group": "Embedded videos"
+  },
+  "work.041": {
+   "page": "work",
+   "section": "s03",
+   "type": "image",
+   "label": "Image: hqdefault-ff2c89.jpg",
+   "order": 1041
+  },
+  "work.042": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "alt: Edit video thumbnail",
+   "order": 1042,
+   "group": "Image descriptions & hints"
+  },
+  "work.043": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Edit",
+   "order": 1043
+  },
+  "work.044": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "YouTube video ID: EM6uTRxHofg",
+   "order": 1044,
+   "group": "Embedded videos"
+  },
+  "work.045": {
+   "page": "work",
+   "section": "s03",
+   "type": "image",
+   "label": "Image: hqdefault-a06fd1.jpg",
+   "order": 1045
+  },
+  "work.046": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "alt: Edit video thumbnail",
+   "order": 1046,
+   "group": "Image descriptions & hints"
+  },
+  "work.047": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Edit",
+   "order": 1047
+  },
+  "work.048": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "YouTube video ID: L8qB2UKwxQg",
+   "order": 1048,
+   "group": "Embedded videos"
+  },
+  "work.049": {
+   "page": "work",
+   "section": "s03",
+   "type": "image",
+   "label": "Image: hqdefault-fb3d37.jpg",
+   "order": 1049
+  },
+  "work.050": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "alt: Edit video thumbnail",
+   "order": 1050,
+   "group": "Image descriptions & hints"
+  },
+  "work.051": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Edit",
+   "order": 1051
+  },
+  "work.052": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "YouTube video ID: NzXFi6RVMHo",
+   "order": 1052,
+   "group": "Embedded videos"
+  },
+  "work.053": {
+   "page": "work",
+   "section": "s03",
+   "type": "image",
+   "label": "Image: hqdefault-a3c5bc.jpg",
+   "order": 1053
+  },
+  "work.054": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "alt: Edit video thumbnail",
+   "order": 1054,
+   "group": "Image descriptions & hints"
+  },
+  "work.055": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Edit",
+   "order": 1055
+  },
+  "work.056": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "YouTube video ID: 9DQ_hZ5MwSE",
+   "order": 1056,
+   "group": "Embedded videos"
+  },
+  "work.057": {
+   "page": "work",
+   "section": "s03",
+   "type": "image",
+   "label": "Image: hqdefault-9542d8.jpg",
+   "order": 1057
+  },
+  "work.058": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "alt: Edit video thumbnail",
+   "order": 1058,
+   "group": "Image descriptions & hints"
+  },
+  "work.059": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Edit",
+   "order": 1059
+  },
+  "work.060": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "YouTube video ID: yZRJmnKNXYg",
+   "order": 1060,
+   "group": "Embedded videos"
+  },
+  "work.061": {
+   "page": "work",
+   "section": "s03",
+   "type": "image",
+   "label": "Image: hqdefault-d4ac80.jpg",
+   "order": 1061
+  },
+  "work.062": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "alt: Edit video thumbnail",
+   "order": 1062,
+   "group": "Image descriptions & hints"
+  },
+  "work.063": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Edit",
+   "order": 1063
+  },
+  "work.064": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "YouTube video ID: IPvsuKlvIos",
+   "order": 1064,
+   "group": "Embedded videos"
+  },
+  "work.065": {
+   "page": "work",
+   "section": "s03",
+   "type": "image",
+   "label": "Image: hqdefault-a98988.jpg",
+   "order": 1065
+  },
+  "work.066": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "alt: Edit video thumbnail",
+   "order": 1066,
+   "group": "Image descriptions & hints"
+  },
+  "work.067": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Edit",
+   "order": 1067
+  },
+  "work.068": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "YouTube video ID: mNRAWXQl0yI",
+   "order": 1068,
+   "group": "Embedded videos"
+  },
+  "work.069": {
+   "page": "work",
+   "section": "s03",
+   "type": "image",
+   "label": "Image: hqdefault-b5ba72.jpg",
+   "order": 1069
+  },
+  "work.070": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "alt: Edit video thumbnail",
+   "order": 1070,
+   "group": "Image descriptions & hints"
+  },
+  "work.071": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Edit",
+   "order": 1071
+  },
+  "work.072": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "YouTube video ID: 575n89lELsI",
+   "order": 1072,
+   "group": "Embedded videos"
+  },
+  "work.073": {
+   "page": "work",
+   "section": "s03",
+   "type": "image",
+   "label": "Image: hqdefault-2ed941.jpg",
+   "order": 1073
+  },
+  "work.074": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "alt: Edit video thumbnail",
+   "order": 1074,
+   "group": "Image descriptions & hints"
+  },
+  "work.075": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Edit",
+   "order": 1075
+  },
+  "work.076": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "YouTube video ID: bIJZ4a_huwU",
+   "order": 1076,
+   "group": "Embedded videos"
+  },
+  "work.077": {
+   "page": "work",
+   "section": "s03",
+   "type": "image",
+   "label": "Image: hqdefault-5a8100.jpg",
+   "order": 1077
+  },
+  "work.078": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "alt: Edit video thumbnail",
+   "order": 1078,
+   "group": "Image descriptions & hints"
+  },
+  "work.079": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Edit",
+   "order": 1079
+  },
+  "work.080": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "YouTube video ID: WJ8-uSFFRd0",
+   "order": 1080,
+   "group": "Embedded videos"
+  },
+  "work.081": {
+   "page": "work",
+   "section": "s03",
+   "type": "image",
+   "label": "Image: hqdefault-32f360.jpg",
+   "order": 1081
+  },
+  "work.082": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "alt: Edit video thumbnail",
+   "order": 1082,
+   "group": "Image descriptions & hints"
+  },
+  "work.083": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Edit",
+   "order": 1083
+  },
+  "work.084": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "YouTube video ID: lAZhpNFfR9Y",
+   "order": 1084,
+   "group": "Embedded videos"
+  },
+  "work.085": {
+   "page": "work",
+   "section": "s03",
+   "type": "image",
+   "label": "Image: hqdefault-bcfde7.jpg",
+   "order": 1085
+  },
+  "work.086": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "alt: Edit video thumbnail",
+   "order": 1086,
+   "group": "Image descriptions & hints"
+  },
+  "work.087": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Edit",
+   "order": 1087
+  },
+  "work.088": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "YouTube video ID: 5OiEu6IKbXY",
+   "order": 1088,
+   "group": "Embedded videos"
+  },
+  "work.089": {
+   "page": "work",
+   "section": "s03",
+   "type": "image",
+   "label": "Image: hqdefault-b63b00.jpg",
+   "order": 1089
+  },
+  "work.090": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "alt: Edit video thumbnail",
+   "order": 1090,
+   "group": "Image descriptions & hints"
+  },
+  "work.091": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Edit",
+   "order": 1091
+  },
+  "work.092": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "YouTube video ID: ihc-AM5QAlg",
+   "order": 1092,
+   "group": "Embedded videos"
+  },
+  "work.093": {
+   "page": "work",
+   "section": "s03",
+   "type": "image",
+   "label": "Image: hqdefault-a508af.jpg",
+   "order": 1093
+  },
+  "work.094": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "alt: Edit video thumbnail",
+   "order": 1094,
+   "group": "Image descriptions & hints"
+  },
+  "work.095": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Edit",
+   "order": 1095
+  },
+  "work.096": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "YouTube video ID: pg8-WmB2w8g",
+   "order": 1096,
+   "group": "Embedded videos"
+  },
+  "work.097": {
+   "page": "work",
+   "section": "s03",
+   "type": "image",
+   "label": "Image: hqdefault-57ff2c.jpg",
+   "order": 1097
+  },
+  "work.098": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "alt: Edit video thumbnail",
+   "order": 1098,
+   "group": "Image descriptions & hints"
+  },
+  "work.099": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Edit",
+   "order": 1099
+  },
+  "work.100": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "YouTube video ID: kWEluXH8j5U",
+   "order": 1100,
+   "group": "Embedded videos"
+  },
+  "work.101": {
+   "page": "work",
+   "section": "s03",
+   "type": "image",
+   "label": "Image: hqdefault-00c822.jpg",
+   "order": 1101
+  },
+  "work.102": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "alt: Edit video thumbnail",
+   "order": 1102,
+   "group": "Image descriptions & hints"
+  },
+  "work.103": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Edit",
+   "order": 1103
+  },
+  "work.104": {
+   "page": "work",
+   "section": "s03",
+   "type": "video",
+   "label": "Video: vidssave.com poco phone edit 480P.mp4",
+   "order": 1104,
+   "pair": "work.105"
+  },
+  "work.105": {
+   "page": "work",
+   "section": "s03",
+   "type": "image",
+   "label": "Video poster: vidssave.com poco phone edit 480P-poster.jpg",
+   "order": 1105
+  },
+  "work.106": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Edit",
+   "order": 1106
+  },
+  "work.107": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Before & After",
+   "order": 1107
+  },
+  "work.108": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "YouTube video ID: 7h3WZ7RAiWI",
+   "order": 1108,
+   "group": "Embedded videos"
+  },
+  "work.109": {
+   "page": "work",
+   "section": "s03",
+   "type": "image",
+   "label": "Image: hqdefault-7baf3b.jpg",
+   "order": 1109
+  },
+  "work.110": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "alt: Before/After video thumbnail",
+   "order": 1110,
+   "group": "Image descriptions & hints"
+  },
+  "work.111": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Before/After",
+   "order": 1111
+  },
+  "work.112": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "YouTube video ID: hW_pfEaaAss",
+   "order": 1112,
+   "group": "Embedded videos"
+  },
+  "work.113": {
+   "page": "work",
+   "section": "s03",
+   "type": "image",
+   "label": "Image: hqdefault-c3576b.jpg",
+   "order": 1113
+  },
+  "work.114": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "alt: Before/After video thumbnail",
+   "order": 1114,
+   "group": "Image descriptions & hints"
+  },
+  "work.115": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Before/After",
+   "order": 1115
+  },
+  "work.116": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "YouTube video ID: ycpC2I-mSfc",
+   "order": 1116,
+   "group": "Embedded videos"
+  },
+  "work.117": {
+   "page": "work",
+   "section": "s03",
+   "type": "image",
+   "label": "Image: hqdefault-9841f6.jpg",
+   "order": 1117
+  },
+  "work.118": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "alt: Before/After video thumbnail",
+   "order": 1118,
+   "group": "Image descriptions & hints"
+  },
+  "work.119": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Before/After",
+   "order": 1119
+  },
+  "work.120": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "YouTube video ID: saDz8L0jtAE",
+   "order": 1120,
+   "group": "Embedded videos"
+  },
+  "work.121": {
+   "page": "work",
+   "section": "s03",
+   "type": "image",
+   "label": "Image: hqdefault-bb0e5c.jpg",
+   "order": 1121
+  },
+  "work.122": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "alt: Before/After video thumbnail",
+   "order": 1122,
+   "group": "Image descriptions & hints"
+  },
+  "work.123": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Before/After",
+   "order": 1123
+  },
+  "work.124": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "YouTube video ID: kJf6wjQG5Vc",
+   "order": 1124,
+   "group": "Embedded videos"
+  },
+  "work.125": {
+   "page": "work",
+   "section": "s03",
+   "type": "image",
+   "label": "Image: hqdefault-fabb32.jpg",
+   "order": 1125
+  },
+  "work.126": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "alt: Before/After video thumbnail",
+   "order": 1126,
+   "group": "Image descriptions & hints"
+  },
+  "work.127": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Before/After",
+   "order": 1127
+  },
+  "work.128": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "YouTube video ID: 8bjNhSQnXgQ",
+   "order": 1128,
+   "group": "Embedded videos"
+  },
+  "work.129": {
+   "page": "work",
+   "section": "s03",
+   "type": "image",
+   "label": "Image: hqdefault-cb1fc2.jpg",
+   "order": 1129
+  },
+  "work.130": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "alt: Before/After video thumbnail",
+   "order": 1130,
+   "group": "Image descriptions & hints"
+  },
+  "work.131": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Before/After",
+   "order": 1131
+  },
+  "work.132": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "YouTube video ID: xHBt5c9qXrc",
+   "order": 1132,
+   "group": "Embedded videos"
+  },
+  "work.133": {
+   "page": "work",
+   "section": "s03",
+   "type": "image",
+   "label": "Image: hqdefault-d4200a.jpg",
+   "order": 1133
+  },
+  "work.134": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "alt: Before/After video thumbnail",
+   "order": 1134,
+   "group": "Image descriptions & hints"
+  },
+  "work.135": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Before/After",
+   "order": 1135
+  },
+  "work.136": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "YouTube video ID: n7Pll-85PQc",
+   "order": 1136,
+   "group": "Embedded videos"
+  },
+  "work.137": {
+   "page": "work",
+   "section": "s03",
+   "type": "image",
+   "label": "Image: hqdefault-5764c4.jpg",
+   "order": 1137
+  },
+  "work.138": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "alt: Before/After video thumbnail",
+   "order": 1138,
+   "group": "Image descriptions & hints"
+  },
+  "work.139": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Before/After",
+   "order": 1139
+  },
+  "work.140": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "YouTube video ID: jT3h0XWeNE4",
+   "order": 1140,
+   "group": "Embedded videos"
+  },
+  "work.141": {
+   "page": "work",
+   "section": "s03",
+   "type": "image",
+   "label": "Image: hqdefault-398b2c.jpg",
+   "order": 1141
+  },
+  "work.142": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "alt: Before/After video thumbnail",
+   "order": 1142,
+   "group": "Image descriptions & hints"
+  },
+  "work.143": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Before/After",
+   "order": 1143
+  },
+  "work.144": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "YouTube video ID: aYYxasS72Rg",
+   "order": 1144,
+   "group": "Embedded videos"
+  },
+  "work.145": {
+   "page": "work",
+   "section": "s03",
+   "type": "image",
+   "label": "Image: hqdefault-fd329e.jpg",
+   "order": 1145
+  },
+  "work.146": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "alt: Before/After video thumbnail",
+   "order": 1146,
+   "group": "Image descriptions & hints"
+  },
+  "work.147": {
+   "page": "work",
+   "section": "s03",
+   "type": "text",
+   "label": "Before/After",
+   "order": 1147
+  },
+  "work.148": {
+   "page": "work",
+   "section": "s04",
+   "type": "text",
+   "label": "03",
+   "order": 1148
+  },
+  "work.149": {
+   "page": "work",
+   "section": "s04",
+   "type": "text",
+   "label": "Shoots",
+   "order": 1149
+  },
+  "work.150": {
+   "page": "work",
+   "section": "s04",
+   "type": "text",
+   "label": "On-location and studio shoots for brands and creators.",
+   "order": 1150
+  },
+  "work.151": {
+   "page": "work",
+   "section": "s04",
+   "type": "video",
+   "label": "Video: content_shoot_for_instagram_facebook (720p).mp4",
+   "order": 1151,
+   "pair": "work.152"
+  },
+  "work.152": {
+   "page": "work",
+   "section": "s04",
+   "type": "image",
+   "label": "Video poster: b52c0f14.jpg",
+   "order": 1152
+  },
+  "work.153": {
+   "page": "work",
+   "section": "s04",
+   "type": "text",
+   "label": "Shoot",
+   "order": 1153
+  },
+  "work.154": {
+   "page": "work",
+   "section": "s04",
+   "type": "text",
+   "label": "Google Drive file ID: 1K-ui6gDAfz98T8440qdpD2rDDPRFoDJv",
+   "order": 1154,
+   "group": "Embedded videos"
+  },
+  "work.155": {
+   "page": "work",
+   "section": "s04",
+   "type": "image",
+   "label": "Image: thumbnail.jpg",
+   "order": 1155
+  },
+  "work.156": {
+   "page": "work",
+   "section": "s04",
+   "type": "text",
+   "label": "alt: Shoot video thumbnail",
+   "order": 1156,
+   "group": "Image descriptions & hints"
+  },
+  "work.157": {
+   "page": "work",
+   "section": "s04",
+   "type": "text",
+   "label": "Shoot",
+   "order": 1157
+  },
+  "work.158": {
+   "page": "work",
+   "section": "s04",
+   "type": "text",
+   "label": "Google Drive file ID: 1MME21fUIDUpVHd8yv4aewXECg2MsrEdR",
+   "order": 1158,
+   "group": "Embedded videos"
+  },
+  "work.159": {
+   "page": "work",
+   "section": "s04",
+   "type": "image",
+   "label": "Image: thumbnail-63a54a.jpg",
+   "order": 1159
+  },
+  "work.160": {
+   "page": "work",
+   "section": "s04",
+   "type": "text",
+   "label": "alt: Shoot video thumbnail",
+   "order": 1160,
+   "group": "Image descriptions & hints"
+  },
+  "work.161": {
+   "page": "work",
+   "section": "s04",
+   "type": "text",
+   "label": "Shoot",
+   "order": 1161
+  },
+  "work.162": {
+   "page": "work",
+   "section": "s04",
+   "type": "text",
+   "label": "Google Drive file ID: 1RIz-JkGJq6VShSRSA8sBpK9uTUO02NUh",
+   "order": 1162,
+   "group": "Embedded videos"
+  },
+  "work.163": {
+   "page": "work",
+   "section": "s04",
+   "type": "image",
+   "label": "Image: thumbnail-858004.jpg",
+   "order": 1163
+  },
+  "work.164": {
+   "page": "work",
+   "section": "s04",
+   "type": "text",
+   "label": "alt: Shoot video thumbnail",
+   "order": 1164,
+   "group": "Image descriptions & hints"
+  },
+  "work.165": {
+   "page": "work",
+   "section": "s04",
+   "type": "text",
+   "label": "Shoot",
+   "order": 1165
+  },
+  "work.166": {
+   "page": "work",
+   "section": "s04",
+   "type": "text",
+   "label": "Google Drive file ID: 1ugOnBUnV8L1rxFohad5nsNWhM095M8gD",
+   "order": 1166,
+   "group": "Embedded videos"
+  },
+  "work.167": {
+   "page": "work",
+   "section": "s04",
+   "type": "image",
+   "label": "Image: thumbnail-3b1529.jpg",
+   "order": 1167
+  },
+  "work.168": {
+   "page": "work",
+   "section": "s04",
+   "type": "text",
+   "label": "alt: Shoot video thumbnail",
+   "order": 1168,
+   "group": "Image descriptions & hints"
+  },
+  "work.169": {
+   "page": "work",
+   "section": "s04",
+   "type": "text",
+   "label": "Shoot",
+   "order": 1169
+  },
+  "work.170": {
+   "page": "work",
+   "section": "s04",
+   "type": "video",
+   "label": "Video: vidssave.com product shoot raw 720P.mp4",
+   "order": 1170,
+   "pair": "work.171"
+  },
+  "work.171": {
+   "page": "work",
+   "section": "s04",
+   "type": "image",
+   "label": "Video poster: ea1cd4da.jpg",
+   "order": 1171
+  },
+  "work.172": {
+   "page": "work",
+   "section": "s04",
+   "type": "text",
+   "label": "Shoot",
+   "order": 1172
+  },
+  "work.173": {
+   "page": "work",
+   "section": "s04",
+   "type": "text",
+   "label": "Google Drive file ID: 1oyLeAC78JUNSfpHx2AT2K0BN7l2Ns8hd",
+   "order": 1173,
+   "group": "Embedded videos"
+  },
+  "work.174": {
+   "page": "work",
+   "section": "s04",
+   "type": "image",
+   "label": "Image: thumbnail-c15ddd.jpg",
+   "order": 1174
+  },
+  "work.175": {
+   "page": "work",
+   "section": "s04",
+   "type": "text",
+   "label": "alt: Shoot video thumbnail",
+   "order": 1175,
+   "group": "Image descriptions & hints"
+  },
+  "work.176": {
+   "page": "work",
+   "section": "s04",
+   "type": "text",
+   "label": "Shoot",
+   "order": 1176
+  },
+  "work.177": {
+   "page": "work",
+   "section": "s04",
+   "type": "text",
+   "label": "Google Drive file ID: 1ERgfxq2eUY57ehDjmDasblDhsLLWomcr",
+   "order": 1177,
+   "group": "Embedded videos"
+  },
+  "work.178": {
+   "page": "work",
+   "section": "s04",
+   "type": "image",
+   "label": "Image: thumbnail-7dcf62.jpg",
+   "order": 1178
+  },
+  "work.179": {
+   "page": "work",
+   "section": "s04",
+   "type": "text",
+   "label": "alt: Shoot video thumbnail",
+   "order": 1179,
+   "group": "Image descriptions & hints"
+  },
+  "work.180": {
+   "page": "work",
+   "section": "s04",
+   "type": "text",
+   "label": "Shoot",
+   "order": 1180
+  },
+  "work.181": {
+   "page": "work",
+   "section": "s04",
+   "type": "text",
+   "label": "Google Drive file ID: 1RIwPsSOH0d-L7YDoqyb0PL2Gf_34s8yh",
+   "order": 1181,
+   "group": "Embedded videos"
+  },
+  "work.182": {
+   "page": "work",
+   "section": "s04",
+   "type": "image",
+   "label": "Image: thumbnail-213f92.jpg",
+   "order": 1182
+  },
+  "work.183": {
+   "page": "work",
+   "section": "s04",
+   "type": "text",
+   "label": "alt: Shoot video thumbnail",
+   "order": 1183,
+   "group": "Image descriptions & hints"
+  },
+  "work.184": {
+   "page": "work",
+   "section": "s04",
+   "type": "text",
+   "label": "Shoot",
+   "order": 1184
+  },
+  "work.185": {
+   "page": "work",
+   "section": "s04",
+   "type": "text",
+   "label": "YouTube video ID: DTVcAOtFeA8",
+   "order": 1185,
+   "group": "Embedded videos"
+  },
+  "work.186": {
+   "page": "work",
+   "section": "s04",
+   "type": "image",
+   "label": "Image: hqdefault-2fe972.jpg",
+   "order": 1186
+  },
+  "work.187": {
+   "page": "work",
+   "section": "s04",
+   "type": "text",
+   "label": "alt: Shoot video thumbnail",
+   "order": 1187,
+   "group": "Image descriptions & hints"
+  },
+  "work.188": {
+   "page": "work",
+   "section": "s04",
+   "type": "text",
+   "label": "Shoot",
+   "order": 1188
+  },
+  "work.189": {
+   "page": "work",
+   "section": "s04",
+   "type": "text",
+   "label": "YouTube video ID: JMxNA7u8hkw",
+   "order": 1189,
+   "group": "Embedded videos"
+  },
+  "work.190": {
+   "page": "work",
+   "section": "s04",
+   "type": "image",
+   "label": "Image: hqdefault-9061f2.jpg",
+   "order": 1190
+  },
+  "work.191": {
+   "page": "work",
+   "section": "s04",
+   "type": "text",
+   "label": "alt: Shoot video thumbnail",
+   "order": 1191,
+   "group": "Image descriptions & hints"
+  },
+  "work.192": {
+   "page": "work",
+   "section": "s04",
+   "type": "text",
+   "label": "Shoot",
+   "order": 1192
+  },
+  "work.193": {
+   "page": "work",
+   "section": "s04",
+   "type": "text",
+   "label": "YouTube video ID: DD7JSDck-cc",
+   "order": 1193,
+   "group": "Embedded videos"
+  },
+  "work.194": {
+   "page": "work",
+   "section": "s04",
+   "type": "image",
+   "label": "Image: hqdefault-1bb568.jpg",
+   "order": 1194
+  },
+  "work.195": {
+   "page": "work",
+   "section": "s04",
+   "type": "text",
+   "label": "alt: Shoot video thumbnail",
+   "order": 1195,
+   "group": "Image descriptions & hints"
+  },
+  "work.196": {
+   "page": "work",
+   "section": "s04",
+   "type": "text",
+   "label": "Shoot",
+   "order": 1196
+  },
+  "work.197": {
+   "page": "work",
+   "section": "s04",
+   "type": "video",
+   "label": "Video: vidssave.com veyrox media x skin dr. raw shoot .mp4",
+   "order": 1197,
+   "pair": "work.198"
+  },
+  "work.198": {
+   "page": "work",
+   "section": "s04",
+   "type": "image",
+   "label": "Video poster: f567edd2.jpg",
+   "order": 1198
+  },
+  "work.199": {
+   "page": "work",
+   "section": "s04",
+   "type": "text",
+   "label": "Shoot",
+   "order": 1199
+  },
+  "work.200": {
+   "page": "work",
+   "section": "s04",
+   "type": "video",
+   "label": "Video: vidssave.com veyroxmedia shoot bts 720P.mp4",
+   "order": 1200,
+   "pair": "work.201"
+  },
+  "work.201": {
+   "page": "work",
+   "section": "s04",
+   "type": "image",
+   "label": "Video poster: dbfb6aca.jpg",
+   "order": 1201
+  },
+  "work.202": {
+   "page": "work",
+   "section": "s04",
+   "type": "text",
+   "label": "BTS",
+   "order": 1202
+  },
+  "work.203": {
+   "page": "work",
+   "section": "s04",
+   "type": "text",
+   "label": "Google Drive file ID: 1uzvc02sT6INtud2TuAeEBga6XtvKn_Ps",
+   "order": 1203,
+   "group": "Embedded videos"
+  },
+  "work.204": {
+   "page": "work",
+   "section": "s04",
+   "type": "image",
+   "label": "Image: thumbnail-be9257.jpg",
+   "order": 1204
+  },
+  "work.205": {
+   "page": "work",
+   "section": "s04",
+   "type": "text",
+   "label": "alt: Shoot video thumbnail",
+   "order": 1205,
+   "group": "Image descriptions & hints"
+  },
+  "work.206": {
+   "page": "work",
+   "section": "s04",
+   "type": "text",
+   "label": "Shoot",
+   "order": 1206
+  },
+  "work.207": {
+   "page": "work",
+   "section": "s04",
+   "type": "text",
+   "label": "Google Drive file ID: 1tzxyWAFbOO4YsdhjAA2ptD7EVYdq2pEW",
+   "order": 1207,
+   "group": "Embedded videos"
+  },
+  "work.208": {
+   "page": "work",
+   "section": "s04",
+   "type": "image",
+   "label": "Image: thumbnail-873112.jpg",
+   "order": 1208
+  },
+  "work.209": {
+   "page": "work",
+   "section": "s04",
+   "type": "text",
+   "label": "alt: Shoot video thumbnail",
+   "order": 1209,
+   "group": "Image descriptions & hints"
+  },
+  "work.210": {
+   "page": "work",
+   "section": "s04",
+   "type": "text",
+   "label": "Shoot",
+   "order": 1210
+  },
+  "work.211": {
+   "page": "work",
+   "section": "s04",
+   "type": "text",
+   "label": "YouTube video ID: ns6VpnFn2L0",
+   "order": 1211,
+   "group": "Embedded videos"
+  },
+  "work.212": {
+   "page": "work",
+   "section": "s04",
+   "type": "image",
+   "label": "Image: hqdefault-74fe61.jpg",
+   "order": 1212
+  },
+  "work.213": {
+   "page": "work",
+   "section": "s04",
+   "type": "text",
+   "label": "alt: Shoot video thumbnail",
+   "order": 1213,
+   "group": "Image descriptions & hints"
+  },
+  "work.214": {
+   "page": "work",
+   "section": "s04",
+   "type": "text",
+   "label": "Shoot",
+   "order": 1214
+  },
+  "work.215": {
+   "page": "work",
+   "section": "s04",
+   "type": "text",
+   "label": "YouTube video ID: wFW05pJlTsM",
+   "order": 1215,
+   "group": "Embedded videos"
+  },
+  "work.216": {
+   "page": "work",
+   "section": "s04",
+   "type": "image",
+   "label": "Image: hqdefault-9a0ffd.jpg",
+   "order": 1216
+  },
+  "work.217": {
+   "page": "work",
+   "section": "s04",
+   "type": "text",
+   "label": "alt: Shoot video thumbnail",
+   "order": 1217,
+   "group": "Image descriptions & hints"
+  },
+  "work.218": {
+   "page": "work",
+   "section": "s04",
+   "type": "text",
+   "label": "Shoot",
+   "order": 1218
+  },
+  "work.219": {
+   "page": "work",
+   "section": "s05",
+   "type": "text",
+   "label": "Let's Work Together",
+   "order": 1219
+  },
+  "work.220": {
+   "page": "work",
+   "section": "s05",
+   "type": "text",
+   "label": "Ready to create something great?",
+   "order": 1220
+  },
+  "work.221": {
+   "page": "work",
+   "section": "s05",
+   "type": "text",
+   "label": "Tell us about your project \u2014 we'll handle the rest.",
+   "order": 1221
+  },
+  "work.222": {
+   "page": "work",
+   "section": "s05",
+   "type": "text",
+   "label": "Start a Project ",
+   "order": 1222
+  },
+  "work.223": {
+   "page": "work",
+   "section": "s05",
+   "type": "text",
+   "label": "\u2197",
+   "order": 1223
+  },
+  "work.224": {
+   "page": "work",
+   "section": "s05",
+   "type": "url",
+   "label": "Link: WhatsApp Us \u25b8",
+   "order": 1224,
+   "group": "Links"
+  },
+  "work.225": {
+   "page": "work",
+   "section": "s05",
+   "type": "text",
+   "label": "WhatsApp Us ",
+   "order": 1225
+  },
+  "work.226": {
+   "page": "work",
+   "section": "s05",
+   "type": "text",
+   "label": "\u25b8",
+   "order": 1226
+  },
+  "work.meta.title": {
+   "page": "work",
+   "section": "seo",
+   "type": "text",
+   "label": "Browser tab title",
+   "order": 1
+  },
+  "work.meta.description": {
+   "page": "work",
+   "section": "seo",
+   "type": "longtext",
+   "label": "Search-engine description",
+   "order": 2
+  },
+  "about.001": {
+   "page": "about",
+   "section": "s01",
+   "type": "text",
+   "label": "About [brand]",
+   "order": 1001
+  },
+  "about.002": {
+   "page": "about",
+   "section": "s01",
+   "type": "text",
+   "label": "Creativity, strategy and technology \u2014 combined",
+   "order": 1002
+  },
+  "about.003": {
+   "page": "about",
+   "section": "s02",
+   "type": "text",
+   "label": "[BRAND] is a creative digital agency focused on helping brands grow th",
+   "order": 1003
+  },
+  "about.004": {
+   "page": "about",
+   "section": "s02",
+   "type": "text",
+   "label": "impactful visuals",
+   "order": 1004
+  },
+  "about.005": {
+   "page": "about",
+   "section": "s02",
+   "type": "text",
+   "label": " and smart digital solutions.",
+   "order": 1005
+  },
+  "about.006": {
+   "page": "about",
+   "section": "s02",
+   "type": "longtext",
+   "label": "We combine creativity, strategy, and technology to deliver professiona",
+   "order": 1006
+  },
+  "about.007": {
+   "page": "about",
+   "section": "s02",
+   "type": "longtext",
+   "label": "Our mission is simple: create content and experiences that not only lo",
+   "order": 1007
+  },
+  "about.008": {
+   "page": "about",
+   "section": "s02",
+   "type": "longtext",
+   "label": "At [BRAND], every project is designed with attention to detail, premiu",
+   "order": 1008
+  },
+  "about.009": {
+   "page": "about",
+   "section": "s02",
+   "type": "text",
+   "label": "Detail-first",
+   "order": 1009
+  },
+  "about.010": {
+   "page": "about",
+   "section": "s02",
+   "type": "text",
+   "label": "Every frame, pixel and line of code reviewed before it ships.",
+   "order": 1010
+  },
+  "about.011": {
+   "page": "about",
+   "section": "s02",
+   "type": "text",
+   "label": "Premium quality",
+   "order": 1011
+  },
+  "about.012": {
+   "page": "about",
+   "section": "s02",
+   "type": "text",
+   "label": "No templated shortcuts \u2014 every deliverable is built for the brand it's",
+   "order": 1012
+  },
+  "about.013": {
+   "page": "about",
+   "section": "s02",
+   "type": "text",
+   "label": "Results-driven",
+   "order": 1013
+  },
+  "about.014": {
+   "page": "about",
+   "section": "s02",
+   "type": "text",
+   "label": "Design and content decisions are made to move real business metrics.",
+   "order": 1014
+  },
+  "about.015": {
+   "page": "about",
+   "section": "s02",
+   "type": "text",
+   "label": "Global-ready",
+   "order": 1015
+  },
+  "about.016": {
+   "page": "about",
+   "section": "s02",
+   "type": "text",
+   "label": "We work with clients worldwide across every time zone.",
+   "order": 1016
+  },
+  "about.017": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "The People Behind [brand]",
+   "order": 1017
+  },
+  "about.018": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "Heading: Meet Our Founders",
+   "order": 1018,
+   "heading": true
+  },
+  "about.019": {
+   "page": "about",
+   "section": "s03",
+   "type": "image",
+   "label": "Image: founder.jpg",
+   "order": 1019
+  },
+  "about.020": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "alt: Founder Name, Founder of Creator Souls",
+   "order": 1020,
+   "group": "Image descriptions & hints"
+  },
+  "about.021": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "Founder Name \u2014 Founder, [brand]",
+   "order": 1021
+  },
+  "about.022": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "\u2014",
+   "order": 1022
+  },
+  "about.023": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "Years Experience",
+   "order": 1023
+  },
+  "about.024": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "\u2014",
+   "order": 1024
+  },
+  "about.025": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "Projects Delivered",
+   "order": 1025
+  },
+  "about.026": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "Video Editing",
+   "order": 1026
+  },
+  "about.027": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "Videography",
+   "order": 1027
+  },
+  "about.028": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "Web Development",
+   "order": 1028
+  },
+  "about.029": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "Graphic Design",
+   "order": 1029
+  },
+  "about.030": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "Motion Graphics",
+   "order": 1030
+  },
+  "about.031": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "UGC Ads",
+   "order": 1031
+  },
+  "about.032": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "Lead Generation",
+   "order": 1032
+  },
+  "about.033": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "Social Media Marketing",
+   "order": 1033
+  },
+  "about.034": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "Founder Name",
+   "order": 1034
+  },
+  "about.035": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "Founder, [brand]",
+   "order": 1035
+  },
+  "about.036": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "Add the founder's story here.",
+   "order": 1036
+  },
+  "about.037": {
+   "page": "about",
+   "section": "s03",
+   "type": "image",
+   "label": "Image: founder-ajay.jpg",
+   "order": 1037
+  },
+  "about.038": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "alt: Co-Founder Name, Co-Founder of Creator Souls",
+   "order": 1038,
+   "group": "Image descriptions & hints"
+  },
+  "about.039": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "Co-Founder Name \u2014 Co-Founder, [brand]",
+   "order": 1039
+  },
+  "about.040": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "\u2014",
+   "order": 1040
+  },
+  "about.041": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "Years Experience",
+   "order": 1041
+  },
+  "about.042": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "\u2014",
+   "order": 1042
+  },
+  "about.043": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "Projects Delivered",
+   "order": 1043
+  },
+  "about.044": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "Cinematography",
+   "order": 1044
+  },
+  "about.045": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "Camera Operation",
+   "order": 1045
+  },
+  "about.046": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "Video Production",
+   "order": 1046
+  },
+  "about.047": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "Brand & Commercial Shoots",
+   "order": 1047
+  },
+  "about.048": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "Social Media & Reels",
+   "order": 1048
+  },
+  "about.049": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "Short Films",
+   "order": 1049
+  },
+  "about.050": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "Content Creation",
+   "order": 1050
+  },
+  "about.051": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "Brand Collaborations",
+   "order": 1051
+  },
+  "about.052": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "Co-Founder Name",
+   "order": 1052
+  },
+  "about.053": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "Co-Founder, [brand]",
+   "order": 1053
+  },
+  "about.054": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "Add the founder's story here.",
+   "order": 1054
+  },
+  "about.055": {
+   "page": "about",
+   "section": "s04",
+   "type": "text",
+   "label": "FAQ",
+   "order": 1055
+  },
+  "about.056": {
+   "page": "about",
+   "section": "s04",
+   "type": "text",
+   "label": "Questions, answered",
+   "order": 1056
+  },
+  "about.057": {
+   "page": "about",
+   "section": "s04",
+   "type": "text",
+   "label": "How long does a project take? ",
+   "order": 1057
+  },
+  "about.058": {
+   "page": "about",
+   "section": "s04",
+   "type": "text",
+   "label": "+",
+   "order": 1058
+  },
+  "about.059": {
+   "page": "about",
+   "section": "s04",
+   "type": "longtext",
+   "label": "Project timelines depend on the scope, but most projects are completed",
+   "order": 1059
+  },
+  "about.060": {
+   "page": "about",
+   "section": "s04",
+   "type": "text",
+   "label": "Do you provide revisions? ",
+   "order": 1060
+  },
+  "about.061": {
+   "page": "about",
+   "section": "s04",
+   "type": "text",
+   "label": "+",
+   "order": 1061
+  },
+  "about.062": {
+   "page": "about",
+   "section": "s04",
+   "type": "text",
+   "label": "Yes, revisions are included to ensure complete client satisfaction.",
+   "order": 1062
+  },
+  "about.063": {
+   "page": "about",
+   "section": "s04",
+   "type": "text",
+   "label": "Can you build custom websites? ",
+   "order": 1063
+  },
+  "about.064": {
+   "page": "about",
+   "section": "s04",
+   "type": "text",
+   "label": "+",
+   "order": 1064
+  },
+  "about.065": {
+   "page": "about",
+   "section": "s04",
+   "type": "text",
+   "label": "Absolutely. We create fully customized websites based on your business",
+   "order": 1065
+  },
+  "about.066": {
+   "page": "about",
+   "section": "s04",
+   "type": "text",
+   "label": "Do you work with international clients? ",
+   "order": 1066
+  },
+  "about.067": {
+   "page": "about",
+   "section": "s04",
+   "type": "text",
+   "label": "+",
+   "order": 1067
+  },
+  "about.068": {
+   "page": "about",
+   "section": "s04",
+   "type": "text",
+   "label": "Yes, we work with clients worldwide.",
+   "order": 1068
+  },
+  "about.069": {
+   "page": "about",
+   "section": "s04",
+   "type": "text",
+   "label": "Is our content safe? ",
+   "order": 1069
+  },
+  "about.070": {
+   "page": "about",
+   "section": "s04",
+   "type": "text",
+   "label": "+",
+   "order": 1070
+  },
+  "about.071": {
+   "page": "about",
+   "section": "s04",
+   "type": "longtext",
+   "label": "Yes, your content will always be private and we can't share your data ",
+   "order": 1071
+  },
+  "about.meta.title": {
+   "page": "about",
+   "section": "seo",
+   "type": "text",
+   "label": "Browser tab title",
+   "order": 1
+  },
+  "about.meta.description": {
+   "page": "about",
+   "section": "seo",
+   "type": "longtext",
+   "label": "Search-engine description",
+   "order": 2
+  },
+  "blog.001": {
+   "page": "blog",
+   "section": "s01",
+   "type": "text",
+   "label": "Blog",
+   "order": 1001
+  },
+  "blog.002": {
+   "page": "blog",
+   "section": "s01",
+   "type": "text",
+   "label": "Heading: Insights That Help Your Brand Grow",
+   "order": 1002,
+   "heading": true
+  },
+  "blog.003": {
+   "page": "blog",
+   "section": "s01",
+   "type": "longtext",
+   "label": "Practical, no-fluff insights on video editing, videography, web design",
+   "order": 1003
+  },
+  "blog.004": {
+   "page": "blog",
+   "section": "s02",
+   "type": "image",
+   "label": "Image: photo-1574717024653-61fd2cf4d44d.jpg",
+   "order": 1004
+  },
+  "blog.005": {
+   "page": "blog",
+   "section": "s02",
+   "type": "text",
+   "label": "alt: Professional video editing workspace with monitors",
+   "order": 1005,
+   "group": "Image descriptions & hints"
+  },
+  "blog.006": {
+   "page": "blog",
+   "section": "s02",
+   "type": "text",
+   "label": "Video Editing",
+   "order": 1006
+  },
+  "blog.007": {
+   "page": "blog",
+   "section": "s02",
+   "type": "text",
+   "label": "How Professional Video Editing Can 10x Your Brand's Content Performanc",
+   "order": 1007
+  },
+  "blog.008": {
+   "page": "blog",
+   "section": "s02",
+   "type": "longtext",
+   "label": "Most brands underestimate how much video editing affects viewer retent",
+   "order": 1008
+  },
+  "blog.009": {
+   "page": "blog",
+   "section": "s02",
+   "type": "text",
+   "label": "8 min read",
+   "order": 1009
+  },
+  "blog.010": {
+   "page": "blog",
+   "section": "s02",
+   "type": "text",
+   "label": "\u00b7",
+   "order": 1010
+  },
+  "blog.011": {
+   "page": "blog",
+   "section": "s02",
+   "type": "text",
+   "label": "Video Editing",
+   "order": 1011
+  },
+  "blog.012": {
+   "page": "blog",
+   "section": "s02",
+   "type": "text",
+   "label": "V",
+   "order": 1012
+  },
+  "blog.013": {
+   "page": "blog",
+   "section": "s02",
+   "type": "text",
+   "label": " By [brand] Team \u00b7 Updated Aug 2026",
+   "order": 1013
+  },
+  "blog.014": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "All Articles",
+   "order": 1014
+  },
+  "blog.015": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Video Editing",
+   "order": 1015
+  },
+  "blog.016": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Videography",
+   "order": 1016
+  },
+  "blog.017": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Web Design",
+   "order": 1017
+  },
+  "blog.018": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Social Media",
+   "order": 1018
+  },
+  "blog.019": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Graphic Design",
+   "order": 1019
+  },
+  "blog.020": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Motion Graphics",
+   "order": 1020
+  },
+  "blog.021": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "UGC Ads",
+   "order": 1021
+  },
+  "blog.022": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Lead Generation",
+   "order": 1022
+  },
+  "blog.023": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Strategy",
+   "order": 1023
+  },
+  "blog.024": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "placeholder: Search articles\u2026",
+   "order": 1024,
+   "group": "Image descriptions & hints"
+  },
+  "blog.025": {
+   "page": "blog",
+   "section": "s03",
+   "type": "image",
+   "label": "Image: photo-1467232004584-a241de8bcf5d.jpg",
+   "order": 1025
+  },
+  "blog.026": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "alt: Modern website design displayed on a laptop screen",
+   "order": 1026,
+   "group": "Image descriptions & hints"
+  },
+  "blog.027": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Website Design",
+   "order": 1027
+  },
+  "blog.028": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Why Your Website Is Losing Customers (And How to Fix It)",
+   "order": 1028
+  },
+  "blog.029": {
+   "page": "blog",
+   "section": "s03",
+   "type": "longtext",
+   "label": "A slow, outdated, or confusing website doesn't just cost you leads \u2014 i",
+   "order": 1029
+  },
+  "blog.030": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "6 min read",
+   "order": 1030
+  },
+  "blog.031": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "\u00b7",
+   "order": 1031
+  },
+  "blog.032": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Website Design & Development",
+   "order": 1032
+  },
+  "blog.033": {
+   "page": "blog",
+   "section": "s03",
+   "type": "image",
+   "label": "Image: photo-1563986768494-4dee2763ff3f.jpg",
+   "order": 1033
+  },
+  "blog.034": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "alt: Social media marketing strategy on screen",
+   "order": 1034,
+   "group": "Image descriptions & hints"
+  },
+  "blog.035": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Social Media",
+   "order": 1035
+  },
+  "blog.036": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "The Social Media Growth Blueprint: From 0 to 10K Followers",
+   "order": 1036
+  },
+  "blog.037": {
+   "page": "blog",
+   "section": "s03",
+   "type": "longtext",
+   "label": "Growing a social media account from scratch isn't luck \u2014 it's a repeat",
+   "order": 1037
+  },
+  "blog.038": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "7 min read",
+   "order": 1038
+  },
+  "blog.039": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "\u00b7",
+   "order": 1039
+  },
+  "blog.040": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Social Media Marketing",
+   "order": 1040
+  },
+  "blog.041": {
+   "page": "blog",
+   "section": "s03",
+   "type": "image",
+   "label": "Image: photo-1561070791-2526d30994b5.jpg",
+   "order": 1041
+  },
+  "blog.042": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "alt: Graphic design colour swatches and creative tools",
+   "order": 1042,
+   "group": "Image descriptions & hints"
+  },
+  "blog.043": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Graphic Design",
+   "order": 1043
+  },
+  "blog.044": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "How Great Graphic Design Builds Brand Trust and Drives Sales",
+   "order": 1044
+  },
+  "blog.045": {
+   "page": "blog",
+   "section": "s03",
+   "type": "longtext",
+   "label": "People make buying decisions based on how a brand looks before they re",
+   "order": 1045
+  },
+  "blog.046": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "5 min read",
+   "order": 1046
+  },
+  "blog.047": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "\u00b7",
+   "order": 1047
+  },
+  "blog.048": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Graphic Designing",
+   "order": 1048
+  },
+  "blog.049": {
+   "page": "blog",
+   "section": "s03",
+   "type": "image",
+   "label": "Image: photo-1550745165-9bc0b252726f.jpg",
+   "order": 1049
+  },
+  "blog.050": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "alt: Motion graphics animation rendered on a screen",
+   "order": 1050,
+   "group": "Image descriptions & hints"
+  },
+  "blog.051": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Motion Graphics",
+   "order": 1051
+  },
+  "blog.052": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Why Motion Graphics Are the Secret Weapon of Top Brands",
+   "order": 1052
+  },
+  "blog.053": {
+   "page": "blog",
+   "section": "s03",
+   "type": "longtext",
+   "label": "Static content is forgettable. Motion graphics \u2014 logo reveals, animate",
+   "order": 1053
+  },
+  "blog.054": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "5 min read",
+   "order": 1054
+  },
+  "blog.055": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "\u00b7",
+   "order": 1055
+  },
+  "blog.056": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Motion Graphics",
+   "order": 1056
+  },
+  "blog.057": {
+   "page": "blog",
+   "section": "s03",
+   "type": "image",
+   "label": "Image: photo-1719937051157-d3d81cc28e86.jpg",
+   "order": 1057
+  },
+  "blog.058": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "alt: Creator filming authentic UGC-style content on phone",
+   "order": 1058,
+   "group": "Image descriptions & hints"
+  },
+  "blog.059": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "UGC Ads",
+   "order": 1059
+  },
+  "blog.060": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "UGC Ads: Why Authentic Content Outperforms Traditional Ads Every Time",
+   "order": 1060
+  },
+  "blog.061": {
+   "page": "blog",
+   "section": "s03",
+   "type": "longtext",
+   "label": "Consumers have trained themselves to scroll past polished ads. UGC-sty",
+   "order": 1061
+  },
+  "blog.062": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "6 min read",
+   "order": 1062
+  },
+  "blog.063": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "\u00b7",
+   "order": 1063
+  },
+  "blog.064": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "UGC Ads",
+   "order": 1064
+  },
+  "blog.065": {
+   "page": "blog",
+   "section": "s03",
+   "type": "image",
+   "label": "Image: photo-1460925895917-afdab827c52f.jpg",
+   "order": 1065
+  },
+  "blog.066": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "alt: Lead generation funnel and analytics dashboard",
+   "order": 1066,
+   "group": "Image descriptions & hints"
+  },
+  "blog.067": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Lead Generation",
+   "order": 1067
+  },
+  "blog.068": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Lead Generation 101: How to Build a System That Fills Your Pipeline",
+   "order": 1068
+  },
+  "blog.069": {
+   "page": "blog",
+   "section": "s03",
+   "type": "longtext",
+   "label": "Most businesses don't have a lead problem \u2014 they have a system problem",
+   "order": 1069
+  },
+  "blog.070": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "7 min read",
+   "order": 1070
+  },
+  "blog.071": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "\u00b7",
+   "order": 1071
+  },
+  "blog.072": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Lead Generation",
+   "order": 1072
+  },
+  "blog.073": {
+   "page": "blog",
+   "section": "s03",
+   "type": "image",
+   "label": "Image: photo-1635360381874-edd74cbd57f3.jpg",
+   "order": 1073
+  },
+  "blog.074": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "alt: Professional videographer filming on a cinema camera",
+   "order": 1074,
+   "group": "Image descriptions & hints"
+  },
+  "blog.075": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Videography",
+   "order": 1075
+  },
+  "blog.076": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Videography vs Video Editing: What's the Difference (And Why You Need ",
+   "order": 1076
+  },
+  "blog.077": {
+   "page": "blog",
+   "section": "s03",
+   "type": "longtext",
+   "label": "People use these terms interchangeably, but they're two different skil",
+   "order": 1077
+  },
+  "blog.078": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "6 min read",
+   "order": 1078
+  },
+  "blog.079": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "\u00b7",
+   "order": 1079
+  },
+  "blog.080": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Videography",
+   "order": 1080
+  },
+  "blog.081": {
+   "page": "blog",
+   "section": "s03",
+   "type": "image",
+   "label": "Image: photo-1654723011680-0e037c2a4f18.jpg",
+   "order": 1081
+  },
+  "blog.082": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "alt: Behind the scenes of a corporate videography shoot",
+   "order": 1082,
+   "group": "Image descriptions & hints"
+  },
+  "blog.083": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Videography",
+   "order": 1083
+  },
+  "blog.084": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "5 Signs Your Business Needs Professional Videography (Not Just a Phone",
+   "order": 1084
+  },
+  "blog.085": {
+   "page": "blog",
+   "section": "s03",
+   "type": "longtext",
+   "label": "Phone footage works for casual social posts, but it starts costing you",
+   "order": 1085
+  },
+  "blog.086": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "5 min read",
+   "order": 1086
+  },
+  "blog.087": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "\u00b7",
+   "order": 1087
+  },
+  "blog.088": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Videography",
+   "order": 1088
+  },
+  "blog.089": {
+   "page": "blog",
+   "section": "s03",
+   "type": "image",
+   "label": "Image: photo-1574717024653-61fd2cf4d44d-167035.jpg",
+   "order": 1089
+  },
+  "blog.090": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "alt: Editor repurposing footage into multiple short clips",
+   "order": 1090,
+   "group": "Image descriptions & hints"
+  },
+  "blog.091": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Video Editing",
+   "order": 1091
+  },
+  "blog.092": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Long-Form vs Short-Form Editing: Turn One Shoot Into 20 Pieces of Cont",
+   "order": 1092
+  },
+  "blog.093": {
+   "page": "blog",
+   "section": "s03",
+   "type": "longtext",
+   "label": "The most efficient brands don't film more \u2014 they edit smarter. A singl",
+   "order": 1093
+  },
+  "blog.094": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "6 min read",
+   "order": 1094
+  },
+  "blog.095": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "\u00b7",
+   "order": 1095
+  },
+  "blog.096": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Video Editing",
+   "order": 1096
+  },
+  "blog.097": {
+   "page": "blog",
+   "section": "s03",
+   "type": "image",
+   "label": "Image: photo-1750056393331-82e69d28c9d9.png",
+   "order": 1097
+  },
+  "blog.098": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "alt: On-page SEO checklist shown on a website builder screen",
+   "order": 1098,
+   "group": "Image descriptions & hints"
+  },
+  "blog.099": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Website Design",
+   "order": 1099
+  },
+  "blog.100": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "SEO for Small Business Websites: 7 On-Page Fixes That Actually Move Ra",
+   "order": 1100
+  },
+  "blog.101": {
+   "page": "blog",
+   "section": "s03",
+   "type": "longtext",
+   "label": "Most small business sites aren't losing search rankings because of som",
+   "order": 1101
+  },
+  "blog.102": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "8 min read",
+   "order": 1102
+  },
+  "blog.103": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "\u00b7",
+   "order": 1103
+  },
+  "blog.104": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Website Design & Development",
+   "order": 1104
+  },
+  "blog.105": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "alt: Comparison of Instagram Reels, TikTok and YouTube Shorts on ",
+   "order": 1105,
+   "group": "Image descriptions & hints"
+  },
+  "blog.106": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Social Media",
+   "order": 1106
+  },
+  "blog.107": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Reels vs TikTok vs Shorts: Where Should Your Brand Post First?",
+   "order": 1107
+  },
+  "blog.108": {
+   "page": "blog",
+   "section": "s03",
+   "type": "longtext",
+   "label": "Each platform rewards different behavior. TikTok favors raw, fast tren",
+   "order": 1108
+  },
+  "blog.109": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "6 min read",
+   "order": 1109
+  },
+  "blog.110": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "\u00b7",
+   "order": 1110
+  },
+  "blog.111": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Social Media Marketing",
+   "order": 1111
+  },
+  "blog.112": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "alt: Brand identity moodboard with logo, colours and typography",
+   "order": 1112,
+   "group": "Image descriptions & hints"
+  },
+  "blog.113": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Graphic Design",
+   "order": 1113
+  },
+  "blog.114": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Brand Identity 101: Why Your Logo Is the Least Important Part of Brand",
+   "order": 1114
+  },
+  "blog.115": {
+   "page": "blog",
+   "section": "s03",
+   "type": "longtext",
+   "label": "Founders obsess over the perfect logo, then use five different fonts a",
+   "order": 1115
+  },
+  "blog.116": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "6 min read",
+   "order": 1116
+  },
+  "blog.117": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "\u00b7",
+   "order": 1117
+  },
+  "blog.118": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Graphic Designing",
+   "order": 1118
+  },
+  "blog.119": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "alt: Explainer video storyboard with animated icons",
+   "order": 1119,
+   "group": "Image descriptions & hints"
+  },
+  "blog.120": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Motion Graphics",
+   "order": 1120
+  },
+  "blog.121": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "How Explainer Videos Reduce Customer Support Tickets by 40%",
+   "order": 1121
+  },
+  "blog.122": {
+   "page": "blog",
+   "section": "s03",
+   "type": "longtext",
+   "label": "When customers don't understand how a product works, they either aband",
+   "order": 1122
+  },
+  "blog.123": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "5 min read",
+   "order": 1123
+  },
+  "blog.124": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "\u00b7",
+   "order": 1124
+  },
+  "blog.125": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Motion Graphics",
+   "order": 1125
+  },
+  "blog.126": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "alt: UGC creator script and brief on a clipboard",
+   "order": 1126,
+   "group": "Image descriptions & hints"
+  },
+  "blog.127": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "UGC Ads",
+   "order": 1127
+  },
+  "blog.128": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "How to Brief a UGC Creator: A Script Template That Actually Converts",
+   "order": 1128
+  },
+  "blog.129": {
+   "page": "blog",
+   "section": "s03",
+   "type": "longtext",
+   "label": "Bad UGC briefs produce content that feels scripted and stiff \u2014 which d",
+   "order": 1129
+  },
+  "blog.130": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "7 min read",
+   "order": 1130
+  },
+  "blog.131": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "\u00b7",
+   "order": 1131
+  },
+  "blog.132": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "UGC Ads",
+   "order": 1132
+  },
+  "blog.133": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "alt: Landing page copywriting and conversion rate chart",
+   "order": 1133,
+   "group": "Image descriptions & hints"
+  },
+  "blog.134": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Lead Generation",
+   "order": 1134
+  },
+  "blog.135": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Landing Page Copywriting: The 5-Second Test Every Page Must Pass",
+   "order": 1135
+  },
+  "blog.136": {
+   "page": "blog",
+   "section": "s03",
+   "type": "longtext",
+   "label": "If a stranger can't understand what you offer, who it's for, and what ",
+   "order": 1136
+  },
+  "blog.137": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "6 min read",
+   "order": 1137
+  },
+  "blog.138": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "\u00b7",
+   "order": 1138
+  },
+  "blog.139": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Lead Generation",
+   "order": 1139
+  },
+  "blog.140": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "alt: Content calendar planning on a desk",
+   "order": 1140,
+   "group": "Image descriptions & hints"
+  },
+  "blog.141": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Strategy",
+   "order": 1141
+  },
+  "blog.142": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Content Calendar Templates: How to Plan a Month of Content in 2 Hours",
+   "order": 1142
+  },
+  "blog.143": {
+   "page": "blog",
+   "section": "s03",
+   "type": "longtext",
+   "label": "Most content burnout doesn't come from filming too much \u2014 it comes fro",
+   "order": 1143
+  },
+  "blog.144": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "6 min read",
+   "order": 1144
+  },
+  "blog.145": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "\u00b7",
+   "order": 1145
+  },
+  "blog.146": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Content Strategy",
+   "order": 1146
+  },
+  "blog.147": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "alt: Checklist for choosing a creative agency",
+   "order": 1147,
+   "group": "Image descriptions & hints"
+  },
+  "blog.148": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Strategy",
+   "order": 1148
+  },
+  "blog.149": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "How to Choose a Creative Agency: 8 Questions to Ask Before You Hire",
+   "order": 1149
+  },
+  "blog.150": {
+   "page": "blog",
+   "section": "s03",
+   "type": "longtext",
+   "label": "The wrong agency doesn't just waste your budget \u2014 it wastes months you",
+   "order": 1150
+  },
+  "blog.151": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "7 min read",
+   "order": 1151
+  },
+  "blog.152": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "\u00b7",
+   "order": 1152
+  },
+  "blog.153": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Content Strategy",
+   "order": 1153
+  },
+  "blog.154": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "alt: Corporate videography interview setup with lighting",
+   "order": 1154,
+   "group": "Image descriptions & hints"
+  },
+  "blog.155": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Videography",
+   "order": 1155
+  },
+  "blog.156": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Corporate Videography: What a Professional Brand Film Actually Costs (",
+   "order": 1156
+  },
+  "blog.157": {
+   "page": "blog",
+   "section": "s03",
+   "type": "longtext",
+   "label": "Corporate video pricing confuses most business owners because it isn't",
+   "order": 1157
+  },
+  "blog.158": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "6 min read",
+   "order": 1158
+  },
+  "blog.159": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "\u00b7",
+   "order": 1159
+  },
+  "blog.160": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Videography",
+   "order": 1160
+  },
+  "blog.161": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "No articles match your search. Try a different keyword or category.",
+   "order": 1161
+  },
+  "blog.162": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Load More Articles ",
+   "order": 1162
+  },
+  "blog.163": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "\u2193",
+   "order": 1163
+  },
+  "blog.164": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Popular Topics",
+   "order": 1164
+  },
+  "blog.165": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Video Editing Tips",
+   "order": 1165
+  },
+  "blog.166": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Videography",
+   "order": 1166
+  },
+  "blog.167": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Website SEO",
+   "order": 1167
+  },
+  "blog.168": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Instagram Growth",
+   "order": 1168
+  },
+  "blog.169": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Brand Identity",
+   "order": 1169
+  },
+  "blog.170": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Motion Design",
+   "order": 1170
+  },
+  "blog.171": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "UGC Content",
+   "order": 1171
+  },
+  "blog.172": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Lead Funnels",
+   "order": 1172
+  },
+  "blog.173": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Content Strategy",
+   "order": 1173
+  },
+  "blog.174": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Landing Pages",
+   "order": 1174
+  },
+  "blog.175": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Short-Form Video",
+   "order": 1175
+  },
+  "blog.176": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Agency Tips",
+   "order": 1176
+  },
+  "blog.177": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Get growth insights in your inbox",
+   "order": 1177
+  },
+  "blog.178": {
+   "page": "blog",
+   "section": "s03",
+   "type": "longtext",
+   "label": "One practical email a month \u2014 no fluff, no spam. Real tactics on video",
+   "order": 1178
+  },
+  "blog.179": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "\u2713 Thanks! Please check your inbox to confirm.",
+   "order": 1179
+  },
+  "blog.180": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "placeholder: you@company.com",
+   "order": 1180,
+   "group": "Image descriptions & hints"
+  },
+  "blog.181": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Subscribe ",
+   "order": 1181
+  },
+  "blog.182": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "\u2197",
+   "order": 1182
+  },
+  "blog.183": {
+   "page": "blog",
+   "section": "s03",
+   "type": "text",
+   "label": "Join founders and marketers getting weekly growth tips. Unsubscribe an",
+   "order": 1183
+  },
+  "blog.meta.title": {
+   "page": "blog",
+   "section": "seo",
+   "type": "text",
+   "label": "Browser tab title",
+   "order": 1
+  },
+  "blog.meta.description": {
+   "page": "blog",
+   "section": "seo",
+   "type": "longtext",
+   "label": "Search-engine description",
+   "order": 2
+  },
+  "contact.001": {
+   "page": "contact",
+   "section": "s01",
+   "type": "text",
+   "label": "Get In Touch",
+   "order": 1001
+  },
+  "contact.002": {
+   "page": "contact",
+   "section": "s01",
+   "type": "longtext",
+   "label": "Let's build something",
+   "order": 1002
+  },
+  "contact.003": {
+   "page": "contact",
+   "section": "s01",
+   "type": "text",
+   "label": "great together",
+   "order": 1003
+  },
+  "contact.004": {
+   "page": "contact",
+   "section": "s01",
+   "type": "longtext",
+   "label": "Have a project in mind? We'd love to hear from you. Reach out via phon",
+   "order": 1004
+  },
+  "contact.005": {
+   "page": "contact",
+   "section": "s01",
+   "type": "text",
+   "label": "Call / WhatsApp",
+   "order": 1005
+  },
+  "contact.006": {
+   "page": "contact",
+   "section": "s01",
+   "type": "text",
+   "label": "Always Available, Always Ready.  WhatsApp preferred for quick queries.",
+   "order": 1006
+  },
+  "contact.007": {
+   "page": "contact",
+   "section": "s01",
+   "type": "text",
+   "label": "Email Us",
+   "order": 1007
+  },
+  "contact.008": {
+   "page": "contact",
+   "section": "s01",
+   "type": "text",
+   "label": "[email]",
+   "order": 1008
+  },
+  "contact.009": {
+   "page": "contact",
+   "section": "s01",
+   "type": "text",
+   "label": "Send your project brief, files or questions \u2014 we reply within one busi",
+   "order": 1009
+  },
+  "contact.010": {
+   "page": "contact",
+   "section": "s01",
+   "type": "text",
+   "label": "Instagram",
+   "order": 1010
+  },
+  "contact.011": {
+   "page": "contact",
+   "section": "s01",
+   "type": "text",
+   "label": "@creatorsouls",
+   "order": 1011
+  },
+  "contact.012": {
+   "page": "contact",
+   "section": "s01",
+   "type": "text",
+   "label": "See our latest work and behind-the-scenes on Instagram.",
+   "order": 1012
+  },
+  "contact.013": {
+   "page": "contact",
+   "section": "s01",
+   "type": "longtext",
+   "label": "Based in Delhi, India \u00b7 Working with clients worldwide",
+   "order": 1013
+  },
+  "contact.014": {
+   "page": "contact",
+   "section": "s03",
+   "type": "text",
+   "label": "Ready to start",
+   "order": 1014
+  },
+  "contact.015": {
+   "page": "contact",
+   "section": "s03",
+   "type": "text",
+   "label": "your ",
+   "order": 1015
+  },
+  "contact.016": {
+   "page": "contact",
+   "section": "s03",
+   "type": "text",
+   "label": "project?",
+   "order": 1016
+  },
+  "contact.017": {
+   "page": "contact",
+   "section": "s03",
+   "type": "longtext",
+   "label": "Fill in the form and tell us what you're looking for. We'll review you",
+   "order": 1017
+  },
+  "contact.018": {
+   "page": "contact",
+   "section": "s03",
+   "type": "url",
+   "label": "Link: Chat on WhatsApp +91 00000 00000 \u2014 faste",
+   "order": 1018,
+   "group": "Links"
+  },
+  "contact.019": {
+   "page": "contact",
+   "section": "s03",
+   "type": "text",
+   "label": "Chat on WhatsApp",
+   "order": 1019
+  },
+  "contact.020": {
+   "page": "contact",
+   "section": "s03",
+   "type": "text",
+   "label": "+91 00000 00000 \u2014 fastest response",
+   "order": 1020
+  },
+  "contact.021": {
+   "page": "contact",
+   "section": "s03",
+   "type": "text",
+   "label": "Send an Email",
+   "order": 1021
+  },
+  "contact.022": {
+   "page": "contact",
+   "section": "s03",
+   "type": "text",
+   "label": "[email]",
+   "order": 1022
+  },
+  "contact.023": {
+   "page": "contact",
+   "section": "s03",
+   "type": "text",
+   "label": "DM on Instagram",
+   "order": 1023
+  },
+  "contact.024": {
+   "page": "contact",
+   "section": "s03",
+   "type": "text",
+   "label": "@creatorsouls",
+   "order": 1024
+  },
+  "contact.025": {
+   "page": "contact",
+   "section": "s03",
+   "type": "url",
+   "label": "Link: Message on Facebook Creator Souls",
+   "order": 1025,
+   "group": "Links"
+  },
+  "contact.026": {
+   "page": "contact",
+   "section": "s03",
+   "type": "text",
+   "label": "Message on Facebook",
+   "order": 1026
+  },
+  "contact.027": {
+   "page": "contact",
+   "section": "s03",
+   "type": "text",
+   "label": "[brand]",
+   "order": 1027
+  },
+  "contact.028": {
+   "page": "contact",
+   "section": "s03",
+   "type": "text",
+   "label": "Your Name",
+   "order": 1028
+  },
+  "contact.029": {
+   "page": "contact",
+   "section": "s03",
+   "type": "text",
+   "label": "placeholder: Amit Sharma",
+   "order": 1029,
+   "group": "Image descriptions & hints"
+  },
+  "contact.030": {
+   "page": "contact",
+   "section": "s03",
+   "type": "text",
+   "label": "Email Address",
+   "order": 1030
+  },
+  "contact.031": {
+   "page": "contact",
+   "section": "s03",
+   "type": "text",
+   "label": "placeholder: amit@example.com",
+   "order": 1031,
+   "group": "Image descriptions & hints"
+  },
+  "contact.032": {
+   "page": "contact",
+   "section": "s03",
+   "type": "text",
+   "label": "Phone / WhatsApp ",
+   "order": 1032
+  },
+  "contact.033": {
+   "page": "contact",
+   "section": "s03",
+   "type": "text",
+   "label": "(optional)",
+   "order": 1033
+  },
+  "contact.034": {
+   "page": "contact",
+   "section": "s03",
+   "type": "text",
+   "label": "placeholder: +91 98765 43210",
+   "order": 1034,
+   "group": "Image descriptions & hints"
+  },
+  "contact.035": {
+   "page": "contact",
+   "section": "s03",
+   "type": "text",
+   "label": "Service You Need",
+   "order": 1035
+  },
+  "contact.036": {
+   "page": "contact",
+   "section": "s03",
+   "type": "text",
+   "label": "Select a service\u2026",
+   "order": 1036
+  },
+  "contact.037": {
+   "page": "contact",
+   "section": "s03",
+   "type": "text",
+   "label": "Video Editing",
+   "order": 1037
+  },
+  "contact.038": {
+   "page": "contact",
+   "section": "s03",
+   "type": "text",
+   "label": "Videography",
+   "order": 1038
+  },
+  "contact.039": {
+   "page": "contact",
+   "section": "s03",
+   "type": "text",
+   "label": "Website Design & Development",
+   "order": 1039
+  },
+  "contact.040": {
+   "page": "contact",
+   "section": "s03",
+   "type": "text",
+   "label": "Graphic Designing",
+   "order": 1040
+  },
+  "contact.041": {
+   "page": "contact",
+   "section": "s03",
+   "type": "text",
+   "label": "Motion Graphics",
+   "order": 1041
+  },
+  "contact.042": {
+   "page": "contact",
+   "section": "s03",
+   "type": "text",
+   "label": "UGC Ads",
+   "order": 1042
+  },
+  "contact.043": {
+   "page": "contact",
+   "section": "s03",
+   "type": "text",
+   "label": "Lead Generation",
+   "order": 1043
+  },
+  "contact.044": {
+   "page": "contact",
+   "section": "s03",
+   "type": "text",
+   "label": "Social Media Marketing",
+   "order": 1044
+  },
+  "contact.045": {
+   "page": "contact",
+   "section": "s03",
+   "type": "text",
+   "label": "Not sure yet",
+   "order": 1045
+  },
+  "contact.046": {
+   "page": "contact",
+   "section": "s03",
+   "type": "text",
+   "label": "Budget Range ",
+   "order": 1046
+  },
+  "contact.047": {
+   "page": "contact",
+   "section": "s03",
+   "type": "text",
+   "label": "(optional)",
+   "order": 1047
+  },
+  "contact.048": {
+   "page": "contact",
+   "section": "s03",
+   "type": "text",
+   "label": "Prefer not to say",
+   "order": 1048
+  },
+  "contact.049": {
+   "page": "contact",
+   "section": "s03",
+   "type": "text",
+   "label": "Under \u20b910,000",
+   "order": 1049
+  },
+  "contact.050": {
+   "page": "contact",
+   "section": "s03",
+   "type": "text",
+   "label": "\u20b910,000 \u2013 \u20b925,000",
+   "order": 1050
+  },
+  "contact.051": {
+   "page": "contact",
+   "section": "s03",
+   "type": "text",
+   "label": "\u20b925,000 \u2013 \u20b950,000",
+   "order": 1051
+  },
+  "contact.052": {
+   "page": "contact",
+   "section": "s03",
+   "type": "text",
+   "label": "\u20b950,000 \u2013 \u20b91,00,000",
+   "order": 1052
+  },
+  "contact.053": {
+   "page": "contact",
+   "section": "s03",
+   "type": "text",
+   "label": "\u20b91,00,000+",
+   "order": 1053
+  },
+  "contact.054": {
+   "page": "contact",
+   "section": "s03",
+   "type": "text",
+   "label": "Tell us about your project",
+   "order": 1054
+  },
+  "contact.055": {
+   "page": "contact",
+   "section": "s03",
+   "type": "text",
+   "label": "placeholder: Describe what you're looking for \u2014 platform, goals, timeline",
+   "order": 1055,
+   "group": "Image descriptions & hints"
+  },
+  "contact.056": {
+   "page": "contact",
+   "section": "s03",
+   "type": "text",
+   "label": "Send Message ",
+   "order": 1056
+  },
+  "contact.057": {
+   "page": "contact",
+   "section": "s03",
+   "type": "text",
+   "label": "\u2197",
+   "order": 1057
+  },
+  "contact.058": {
+   "page": "contact",
+   "section": "s03",
+   "type": "text",
+   "label": "\u2713",
+   "order": 1058
+  },
+  "contact.059": {
+   "page": "contact",
+   "section": "s03",
+   "type": "longtext",
+   "label": "Message sent! We'll get back to you within one business day.",
+   "order": 1059
+  },
+  "contact.060": {
+   "page": "contact",
+   "section": "s05",
+   "type": "text",
+   "label": "Join as a ",
+   "order": 1060
+  },
+  "contact.061": {
+   "page": "contact",
+   "section": "s05",
+   "type": "text",
+   "label": "Member",
+   "order": 1061
+  },
+  "contact.062": {
+   "page": "contact",
+   "section": "s05",
+   "type": "longtext",
+   "label": "Become a part of the [brand] community \u2014 get early access to opportuni",
+   "order": 1062
+  },
+  "contact.063": {
+   "page": "contact",
+   "section": "s05",
+   "type": "text",
+   "label": "Your Name",
+   "order": 1063
+  },
+  "contact.064": {
+   "page": "contact",
+   "section": "s05",
+   "type": "text",
+   "label": "placeholder: Amit Sharma",
+   "order": 1064,
+   "group": "Image descriptions & hints"
+  },
+  "contact.065": {
+   "page": "contact",
+   "section": "s05",
+   "type": "text",
+   "label": "Email Address",
+   "order": 1065
+  },
+  "contact.066": {
+   "page": "contact",
+   "section": "s05",
+   "type": "text",
+   "label": "placeholder: amit@example.com",
+   "order": 1066,
+   "group": "Image descriptions & hints"
+  },
+  "contact.067": {
+   "page": "contact",
+   "section": "s05",
+   "type": "text",
+   "label": "Phone / WhatsApp",
+   "order": 1067
+  },
+  "contact.068": {
+   "page": "contact",
+   "section": "s05",
+   "type": "text",
+   "label": "placeholder: +91 98765 43210",
+   "order": 1068,
+   "group": "Image descriptions & hints"
+  },
+  "contact.069": {
+   "page": "contact",
+   "section": "s05",
+   "type": "text",
+   "label": "Area of Interest",
+   "order": 1069
+  },
+  "contact.070": {
+   "page": "contact",
+   "section": "s05",
+   "type": "text",
+   "label": "Select an area\u2026",
+   "order": 1070
+  },
+  "contact.071": {
+   "page": "contact",
+   "section": "s05",
+   "type": "text",
+   "label": "Video Editing",
+   "order": 1071
+  },
+  "contact.072": {
+   "page": "contact",
+   "section": "s05",
+   "type": "text",
+   "label": "Videography",
+   "order": 1072
+  },
+  "contact.073": {
+   "page": "contact",
+   "section": "s05",
+   "type": "text",
+   "label": "Website Design & Development",
+   "order": 1073
+  },
+  "contact.074": {
+   "page": "contact",
+   "section": "s05",
+   "type": "text",
+   "label": "Graphic Designing",
+   "order": 1074
+  },
+  "contact.075": {
+   "page": "contact",
+   "section": "s05",
+   "type": "text",
+   "label": "Motion Graphics",
+   "order": 1075
+  },
+  "contact.076": {
+   "page": "contact",
+   "section": "s05",
+   "type": "text",
+   "label": "UGC Ads",
+   "order": 1076
+  },
+  "contact.077": {
+   "page": "contact",
+   "section": "s05",
+   "type": "text",
+   "label": "Social Media Marketing",
+   "order": 1077
+  },
+  "contact.078": {
+   "page": "contact",
+   "section": "s05",
+   "type": "text",
+   "label": "General Membership",
+   "order": 1078
+  },
+  "contact.079": {
+   "page": "contact",
+   "section": "s05",
+   "type": "text",
+   "label": "Why do you want to join? ",
+   "order": 1079
+  },
+  "contact.080": {
+   "page": "contact",
+   "section": "s05",
+   "type": "text",
+   "label": "(optional)",
+   "order": 1080
+  },
+  "contact.081": {
+   "page": "contact",
+   "section": "s05",
+   "type": "text",
+   "label": "placeholder: Tell us a bit about yourself and why you'd like to join Crea",
+   "order": 1081,
+   "group": "Image descriptions & hints"
+  },
+  "contact.082": {
+   "page": "contact",
+   "section": "s05",
+   "type": "text",
+   "label": "Join Now ",
+   "order": 1082
+  },
+  "contact.083": {
+   "page": "contact",
+   "section": "s05",
+   "type": "text",
+   "label": "\u2197",
+   "order": 1083
+  },
+  "contact.084": {
+   "page": "contact",
+   "section": "s05",
+   "type": "text",
+   "label": "\u2713",
+   "order": 1084
+  },
+  "contact.085": {
+   "page": "contact",
+   "section": "s05",
+   "type": "longtext",
+   "label": "Thanks for joining! We'll be in touch soon.",
+   "order": 1085
+  },
+  "contact.meta.title": {
+   "page": "contact",
+   "section": "seo",
+   "type": "text",
+   "label": "Browser tab title",
+   "order": 1
+  },
+  "contact.meta.description": {
+   "page": "contact",
+   "section": "seo",
+   "type": "longtext",
+   "label": "Search-engine description",
+   "order": 2
+  },
+  "layout.001": {
+   "page": "layout",
+   "section": "s01",
+   "type": "text",
+   "label": "alt: Creator Souls",
+   "order": 1001,
+   "group": "Image descriptions & hints"
+  },
+  "layout.002": {
+   "page": "layout",
+   "section": "s01",
+   "type": "text",
+   "label": "alt: Creator Souls",
+   "order": 1002,
+   "group": "Image descriptions & hints"
+  },
+  "layout.003": {
+   "page": "layout",
+   "section": "s01",
+   "type": "longtext",
+   "label": "[brand]",
+   "order": 1003
+  },
+  "layout.004": {
+   "page": "layout",
+   "section": "s01",
+   "type": "text",
+   "label": "\u2197",
+   "order": 1004
+  },
+  "layout.005": {
+   "page": "layout",
+   "section": "s01",
+   "type": "text",
+   "label": "\u2630",
+   "order": 1005
+  },
+  "layout.006": {
+   "page": "layout",
+   "section": "s03",
+   "type": "text",
+   "label": "alt: Creator Souls",
+   "order": 1006,
+   "group": "Image descriptions & hints"
+  },
+  "layout.007": {
+   "page": "layout",
+   "section": "s03",
+   "type": "text",
+   "label": "alt: Creator Souls",
+   "order": 1007,
+   "group": "Image descriptions & hints"
+  },
+  "layout.008": {
+   "page": "layout",
+   "section": "s03",
+   "type": "longtext",
+   "label": "[brand]",
+   "order": 1008
+  },
+  "layout.009": {
+   "page": "layout",
+   "section": "s03",
+   "type": "longtext",
+   "label": "A creative digital agency helping brands grow through impactful visual",
+   "order": 1009
+  },
+  "layout.010": {
+   "page": "layout",
+   "section": "s03",
+   "type": "longtext",
+   "label": "[email]",
+   "order": 1010
+  },
+  "layout.011": {
+   "page": "layout",
+   "section": "s03",
+   "type": "text",
+   "label": "Explore",
+   "order": 1011
+  },
+  "layout.012": {
+   "page": "layout",
+   "section": "s03",
+   "type": "text",
+   "label": "Home",
+   "order": 1012
+  },
+  "layout.013": {
+   "page": "layout",
+   "section": "s03",
+   "type": "text",
+   "label": "Services",
+   "order": 1013
+  },
+  "layout.014": {
+   "page": "layout",
+   "section": "s03",
+   "type": "text",
+   "label": "Work",
+   "order": 1014
+  },
+  "layout.015": {
+   "page": "layout",
+   "section": "s03",
+   "type": "text",
+   "label": "About Us",
+   "order": 1015
+  },
+  "layout.016": {
+   "page": "layout",
+   "section": "s03",
+   "type": "text",
+   "label": "Blog",
+   "order": 1016
+  },
+  "layout.017": {
+   "page": "layout",
+   "section": "s03",
+   "type": "text",
+   "label": "Contact",
+   "order": 1017
+  },
+  "layout.018": {
+   "page": "layout",
+   "section": "s03",
+   "type": "text",
+   "label": "Services",
+   "order": 1018
+  },
+  "layout.019": {
+   "page": "layout",
+   "section": "s03",
+   "type": "text",
+   "label": "Video Editing",
+   "order": 1019
+  },
+  "layout.020": {
+   "page": "layout",
+   "section": "s03",
+   "type": "text",
+   "label": "Videography",
+   "order": 1020
+  },
+  "layout.021": {
+   "page": "layout",
+   "section": "s03",
+   "type": "text",
+   "label": "Web Development",
+   "order": 1021
+  },
+  "layout.022": {
+   "page": "layout",
+   "section": "s03",
+   "type": "text",
+   "label": "Graphic Design",
+   "order": 1022
+  },
+  "layout.023": {
+   "page": "layout",
+   "section": "s03",
+   "type": "text",
+   "label": "Motion Graphics",
+   "order": 1023
+  },
+  "layout.024": {
+   "page": "layout",
+   "section": "s03",
+   "type": "text",
+   "label": "Lead Generation",
+   "order": 1024
+  },
+  "layout.025": {
+   "page": "layout",
+   "section": "s03",
+   "type": "text",
+   "label": "Social Media Marketing",
+   "order": 1025
+  },
+  "layout.026": {
+   "page": "layout",
+   "section": "s03",
+   "type": "text",
+   "label": "\u00a9 2026 [brand]. All rights reserved.",
+   "order": 1026
+  },
+  "layout.nav.home": {
+   "page": "layout",
+   "section": "s01",
+   "type": "text",
+   "label": "Menu link: Home",
+   "order": 1
+  },
+  "layout.nav.services": {
+   "page": "layout",
+   "section": "s01",
+   "type": "text",
+   "label": "Menu link: Services",
+   "order": 2
+  },
+  "layout.nav.work": {
+   "page": "layout",
+   "section": "s01",
+   "type": "text",
+   "label": "Menu link: Work",
+   "order": 3
+  },
+  "layout.nav.about": {
+   "page": "layout",
+   "section": "s01",
+   "type": "text",
+   "label": "Menu link: About Us",
+   "order": 4
+  },
+  "layout.nav.blog": {
+   "page": "layout",
+   "section": "s01",
+   "type": "text",
+   "label": "Menu link: Blog",
+   "order": 5
+  },
+  "layout.nav.contact": {
+   "page": "layout",
+   "section": "s01",
+   "type": "text",
+   "label": "Menu link: Contact",
+   "order": 6
+  },
+  "theme.accent": {
+   "page": "site",
+   "section": "theme",
+   "type": "color",
+   "label": "Accent colour",
+   "order": 0
+  },
+  "theme.darkBg": {
+   "page": "site",
+   "section": "theme",
+   "type": "color",
+   "label": "Dark sections background",
+   "order": 1
+  },
+  "theme.darkInk": {
+   "page": "site",
+   "section": "theme",
+   "type": "color",
+   "label": "Dark sections text",
+   "order": 2
+  },
+  "theme.lightBg": {
+   "page": "site",
+   "section": "theme",
+   "type": "color",
+   "label": "Light sections background",
+   "order": 3
+  },
+  "theme.lightInk": {
+   "page": "site",
+   "section": "theme",
+   "type": "color",
+   "label": "Light sections text",
+   "order": 4
+  },
+  "theme.navBg": {
+   "page": "site",
+   "section": "theme",
+   "type": "color",
+   "label": "Header bar background",
+   "order": 5
+  },
+  "theme.headingFont": {
+   "page": "site",
+   "section": "theme",
+   "type": "font",
+   "label": "Heading font",
+   "order": 6
+  },
+  "theme.bodyFont": {
+   "page": "site",
+   "section": "theme",
+   "type": "font",
+   "label": "Body font",
+   "order": 7
+  },
+  "theme.corners": {
+   "page": "site",
+   "section": "theme",
+   "type": "choice",
+   "label": "Corner style",
+   "order": 8
+  },
+  "home.reel.eyebrow": {
+   "page": "home",
+   "section": "s01",
+   "type": "text",
+   "label": "Reels intro: small label",
+   "order": 2000
+  },
+  "home.reel.heading1": {
+   "page": "home",
+   "section": "s01",
+   "type": "text",
+   "label": "Reels intro: heading, first line",
+   "order": 2001
+  },
+  "home.reel.heading2": {
+   "page": "home",
+   "section": "s01",
+   "type": "text",
+   "label": "Reels intro: heading, green line",
+   "order": 2002
+  },
+  "home.reel.viewall": {
+   "page": "home",
+   "section": "s01",
+   "type": "text",
+   "label": "Reels: link to the Work page",
+   "order": 2004
+  },
+  "home.reel.1.title": {
+   "page": "home",
+   "section": "s01",
+   "type": "text",
+   "label": "Reel 1 title",
+   "order": 2005
+  },
+  "home.reel.1.cat": {
+   "page": "home",
+   "section": "s01",
+   "type": "text",
+   "label": "Reel 1 category",
+   "order": 2006
+  },
+  "home.reel.2.title": {
+   "page": "home",
+   "section": "s01",
+   "type": "text",
+   "label": "Reel 2 title",
+   "order": 2007
+  },
+  "home.reel.2.cat": {
+   "page": "home",
+   "section": "s01",
+   "type": "text",
+   "label": "Reel 2 category",
+   "order": 2008
+  },
+  "home.reel.3.title": {
+   "page": "home",
+   "section": "s01",
+   "type": "text",
+   "label": "Reel 3 title",
+   "order": 2009
+  },
+  "home.reel.3.cat": {
+   "page": "home",
+   "section": "s01",
+   "type": "text",
+   "label": "Reel 3 category",
+   "order": 2010
+  },
+  "home.reel.4.title": {
+   "page": "home",
+   "section": "s01",
+   "type": "text",
+   "label": "Reel 4 title",
+   "order": 2011
+  },
+  "home.reel.4.cat": {
+   "page": "home",
+   "section": "s01",
+   "type": "text",
+   "label": "Reel 4 category",
+   "order": 2012
+  },
+  "home.reel.5.title": {
+   "page": "home",
+   "section": "s01",
+   "type": "text",
+   "label": "Reel 5 title",
+   "order": 2013
+  },
+  "home.reel.5.cat": {
+   "page": "home",
+   "section": "s01",
+   "type": "text",
+   "label": "Reel 5 category",
+   "order": 2014
+  },
+  "home.reel.6.title": {
+   "page": "home",
+   "section": "s01",
+   "type": "text",
+   "label": "Reel 6 title",
+   "order": 2015
+  },
+  "home.reel.6.cat": {
+   "page": "home",
+   "section": "s01",
+   "type": "text",
+   "label": "Reel 6 category",
+   "order": 2016
+  },
+  "home.reel.7.title": {
+   "page": "home",
+   "section": "s01",
+   "type": "text",
+   "label": "Reel 7 title",
+   "order": 2017
+  },
+  "home.reel.7.cat": {
+   "page": "home",
+   "section": "s01",
+   "type": "text",
+   "label": "Reel 7 category",
+   "order": 2018
+  },
+  "home.reel.1.desc": {
+   "page": "home",
+   "section": "s01",
+   "type": "longtext",
+   "label": "Reel 1 description",
+   "order": 3000
+  },
+  "home.reel.2.desc": {
+   "page": "home",
+   "section": "s01",
+   "type": "longtext",
+   "label": "Reel 2 description",
+   "order": 3001
+  },
+  "home.reel.3.desc": {
+   "page": "home",
+   "section": "s01",
+   "type": "longtext",
+   "label": "Reel 3 description",
+   "order": 3002
+  },
+  "home.reel.4.desc": {
+   "page": "home",
+   "section": "s01",
+   "type": "longtext",
+   "label": "Reel 4 description",
+   "order": 3003
+  },
+  "home.reel.5.desc": {
+   "page": "home",
+   "section": "s01",
+   "type": "longtext",
+   "label": "Reel 5 description",
+   "order": 3004
+  },
+  "home.reel.6.desc": {
+   "page": "home",
+   "section": "s01",
+   "type": "longtext",
+   "label": "Reel 6 description",
+   "order": 3005
+  },
+  "home.reel.7.desc": {
+   "page": "home",
+   "section": "s01",
+   "type": "longtext",
+   "label": "Reel 7 description",
+   "order": 3006
+  },
+  "home.reel.text": {
+   "page": "home",
+   "section": "s01",
+   "type": "longtext",
+   "label": "Reels intro: paragraph",
+   "order": 2003
+  }
+ }
+}
