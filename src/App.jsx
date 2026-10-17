@@ -9,6 +9,8 @@ import Blog from './pages/Blog.jsx';
 import Contact from './pages/Contact.jsx';
 
 const Admin = lazy(() => import('./cms/admin/Admin.jsx'));
+// Vercel Speed Insights: real-visitor performance data in the Vercel dashboard (Vercel builds only).
+const SpeedInsights = __ON_VERCEL__ ? lazy(() => import('@vercel/speed-insights/react').then((m) => ({ default: m.SpeedInsights }))) : null;
 
 // The shared nav/footer are keyed by route so every navigation gets fresh DOM.
 // The page scripts bind listeners straight onto elements, so remounting is what
@@ -25,6 +27,8 @@ function Shell() {
 
 export default function App() {
   return (
+    <>
+    {SpeedInsights && <Suspense fallback={null}><SpeedInsights /></Suspense>}
     <Routes>
       <Route path="admin" element={<Suspense fallback={null}><Admin /></Suspense>} />
       <Route element={<Shell />}>
@@ -37,5 +41,6 @@ export default function App() {
         <Route path="*" element={<Navigate to="/" replace />} />
       </Route>
     </Routes>
+    </>
   );
 }
