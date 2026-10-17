@@ -8522,6 +8522,27 @@
    "type": "text",
    "label": "Reel viewer: link text",
    "order": 4101
+  },
+  "work.shoot.watch": {
+   "page": "work",
+   "section": "s04",
+   "type": "text",
+   "label": "Shoot cards: small text",
+   "order": 4200
+  },
+  "work.shoot.more": {
+   "page": "work",
+   "section": "s04",
+   "type": "text",
+   "label": "Button: show every shoot",
+   "order": 4201
+  },
+  "work.shoot.less": {
+   "page": "work",
+   "section": "s04",
+   "type": "text",
+   "label": "Button: show fewer shoots",
+   "order": 4202
   }
  }
 }
