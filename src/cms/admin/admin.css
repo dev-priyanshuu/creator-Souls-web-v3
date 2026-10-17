@@ -169,3 +169,5 @@
   background-position:calc(100% - 20px) 50%, calc(100% - 14px) 50% !important;
   background-size:6px 6px, 6px 6px !important; background-repeat:no-repeat !important;
 }
+
+.cms-root .cms-field select{width:100%;padding:10px 40px 10px 12px;border:1px solid #cfd4dc;border-radius:8px;background-color:#fff;font:inherit}

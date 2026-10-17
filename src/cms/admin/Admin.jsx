@@ -137,6 +137,10 @@ function Field({ id, value, overridden, onChange, onReset, onPickMedia }) {
             <button className="cms-btn" onClick={() => onPickMedia(id)}>Replace {f.type}…</button>
           </div>
         </div>
+      ) : f.type === 'select' ? (
+        <select id={id} value={value} onChange={(e) => onChange(e.target.value)}>
+          {(f.options || []).map((o) => <option key={o.value} value={o.value}>{o.label}</option>)}
+        </select>
       ) : f.type === 'longtext' ? (
         <textarea id={id} value={value} rows={Math.min(10, Math.max(3, Math.ceil((value || '').length / 80)))} onChange={(e) => onChange(e.target.value)} />
       ) : (

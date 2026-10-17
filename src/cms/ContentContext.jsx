@@ -1,7 +1,7 @@
 // Content layer: every text, image, video and link on the site is read from here.
 // Defaults ship with the build (cms/defaults.json); anything edited in the admin
 // is stored by the server and layered on top at load time.
-import { createContext, useContext, useEffect, useLayoutEffect, useMemo, useState } from 'react';
+import { createContext, useContext, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import defaults from './defaults.json';
 import schema from './schema.json';
 import { encode, isNoise } from './marker.js';
@@ -45,6 +45,7 @@ export function mergeValues(overrides) {
 
 export function ContentProvider({ children }) {
   const [overrides, setOverrides] = useState(null);
+  const fromEditor = useRef(false);   // the admin has already sent its (possibly unsaved) values
 
   useEffect(() => {
     // If the server is unreachable (e.g. a static host) the bundled defaults are used.
@@ -52,8 +53,8 @@ export function ContentProvider({ children }) {
     const timer = setTimeout(() => ctrl.abort(), 2500);
     fetch('/api/content', { signal: ctrl.signal, cache: 'no-store' })
       .then((r) => (r.ok ? r.json() : { overrides: {} }))
-      .then((d) => setOverrides(d.overrides || {}))
-      .catch(() => setOverrides({}))
+      .then((d) => { if (!fromEditor.current) setOverrides(d.overrides || {}); })
+      .catch(() => { if (!fromEditor.current) setOverrides({}); })
       .finally(() => clearTimeout(timer));
     return () => { clearTimeout(timer); ctrl.abort(); };
   }, []);
@@ -81,7 +82,7 @@ export function ContentProvider({ children }) {
     if (!PREVIEW) return undefined;
     const onMsg = (e) => {
       if (e.origin !== window.location.origin || e.source !== window.parent) return;
-      if (e.data && e.data.type === 'cms-values') setOverrides(e.data.overrides || {});
+      if (e.data && e.data.type === 'cms-values') { fromEditor.current = true; setOverrides(e.data.overrides || {}); }
     };
     window.addEventListener('message', onMsg);
     window.parent.postMessage({ type: 'cms-ready' }, window.location.origin);

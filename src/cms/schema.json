@@ -65,7 +65,7 @@
    },
    {
     "id": "s08",
-    "label": "Meet Our Founders"
+    "label": "Meet Our Team"
    },
    {
     "id": "s09",
@@ -159,7 +159,7 @@
    },
    {
     "id": "s03",
-    "label": "Meet Our Founders"
+    "label": "Meet Our Team"
    },
    {
     "id": "s04",
@@ -1291,7 +1291,7 @@
    "page": "home",
    "section": "s08",
    "type": "text",
-   "label": "Heading: Meet Our Founders",
+   "label": "Heading: Meet Our Team",
    "order": 1149,
    "heading": true
   },
@@ -1306,7 +1306,7 @@
    "page": "home",
    "section": "s08",
    "type": "text",
-   "label": "alt: Founder Name, Founder of Creator Souls",
+   "label": "alt: Your Name, Creator at [brand]",
    "order": 1151,
    "group": "Image descriptions & hints"
   },
@@ -1314,7 +1314,7 @@
    "page": "home",
    "section": "s08",
    "type": "longtext",
-   "label": "Founder Name \u2014 Founder, [brand]",
+   "label": "Your Name, Creator at [brand]",
    "order": 1152
   },
   "home.153": {
@@ -1405,21 +1405,21 @@
    "page": "home",
    "section": "s08",
    "type": "text",
-   "label": "Founder Name",
+   "label": "Your Name",
    "order": 1165
   },
   "home.166": {
    "page": "home",
    "section": "s08",
    "type": "text",
-   "label": "Founder, [brand]",
+   "label": "Creator, [brand]",
    "order": 1166
   },
   "home.167": {
    "page": "home",
    "section": "s08",
    "type": "text",
-   "label": "Add the founder's story here.",
+   "label": "Add a short introduction here.",
    "order": 1167
   },
   "home.168": {
@@ -1433,7 +1433,7 @@
    "page": "home",
    "section": "s08",
    "type": "text",
-   "label": "alt: Co-Founder Name, Co-Founder of Creator Souls",
+   "label": "alt: Team Member Name, [brand]",
    "order": 1169,
    "group": "Image descriptions & hints"
   },
@@ -1441,7 +1441,7 @@
    "page": "home",
    "section": "s08",
    "type": "longtext",
-   "label": "Co-Founder Name \u2014 Co-Founder, [brand]",
+   "label": "Team Member Name, [brand]",
    "order": 1170
   },
   "home.171": {
@@ -1532,21 +1532,21 @@
    "page": "home",
    "section": "s08",
    "type": "text",
-   "label": "Co-Founder Name",
+   "label": "Team Member Name",
    "order": 1183
   },
   "home.184": {
    "page": "home",
    "section": "s08",
    "type": "text",
-   "label": "Co-Founder, [brand]",
+   "label": "Team Member, [brand]",
    "order": 1184
   },
   "home.185": {
    "page": "home",
    "section": "s08",
    "type": "text",
-   "label": "Add the founder's story here.",
+   "label": "Add a short introduction here.",
    "order": 1185
   },
   "home.186": {
@@ -5343,7 +5343,7 @@
    "page": "about",
    "section": "s03",
    "type": "text",
-   "label": "Heading: Meet Our Founders",
+   "label": "Heading: Meet Our Team",
    "order": 1018,
    "heading": true
   },
@@ -5358,7 +5358,7 @@
    "page": "about",
    "section": "s03",
    "type": "text",
-   "label": "alt: Founder Name, Founder of Creator Souls",
+   "label": "alt: Your Name, Creator at [brand]",
    "order": 1020,
    "group": "Image descriptions & hints"
   },
@@ -5366,7 +5366,7 @@
    "page": "about",
    "section": "s03",
    "type": "text",
-   "label": "Founder Name \u2014 Founder, [brand]",
+   "label": "Your Name, Creator at [brand]",
    "order": 1021
   },
   "about.022": {
@@ -5457,21 +5457,21 @@
    "page": "about",
    "section": "s03",
    "type": "text",
-   "label": "Founder Name",
+   "label": "Your Name",
    "order": 1034
   },
   "about.035": {
    "page": "about",
    "section": "s03",
    "type": "text",
-   "label": "Founder, [brand]",
+   "label": "Creator, [brand]",
    "order": 1035
   },
   "about.036": {
    "page": "about",
    "section": "s03",
    "type": "text",
-   "label": "Add the founder's story here.",
+   "label": "Add a short introduction here.",
    "order": 1036
   },
   "about.037": {
@@ -5485,7 +5485,7 @@
    "page": "about",
    "section": "s03",
    "type": "text",
-   "label": "alt: Co-Founder Name, Co-Founder of Creator Souls",
+   "label": "alt: Team Member Name, [brand]",
    "order": 1038,
    "group": "Image descriptions & hints"
   },
@@ -5493,7 +5493,7 @@
    "page": "about",
    "section": "s03",
    "type": "text",
-   "label": "Co-Founder Name \u2014 Co-Founder, [brand]",
+   "label": "Team Member Name, [brand]",
    "order": 1039
   },
   "about.040": {
@@ -5584,21 +5584,21 @@
    "page": "about",
    "section": "s03",
    "type": "text",
-   "label": "Co-Founder Name",
+   "label": "Team Member Name",
    "order": 1052
   },
   "about.053": {
    "page": "about",
    "section": "s03",
    "type": "text",
-   "label": "Co-Founder, [brand]",
+   "label": "Team Member, [brand]",
    "order": 1053
   },
   "about.054": {
    "page": "about",
    "section": "s03",
    "type": "text",
-   "label": "Add the founder's story here.",
+   "label": "Add a short introduction here.",
    "order": 1054
   },
   "about.055": {
@@ -8142,6 +8142,282 @@
    "type": "longtext",
    "label": "Reels intro: paragraph",
    "order": 2003
+  },
+  "home.team.3.01": {
+   "page": "home",
+   "section": "s08",
+   "type": "image",
+   "label": "Person 3: Image: founder-ajay.jpg",
+   "order": 2168
+  },
+  "home.team.3.02": {
+   "page": "home",
+   "section": "s08",
+   "type": "text",
+   "label": "Person 3: Team Member Name, [brand]",
+   "order": 2169,
+   "group": "Image descriptions & hints"
+  },
+  "home.team.3.03": {
+   "page": "home",
+   "section": "s08",
+   "type": "longtext",
+   "label": "Person 3: Team Member Name, [brand]",
+   "order": 2170
+  },
+  "home.team.3.04": {
+   "page": "home",
+   "section": "s08",
+   "type": "text",
+   "label": "Person 3: \u2014",
+   "order": 2171
+  },
+  "home.team.3.05": {
+   "page": "home",
+   "section": "s08",
+   "type": "text",
+   "label": "Person 3: Years Experience",
+   "order": 2172
+  },
+  "home.team.3.06": {
+   "page": "home",
+   "section": "s08",
+   "type": "text",
+   "label": "Person 3: \u2014",
+   "order": 2173
+  },
+  "home.team.3.07": {
+   "page": "home",
+   "section": "s08",
+   "type": "text",
+   "label": "Person 3: Projects Delivered",
+   "order": 2174
+  },
+  "home.team.3.08": {
+   "page": "home",
+   "section": "s08",
+   "type": "text",
+   "label": "Person 3: Cinematography",
+   "order": 2175
+  },
+  "home.team.3.09": {
+   "page": "home",
+   "section": "s08",
+   "type": "text",
+   "label": "Person 3: Camera Operation",
+   "order": 2176
+  },
+  "home.team.3.10": {
+   "page": "home",
+   "section": "s08",
+   "type": "text",
+   "label": "Person 3: Video Production",
+   "order": 2177
+  },
+  "home.team.3.11": {
+   "page": "home",
+   "section": "s08",
+   "type": "text",
+   "label": "Person 3: Brand & Commercial Shoots",
+   "order": 2178
+  },
+  "home.team.3.12": {
+   "page": "home",
+   "section": "s08",
+   "type": "text",
+   "label": "Person 3: Social Media & Reels",
+   "order": 2179
+  },
+  "home.team.3.13": {
+   "page": "home",
+   "section": "s08",
+   "type": "text",
+   "label": "Person 3: Short Films",
+   "order": 2180
+  },
+  "home.team.3.14": {
+   "page": "home",
+   "section": "s08",
+   "type": "text",
+   "label": "Person 3: Content Creation",
+   "order": 2181
+  },
+  "home.team.3.15": {
+   "page": "home",
+   "section": "s08",
+   "type": "text",
+   "label": "Person 3: Brand Collaborations",
+   "order": 2182
+  },
+  "home.team.3.16": {
+   "page": "home",
+   "section": "s08",
+   "type": "text",
+   "label": "Person 3: Team Member Name",
+   "order": 2183
+  },
+  "home.team.3.17": {
+   "page": "home",
+   "section": "s08",
+   "type": "text",
+   "label": "Person 3: Team Member, [brand]",
+   "order": 2184
+  },
+  "home.team.3.18": {
+   "page": "home",
+   "section": "s08",
+   "type": "text",
+   "label": "Person 3: Add a short introduction here.",
+   "order": 2185
+  },
+  "about.team.3.01": {
+   "page": "about",
+   "section": "s03",
+   "type": "image",
+   "label": "Person 3: Image: founder-ajay.jpg",
+   "order": 2037
+  },
+  "about.team.3.02": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "Person 3: Team Member Name, [brand]",
+   "order": 2038,
+   "group": "Image descriptions & hints"
+  },
+  "about.team.3.03": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "Person 3: Team Member Name, [brand]",
+   "order": 2039
+  },
+  "about.team.3.04": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "Person 3: \u2014",
+   "order": 2040
+  },
+  "about.team.3.05": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "Person 3: Years Experience",
+   "order": 2041
+  },
+  "about.team.3.06": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "Person 3: \u2014",
+   "order": 2042
+  },
+  "about.team.3.07": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "Person 3: Projects Delivered",
+   "order": 2043
+  },
+  "about.team.3.08": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "Person 3: Cinematography",
+   "order": 2044
+  },
+  "about.team.3.09": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "Person 3: Camera Operation",
+   "order": 2045
+  },
+  "about.team.3.10": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "Person 3: Video Production",
+   "order": 2046
+  },
+  "about.team.3.11": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "Person 3: Brand & Commercial Shoots",
+   "order": 2047
+  },
+  "about.team.3.12": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "Person 3: Social Media & Reels",
+   "order": 2048
+  },
+  "about.team.3.13": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "Person 3: Short Films",
+   "order": 2049
+  },
+  "about.team.3.14": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "Person 3: Content Creation",
+   "order": 2050
+  },
+  "about.team.3.15": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "Person 3: Brand Collaborations",
+   "order": 2051
+  },
+  "about.team.3.16": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "Person 3: Team Member Name",
+   "order": 2052
+  },
+  "about.team.3.17": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "Person 3: Team Member, [brand]",
+   "order": 2053
+  },
+  "about.team.3.18": {
+   "page": "about",
+   "section": "s03",
+   "type": "text",
+   "label": "Person 3: Add a short introduction here.",
+   "order": 2054
+  },
+  "site.teamCount": {
+   "page": "site",
+   "section": "settings",
+   "type": "select",
+   "label": "People shown in the team section (Home and About)",
+   "order": 12,
+   "options": [
+    {
+     "value": "1",
+     "label": "1 person"
+    },
+    {
+     "value": "2",
+     "label": "2 people"
+    },
+    {
+     "value": "3",
+     "label": "3 people"
+    }
+   ],
+   "help": "Choose how many people appear. To fill in each person, open the Home or About page and click their photo or text."
   }
  }
 }
