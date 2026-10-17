@@ -203,7 +203,7 @@
 .cms-presets{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px}
 .cms-chip{padding:7px 14px;border:1px solid #cfd4dc;border-radius:99px;background:#fff;cursor:pointer;font-weight:600;font-size:13.5px}
 .cms-chip.on{background:#16181d;border-color:#16181d;color:#fff}
-.cms-mail-grid{display:grid;grid-template-columns:1fr 120px;gap:12px;margin:12px 0}
+.cms-mail-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0}
 .cms-mail-grid label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:13.5px}
 .cms-mail-grid label.wide{grid-column:1/-1}
 .cms-mail-actions{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:10px}

@@ -3,3 +3,4 @@ server/uploads/
 server/tmp/
 node_modules/
 dist/
+.env

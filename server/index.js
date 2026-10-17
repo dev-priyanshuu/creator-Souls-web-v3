@@ -22,6 +22,16 @@ const TMP = path.join(__dirname, 'tmp');
 const HISTORY = path.join(DATA, 'history');
 const DIST = path.join(ROOT, 'dist');
 const PUBLIC = path.join(ROOT, 'public');
+// Settings from the .env file next to package.json (a tiny reader, no extra package). Real environment variables win.
+try {
+  for (const line of fs.readFileSync(path.join(ROOT, '.env'), 'utf8').split(/\r?\n/)) {
+    const m = line.match(/^\s*([A-Za-z_][A-Za-z0-9_]*)\s*=\s*(.*?)\s*$/);
+    if (!m || line.trim().startsWith('#')) continue;
+    const v = m[2].replace(/^(["'])(.*)\1$/, '$2');
+    if (v !== '' && process.env[m[1]] === undefined) process.env[m[1]] = v;
+  }
+} catch { /* no .env file: fine */ }
+
 const PORT = Number(process.env.PORT || 4000);
 
 for (const d of [DATA, UPLOADS, TMP, HISTORY]) fs.mkdirSync(d, { recursive: true });
@@ -40,7 +50,8 @@ const ADMIN_FILE = path.join(DATA, 'admin.json');
 const SECRET_FILE = path.join(DATA, 'secret.key');
 
 let secret;
-if (fs.existsSync(SECRET_FILE)) secret = fs.readFileSync(SECRET_FILE);
+if (process.env.CMS_SECRET) secret = Buffer.from(process.env.CMS_SECRET);          // same value as on Vercel, if set in .env
+else if (fs.existsSync(SECRET_FILE)) secret = fs.readFileSync(SECRET_FILE);
 else { secret = crypto.randomBytes(32); fs.writeFileSync(SECRET_FILE, secret, { mode: 0o600 }); }
 
 const mailCfg = () => resolveMail(readJson(MAIL_FILE, null), secret);
@@ -58,6 +69,14 @@ if (!fs.existsSync(ADMIN_FILE)) {
   console.log('  Log in at /admin and change it under Settings -> Password.\n');
 }
 const adminRecord = () => readJson(ADMIN_FILE, null);
+// CMS_PASSWORD in .env is the admin password here too (like on Vercel). If it differs from the saved one, it wins.
+if (process.env.CMS_PASSWORD) {
+  const rec = adminRecord();
+  if (rec && hashPw(process.env.CMS_PASSWORD, rec.salt) !== rec.hash) {
+    setPassword(process.env.CMS_PASSWORD);
+    console.log('  Admin password set from CMS_PASSWORD in .env\n');
+  }
+}
 
 // ---------- auth ----------
 const b64 = (b) => Buffer.from(b).toString('base64url');

@@ -219,6 +219,8 @@ function MailSetup({ info, onChange }) {
   const [open, setOpen] = useState(!info.configured);
   const [busy, setBusy] = useState('');
   const [note, setNote] = useState(null);       // { ok, text }
+  // after a save or remove the server sends back the saved values: show them, but keep the panel open
+  useEffect(() => { setF((o) => ({ ...o, host: info.host || '', port: info.port || 465, user: info.user || '', from: info.from || '' })); }, [info.host, info.port, info.user, info.from, info.source]);
   const preset = MAIL_PRESETS.find((p) => p.host && p.host === f.host) || MAIL_PRESETS[3];
   const set = (k) => (e) => setF((o) => ({ ...o, [k]: e.target.value }));
   const run = async (kind, fn, done) => {
@@ -292,7 +294,7 @@ function Leads() {
   const { leads, mail } = data;
   return (
     <>
-      <MailSetup key={`${mail.host}|${mail.user}|${mail.hasPass}|${mail.source}`} info={mail} onChange={load} />
+      <MailSetup info={mail} onChange={load} />
       {!leads.length && <p className="cms-hint">No messages yet. They appear here as soon as someone fills in the contact form.</p>}
       {leads.map((l) => (
         <article className="cms-lead" key={l.id}>

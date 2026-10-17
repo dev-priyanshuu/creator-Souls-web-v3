@@ -45,7 +45,7 @@ export function readMailInput(body, old) {
   const b = body && typeof body === 'object' ? body : {};
   const host = cut(b.host, 200).toLowerCase(), user = cut(b.user, 200), from = cut(b.from, 200);
   const port = Number(b.port);
-  if (!/^[a-z0-9.-]+\.[a-z]{2,}$/.test(host)) return { error: 'Enter the mail server name, for example smtp.gmail.com.' };
+  if (!/^[a-z0-9]([a-z0-9.-]*[a-z0-9])?$/.test(host)) return { error: 'Enter the mail server name, for example smtp.gmail.com.' };
   if (!Number.isInteger(port) || port < 1 || port > 65535) return { error: 'The port should be a number such as 465 or 587.' };
   if (!user) return { error: 'Enter the email address or username used to sign in to the mail server.' };
   const pass = cut(b.pass, 300) || (old && old.pass) || '';
